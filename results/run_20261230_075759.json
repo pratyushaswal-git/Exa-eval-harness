@@ -1,0 +1,4363 @@
+{
+  "metadata": {
+    "run_id": "run_20261230_075759",
+    "timestamp_utc": "2026-12-30T07:57:59.407848+00:00",
+    "queries_file": "queries/eval_set.yaml",
+    "query_count": 20,
+    "modes": [
+      "lite_highlights",
+      "auto_highlights",
+      "auto_text"
+    ],
+    "baseline_mode": "auto_text",
+    "exa_py_version": "2.31.0",
+    "python_version": "3.10.5",
+    "tokenizer_encoding": "cl100k_base",
+    "pricing_as_of": "2026-12-30",
+    "qps_limit": 1.0,
+    "repeats": 3,
+    "cache_hits": 0,
+    "live_calls": 180,
+    "total_est_cost_usd": 1.98,
+    "extra": {}
+  },
+  "queries": [
+    {
+      "id": "dev-stripe-webhooks",
+      "category": "dev_docs",
+      "query": "Stripe verify webhook signature raw body Node.js",
+      "num_results": 5,
+      "include_domains": null,
+      "category_filter": null,
+      "start_published_date": null,
+      "expected_domains": [
+        "docs.stripe.com",
+        "stripe.com"
+      ],
+      "must_contain_terms": [
+        "stripe-signature",
+        "constructEvent",
+        "webhook"
+      ]
+    },
+    {
+      "id": "dev-supabase-rls-pgtap",
+      "category": "dev_docs",
+      "query": "Supabase Row Level Security RLS policies testing with pgTAP",
+      "num_results": 5,
+      "include_domains": null,
+      "category_filter": null,
+      "start_published_date": null,
+      "expected_domains": [
+        "supabase.com"
+      ],
+      "must_contain_terms": [
+        "RLS",
+        "pgTAP",
+        "policy"
+      ]
+    },
+    {
+      "id": "dev-fastapi-async-tests",
+      "category": "dev_docs",
+      "query": "FastAPI async testing with httpx AsyncClient pytest ASGITransport",
+      "num_results": 5,
+      "include_domains": null,
+      "category_filter": null,
+      "start_published_date": null,
+      "expected_domains": [
+        "fastapi.tiangolo.com",
+        "python-httpx.org",
+        "github.com"
+      ],
+      "must_contain_terms": [
+        "AsyncClient",
+        "pytest",
+        "ASGITransport"
+      ]
+    },
+    {
+      "id": "dev-nextjs-pwa-service-worker",
+      "category": "dev_docs",
+      "query": "Next.js App Router progressive web app service worker manifest",
+      "num_results": 5,
+      "include_domains": null,
+      "category_filter": null,
+      "start_published_date": null,
+      "expected_domains": [
+        "nextjs.org",
+        "developer.mozilla.org",
+        "web.dev"
+      ],
+      "must_contain_terms": [
+        "service worker",
+        "manifest",
+        "Next.js"
+      ]
+    },
+    {
+      "id": "dev-postgres-hnsw-pgvector",
+      "category": "dev_docs",
+      "query": "pgvector HNSW index creation parameters m ef_construction PostgreSQL",
+      "num_results": 5,
+      "include_domains": null,
+      "category_filter": null,
+      "start_published_date": null,
+      "expected_domains": [
+        "github.com",
+        "supabase.com",
+        "neon.tech",
+        "postgresql.org",
+        "crunchydata.com"
+      ],
+      "must_contain_terms": [
+        "HNSW",
+        "ef_construction",
+        "pgvector"
+      ]
+    },
+    {
+      "id": "biz-european-launch-vehicles",
+      "category": "company_research",
+      "query": "European small launch vehicle startups Orbex Isar Aerospace Rocket Factory Augsburg",
+      "num_results": 5,
+      "include_domains": null,
+      "category_filter": null,
+      "start_published_date": null,
+      "expected_domains": [
+        "isaraerospace.com",
+        "orbex.space",
+        "rfa.space",
+        "spacenews.com",
+        "esa.int",
+        "wikipedia.org"
+      ],
+      "must_contain_terms": [
+        "Isar Aerospace",
+        "Orbex",
+        "launch"
+      ]
+    },
+    {
+      "id": "biz-ai-voice-tts-providers",
+      "category": "company_research",
+      "query": "low latency AI voice TTS API providers comparison ElevenLabs Deepgram Cartesia",
+      "num_results": 5,
+      "include_domains": null,
+      "category_filter": null,
+      "start_published_date": null,
+      "expected_domains": [
+        "elevenlabs.io",
+        "deepgram.com",
+        "cartesia.ai",
+        "livekit.io",
+        "github.com"
+      ],
+      "must_contain_terms": [
+        "ElevenLabs",
+        "Deepgram",
+        "Cartesia"
+      ]
+    },
+    {
+      "id": "biz-agent-eval-frameworks",
+      "category": "company_research",
+      "query": "LLM agent evaluation observability frameworks Braintrust LangSmith Arize Phoenix",
+      "num_results": 5,
+      "include_domains": null,
+      "category_filter": null,
+      "start_published_date": null,
+      "expected_domains": [
+        "braintrust.dev",
+        "docs.smith.langchain.com",
+        "langchain.com",
+        "arize.com",
+        "phoenix.arize.com",
+        "github.com"
+      ],
+      "must_contain_terms": [
+        "Braintrust",
+        "LangSmith",
+        "Phoenix"
+      ]
+    },
+    {
+      "id": "biz-serverless-postgres",
+      "category": "company_research",
+      "query": "serverless PostgreSQL branching pricing comparison Neon Supabase Turso",
+      "num_results": 5,
+      "include_domains": null,
+      "category_filter": null,
+      "start_published_date": null,
+      "expected_domains": [
+        "neon.tech",
+        "supabase.com",
+        "turso.tech",
+        "news.ycombinator.com"
+      ],
+      "must_contain_terms": [
+        "Neon",
+        "Supabase",
+        "branching"
+      ]
+    },
+    {
+      "id": "biz-code-sandbox-apis",
+      "category": "company_research",
+      "query": "AI code interpreter sandbox API E2B Modal Daytona microVM execution",
+      "num_results": 5,
+      "include_domains": null,
+      "category_filter": null,
+      "start_published_date": null,
+      "expected_domains": [
+        "e2b.dev",
+        "modal.com",
+        "daytona.io",
+        "github.com"
+      ],
+      "must_contain_terms": [
+        "E2B",
+        "sandbox",
+        "microVM"
+      ]
+    },
+    {
+      "id": "news-ai-agents-mcp",
+      "category": "recent_news",
+      "query": "Model Context Protocol MCP enterprise adoption security updates",
+      "num_results": 5,
+      "include_domains": null,
+      "category_filter": "news",
+      "start_published_date": "2026-01-01",
+      "expected_domains": [
+        "techcrunch.com",
+        "theverge.com",
+        "arstechnica.com",
+        "reuters.com",
+        "infoworld.com",
+        "venturebeat.com",
+        "anthropic.com",
+        "modelcontextprotocol.io",
+        "github.blog",
+        "cloud.google.com",
+        "openai.com"
+      ],
+      "must_contain_terms": [
+        "MCP",
+        "Model Context Protocol"
+      ]
+    },
+    {
+      "id": "news-frontier-ai-funding",
+      "category": "recent_news",
+      "query": "AI infrastructure chip funding data center expansion 2026",
+      "num_results": 5,
+      "include_domains": null,
+      "category_filter": "news",
+      "start_published_date": "2026-01-01",
+      "expected_domains": [
+        "reuters.com",
+        "bloomberg.com",
+        "techcrunch.com",
+        "cnbc.com",
+        "ft.com",
+        "wsj.com",
+        "theverge.com",
+        "datacenterdynamics.com"
+      ],
+      "must_contain_terms": [
+        "data center",
+        "AI"
+      ]
+    },
+    {
+      "id": "news-eu-ai-act",
+      "category": "recent_news",
+      "query": "EU AI Act compliance enforcement GPAI rules 2026",
+      "num_results": 5,
+      "include_domains": null,
+      "category_filter": "news",
+      "start_published_date": "2026-01-01",
+      "expected_domains": [
+        "reuters.com",
+        "politico.eu",
+        "techcrunch.com",
+        "euractiv.com",
+        "ft.com",
+        "bloomberg.com",
+        "digital-strategy.ec.europa.eu",
+        "ec.europa.eu",
+        "iapp.org"
+      ],
+      "must_contain_terms": [
+        "AI Act",
+        "EU"
+      ]
+    },
+    {
+      "id": "news-european-space-launches",
+      "category": "recent_news",
+      "query": "Ariane 6 or European rocket launch mission update 2026",
+      "num_results": 5,
+      "include_domains": null,
+      "category_filter": "news",
+      "start_published_date": "2026-01-01",
+      "expected_domains": [
+        "spacenews.com",
+        "esa.int",
+        "reuters.com",
+        "arianespace.com",
+        "nasaspaceflight.com",
+        "arstechnica.com",
+        "space.com"
+      ],
+      "must_contain_terms": [
+        "Ariane 6",
+        "launch"
+      ]
+    },
+    {
+      "id": "news-open-weight-llms",
+      "category": "recent_news",
+      "query": "open weight LLM release benchmark announcement 2026",
+      "num_results": 5,
+      "include_domains": null,
+      "category_filter": "news",
+      "start_published_date": "2026-01-01",
+      "expected_domains": [
+        "techcrunch.com",
+        "theverge.com",
+        "arstechnica.com",
+        "venturebeat.com",
+        "huggingface.co",
+        "reuters.com",
+        "infoq.com",
+        "technologyreview.com"
+      ],
+      "must_contain_terms": [
+        "open",
+        "model"
+      ]
+    },
+    {
+      "id": "tech-hallucination-verification",
+      "category": "tech_lookup",
+      "query": "LLM hallucination detection factual verification FActScore atomic facts paper",
+      "num_results": 5,
+      "include_domains": null,
+      "category_filter": null,
+      "start_published_date": null,
+      "expected_domains": [
+        "arxiv.org",
+        "aclanthology.org",
+        "github.com",
+        "huggingface.co",
+        "semanticscholar.org"
+      ],
+      "must_contain_terms": [
+        "FActScore",
+        "atomic",
+        "hallucination"
+      ]
+    },
+    {
+      "id": "tech-rag-citation-eval",
+      "category": "tech_lookup",
+      "query": "evaluating RAG groundedness citation faithfulness RAGAS ALCE paper",
+      "num_results": 5,
+      "include_domains": null,
+      "category_filter": null,
+      "start_published_date": null,
+      "expected_domains": [
+        "arxiv.org",
+        "aclanthology.org",
+        "docs.ragas.io",
+        "github.com",
+        "huggingface.co"
+      ],
+      "must_contain_terms": [
+        "citation",
+        "faithfulness",
+        "RAG"
+      ]
+    },
+    {
+      "id": "tech-bm25-dense-hybrid",
+      "category": "tech_lookup",
+      "query": "hybrid retrieval BM25 dense embeddings Reciprocal Rank Fusion RRF evaluation",
+      "num_results": 5,
+      "include_domains": null,
+      "category_filter": null,
+      "start_published_date": null,
+      "expected_domains": [
+        "arxiv.org",
+        "elastic.co",
+        "qdrant.tech",
+        "weaviate.io",
+        "github.com",
+        "plg.uwaterloo.ca",
+        "aclanthology.org"
+      ],
+      "must_contain_terms": [
+        "Reciprocal Rank Fusion",
+        "BM25",
+        "retrieval"
+      ]
+    },
+    {
+      "id": "tech-agent-search-benchmark",
+      "category": "tech_lookup",
+      "query": "web search benchmark for AI agents SimpleQA BrowseComp evaluation methodology",
+      "num_results": 5,
+      "include_domains": null,
+      "category_filter": null,
+      "start_published_date": null,
+      "expected_domains": [
+        "arxiv.org",
+        "openai.com",
+        "github.com",
+        "huggingface.co",
+        "exa.ai"
+      ],
+      "must_contain_terms": [
+        "BrowseComp",
+        "SimpleQA",
+        "benchmark"
+      ]
+    },
+    {
+      "id": "tech-prompt-caching-kv",
+      "category": "tech_lookup",
+      "query": "LLM prefix caching KV cache PagedAttention vLLM memory efficiency paper",
+      "num_results": 5,
+      "include_domains": null,
+      "category_filter": null,
+      "start_published_date": null,
+      "expected_domains": [
+        "arxiv.org",
+        "docs.vllm.ai",
+        "blog.vllm.ai",
+        "github.com",
+        "dl.acm.org"
+      ],
+      "must_contain_terms": [
+        "PagedAttention",
+        "KV cache",
+        "vLLM"
+      ]
+    }
+  ],
+  "mode_summaries": [
+    {
+      "mode": "lite_highlights",
+      "total_queries": 20,
+      "succeeded": 20,
+      "failed": 0,
+      "empty_results": 0,
+      "cache_hits": 0,
+      "domain_hit_rate": 0.9,
+      "avg_domain_precision": 0.4,
+      "avg_term_coverage": 0.9833,
+      "min_latency_ms": 500.59,
+      "median_latency_ms": 763.4,
+      "p95_latency_ms": 1001.64,
+      "max_latency_ms": 1292.07,
+      "repeats": 3,
+      "avg_payload_tokens": 2839.7,
+      "tokens_vs_baseline_pct": -92.0,
+      "total_est_cost_usd": 0.18,
+      "est_cost_per_1k_usd": 9.0,
+      "total_reported_cost_usd": 0.08,
+      "reported_cost_per_1k_usd": 4.0
+    },
+    {
+      "mode": "auto_highlights",
+      "total_queries": 20,
+      "succeeded": 20,
+      "failed": 0,
+      "empty_results": 0,
+      "cache_hits": 0,
+      "domain_hit_rate": 0.9,
+      "avg_domain_precision": 0.39,
+      "avg_term_coverage": 0.9833,
+      "min_latency_ms": 632.65,
+      "median_latency_ms": 924.58,
+      "p95_latency_ms": 1345.93,
+      "max_latency_ms": 1426.07,
+      "repeats": 3,
+      "avg_payload_tokens": 2935.6,
+      "tokens_vs_baseline_pct": -91.8,
+      "total_est_cost_usd": 0.24,
+      "est_cost_per_1k_usd": 12.0,
+      "total_reported_cost_usd": 0.14,
+      "reported_cost_per_1k_usd": 7.0
+    },
+    {
+      "mode": "auto_text",
+      "total_queries": 20,
+      "succeeded": 20,
+      "failed": 0,
+      "empty_results": 0,
+      "cache_hits": 0,
+      "domain_hit_rate": 0.9,
+      "avg_domain_precision": 0.4,
+      "avg_term_coverage": 1.0,
+      "min_latency_ms": 696.81,
+      "median_latency_ms": 1081.83,
+      "p95_latency_ms": 1544.05,
+      "max_latency_ms": 1918.09,
+      "repeats": 3,
+      "avg_payload_tokens": 35648.7,
+      "tokens_vs_baseline_pct": 0.0,
+      "total_est_cost_usd": 0.24,
+      "est_cost_per_1k_usd": 12.0,
+      "total_reported_cost_usd": 0.14,
+      "reported_cost_per_1k_usd": 7.0
+    }
+  ],
+  "category_summaries": [
+    {
+      "category": "company_research",
+      "mode": "lite_highlights",
+      "total_queries": 5,
+      "succeeded": 5,
+      "failed": 0,
+      "domain_hit_rate": 0.6,
+      "avg_domain_precision": 0.12,
+      "avg_term_coverage": 1.0,
+      "median_latency_ms": 758.81,
+      "avg_payload_tokens": 2855.6,
+      "total_est_cost_usd": 0.045
+    },
+    {
+      "category": "company_research",
+      "mode": "auto_highlights",
+      "total_queries": 5,
+      "succeeded": 5,
+      "failed": 0,
+      "domain_hit_rate": 0.8,
+      "avg_domain_precision": 0.16,
+      "avg_term_coverage": 1.0,
+      "median_latency_ms": 896.1,
+      "avg_payload_tokens": 2928.2,
+      "total_est_cost_usd": 0.06
+    },
+    {
+      "category": "company_research",
+      "mode": "auto_text",
+      "total_queries": 5,
+      "succeeded": 5,
+      "failed": 0,
+      "domain_hit_rate": 0.6,
+      "avg_domain_precision": 0.12,
+      "avg_term_coverage": 1.0,
+      "median_latency_ms": 954.88,
+      "avg_payload_tokens": 21940.4,
+      "total_est_cost_usd": 0.06
+    },
+    {
+      "category": "dev_docs",
+      "mode": "lite_highlights",
+      "total_queries": 5,
+      "succeeded": 5,
+      "failed": 0,
+      "domain_hit_rate": 1.0,
+      "avg_domain_precision": 0.48,
+      "avg_term_coverage": 1.0,
+      "median_latency_ms": 870.48,
+      "avg_payload_tokens": 2950.6,
+      "total_est_cost_usd": 0.045
+    },
+    {
+      "category": "dev_docs",
+      "mode": "auto_highlights",
+      "total_queries": 5,
+      "succeeded": 5,
+      "failed": 0,
+      "domain_hit_rate": 1.0,
+      "avg_domain_precision": 0.48,
+      "avg_term_coverage": 1.0,
+      "median_latency_ms": 844.24,
+      "avg_payload_tokens": 2949.0,
+      "total_est_cost_usd": 0.06
+    },
+    {
+      "category": "dev_docs",
+      "mode": "auto_text",
+      "total_queries": 5,
+      "succeeded": 5,
+      "failed": 0,
+      "domain_hit_rate": 1.0,
+      "avg_domain_precision": 0.48,
+      "avg_term_coverage": 1.0,
+      "median_latency_ms": 778.59,
+      "avg_payload_tokens": 17278.6,
+      "total_est_cost_usd": 0.06
+    },
+    {
+      "category": "recent_news",
+      "mode": "lite_highlights",
+      "total_queries": 5,
+      "succeeded": 5,
+      "failed": 0,
+      "domain_hit_rate": 1.0,
+      "avg_domain_precision": 0.4,
+      "avg_term_coverage": 1.0,
+      "median_latency_ms": 782.91,
+      "avg_payload_tokens": 2566.8,
+      "total_est_cost_usd": 0.045
+    },
+    {
+      "category": "recent_news",
+      "mode": "auto_highlights",
+      "total_queries": 5,
+      "succeeded": 5,
+      "failed": 0,
+      "domain_hit_rate": 0.8,
+      "avg_domain_precision": 0.32,
+      "avg_term_coverage": 1.0,
+      "median_latency_ms": 1018.55,
+      "avg_payload_tokens": 2816.0,
+      "total_est_cost_usd": 0.06
+    },
+    {
+      "category": "recent_news",
+      "mode": "auto_text",
+      "total_queries": 5,
+      "succeeded": 5,
+      "failed": 0,
+      "domain_hit_rate": 1.0,
+      "avg_domain_precision": 0.4,
+      "avg_term_coverage": 1.0,
+      "median_latency_ms": 1228.82,
+      "avg_payload_tokens": 18538.8,
+      "total_est_cost_usd": 0.06
+    },
+    {
+      "category": "tech_lookup",
+      "mode": "lite_highlights",
+      "total_queries": 5,
+      "succeeded": 5,
+      "failed": 0,
+      "domain_hit_rate": 1.0,
+      "avg_domain_precision": 0.6,
+      "avg_term_coverage": 0.9333,
+      "median_latency_ms": 752.56,
+      "avg_payload_tokens": 2985.6,
+      "total_est_cost_usd": 0.045
+    },
+    {
+      "category": "tech_lookup",
+      "mode": "auto_highlights",
+      "total_queries": 5,
+      "succeeded": 5,
+      "failed": 0,
+      "domain_hit_rate": 1.0,
+      "avg_domain_precision": 0.6,
+      "avg_term_coverage": 0.9333,
+      "median_latency_ms": 933.54,
+      "avg_payload_tokens": 3049.0,
+      "total_est_cost_usd": 0.06
+    },
+    {
+      "category": "tech_lookup",
+      "mode": "auto_text",
+      "total_queries": 5,
+      "succeeded": 5,
+      "failed": 0,
+      "domain_hit_rate": 1.0,
+      "avg_domain_precision": 0.6,
+      "avg_term_coverage": 1.0,
+      "median_latency_ms": 1126.21,
+      "avg_payload_tokens": 84836.8,
+      "total_est_cost_usd": 0.06
+    }
+  ],
+  "results": [
+    {
+      "query_id": "dev-stripe-webhooks",
+      "category": "dev_docs",
+      "query": "Stripe verify webhook signature raw body Node.js",
+      "mode": "lite_highlights",
+      "latency_ms": 872.24,
+      "latency_samples_ms": [
+        728.92,
+        872.24,
+        996.56
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://github.com/stripe/stripe-node/blob/master/examples/webhook-signing/express/main.ts",
+        "https://github.com/stripe/stripe-node",
+        "https://docs.stripe.com/webhooks",
+        "https://docs.stripe.com/events/set-up-events",
+        "https://github.com/stripe/stripe-node/blob/master/examples/webhook-signing/nextjs/pages/api/webhooks.ts"
+      ],
+      "titles": [
+        "examples/webhook-signing/express/main.ts",
+        "stripe/stripe-node",
+        "Receive Stripe events in your webhook endpoint | Stripe Documentation",
+        "Set up events | Stripe Documentation",
+        "examples/webhook-signing/nextjs/pages/api/webhooks.ts"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "snippet_preview": [
+        "# examples/webhook-signing/express/main.ts - Branch: master - Repository: stripe/stripe-node --- #!/usr/bin/env -S npm run-script run import Stripe from 'stripe'; import express from 'express'; import env from 'dotenv'; import {AddressInfo} from 'net'; env.config(); const stripe…",
+        "## Installation Install the package with: ```sh npm install stripe # or yarn add stripe ``` ... The package needs to be configured with your account's secret key, which is available in the [Stripe Dashboard][api-keys]. Require it with the key's value: ... import Stripe from 'str…",
+        "Create a handler Set up an HTTP or HTTPS endpoint function that can accept webhook requests with a POST method. If you’re still developing your endpoint function on your local machine, it can use HTTP. After it’s publicly accessible, your webhook endpoint function must use HTTPS…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 2662,
+      "domain_hit": true,
+      "domain_precision": 0.4,
+      "matched_domains": [
+        "docs.stripe.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.009,
+      "reported_cost_usd": 0.004,
+      "resolved_search_type": "",
+      "server_search_time_ms": 99.9,
+      "cost_breakdown": {
+        "base_request_usd": 0.004,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.009
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "dev-supabase-rls-pgtap",
+      "category": "dev_docs",
+      "query": "Supabase Row Level Security RLS policies testing with pgTAP",
+      "mode": "lite_highlights",
+      "latency_ms": 728.68,
+      "latency_samples_ms": [
+        500.59,
+        728.68,
+        747.85
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://supabase.com/docs/guides/database/postgres/testing-row-level-security",
+        "https://supabase.com/docs/guides/database/postgres/row-level-security",
+        "https://supabase.com/docs/guides/local-development/testing/pgtap-extended",
+        "https://supabase.com/docs/guides/database/extensions/pgtap",
+        "https://helpmetest.com/blog/supabase-rls-policy-testing/"
+      ],
+      "titles": [
+        "Test Row Level Security policies with pgTAP | Supabase Docs",
+        "Row Level Security | Supabase Docs",
+        "Advanced pgTAP Testing | Supabase Docs",
+        "pgTAP: Unit Testing | Supabase Docs",
+        "Testing Supabase RLS Policies with pgTAP"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        "2026-05-19T10:00:00.000Z"
+      ],
+      "snippet_preview": [
+        "Catch policy mistakes before they reach production. Prove each Row Level Security (RLS) policy allows and blocks what you meant by running pgTAP tests against your local database. For more information about how policies work, see Row Level Security. Copy the following prompt to…",
+        "Postgres runs two checks before a client touches a table. Grants decide whether a role can run an operation on the table at all. Policies decide which rows that operation applies to. Set both for every table you expose. ... | `anon` | Every privilege | Only what signed-out ... |…",
+        "## Schema-wide Row Level Security testing When working with Row Level Security, it's crucial to ensure that RLS is enabled on all tables that need it. Create a basic test to verify RLS is enabled across an entire schema: ... rls_enabled(' public'); 6"
+      ],
+      "answer_text": null,
+      "payload_tokens": 3061,
+      "domain_hit": true,
+      "domain_precision": 0.8,
+      "matched_domains": [
+        "supabase.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.009,
+      "reported_cost_usd": 0.004,
+      "resolved_search_type": "",
+      "server_search_time_ms": 91.5,
+      "cost_breakdown": {
+        "base_request_usd": 0.004,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.009
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "dev-fastapi-async-tests",
+      "category": "dev_docs",
+      "query": "FastAPI async testing with httpx AsyncClient pytest ASGITransport",
+      "mode": "lite_highlights",
+      "latency_ms": 932.04,
+      "latency_samples_ms": [
+        710.9,
+        1187.44,
+        932.04
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://fastapi.tiangolo.com/advanced/async-tests/",
+        "https://github.com/fastapi/fastapi/discussions/11785",
+        "https://fastapi.nicedx.com/fastapi-test-async-httpx-asgi-transport/",
+        "https://adamontherun.github.io/fastapi-in-production/chapters/ch12.html",
+        "https://async-concurrency.com/resilience-cancellation-error-handling/testing-async-code/testing-asgi-apps-with-httpx-asgitransport/"
+      ],
+      "titles": [
+        "Async Tests - FastAPI",
+        "How to test with async client · fastapi/fastapi · Discussion #11785 · GitHub",
+        "Testing FastAPI Async Endpoints With httpx AsyncClient and ASGITransport — fastapi",
+        "Ch 12 · Testing the Whole Stack — FastAPI in Production",
+        "Testing ASGI Apps with httpx ASGITransport"
+      ],
+      "published_dates": [
+        null,
+        "2024-07-02T00:00:00.000Z",
+        "2026-08-24T07:11:04.000Z",
+        null,
+        null
+      ],
+      "snippet_preview": [
+        "Being able to use asynchronous functions in your tests could be useful, for example, when you're querying your database asynchronously. Imagine you want to test sending requests to your FastAPI application and then verify that your backend successfully wrote the correct data in…",
+        "from unittest.mock import AsyncMock import pytest from fastapi import FastAPI ... app = create_app() ... @pytest.fixture(scope=\"session\") async def client(app): transport = ASGITransport(app=app) # type: ignore async with ... yield client",
+        "# test_smoke.py ... from httpx ... from myapp.main import app ... async def test_health_endpoint_returns_ok(): transport = ASGITransport(app=app) async with AsyncClient(transport=transport, base_url=\"http://test\") as client: response = await client.get(\"/health\") ... assert resp…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 2924,
+      "domain_hit": true,
+      "domain_precision": 0.4,
+      "matched_domains": [
+        "fastapi.tiangolo.com",
+        "github.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.009,
+      "reported_cost_usd": 0.004,
+      "resolved_search_type": "",
+      "server_search_time_ms": 94.1,
+      "cost_breakdown": {
+        "base_request_usd": 0.004,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.009
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "dev-nextjs-pwa-service-worker",
+      "category": "dev_docs",
+      "query": "Next.js App Router progressive web app service worker manifest",
+      "mode": "lite_highlights",
+      "latency_ms": 758.41,
+      "latency_samples_ms": [
+        600.45,
+        758.41,
+        789.98
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://nextjs.org/docs/app/guides/progressive-web-apps",
+        "https://nextjs.org/docs/app/api-reference/file-conventions/metadata/manifest",
+        "https://www.pwa.live/learn/nextjs-pwa/",
+        "https://heyneuron.com/en/blog/how-to-build-pwa-with-nextjs-2026",
+        "https://www.buildwithmatija.com/blog/turn-nextjs-16-app-into-pwa"
+      ],
+      "titles": [
+        "How to build a Progressive Web Application (PWA) with Next.js",
+        "manifest.json",
+        "PWA with Next.js: Manifest, Service Worker and Serwist | pwa.live",
+        "How to Build a PWA with Next.js in 2026: The Complete Technical Guide",
+        "Next.js PWA Setup: Manifest, Service Worker & Push | Build with Matija"
+      ],
+      "published_dates": [
+        "2026-11-23T00:00:00.000Z",
+        "2026-03-03T00:00:00.000Z",
+        "2026-11-27T06:30:00.000Z",
+        "2026-08-20T02:04:33.000Z",
+        "2025-11-03T06:00:00.000Z"
+      ],
+      "snippet_preview": [
+        "## Creating a PWA with Next.js ### Creating the Web App Manifest Next.js provides built-in support for creating a web app manifest using the App Router. You can create either a static or dynamic manifest file: For example, create a `app/manifest.ts` or `app/manifest.json` file:…",
+        "# manifest.json Add or generate a `manifest.(json|webmanifest)` file that matches the Web Manifest Specification in the root of `app` directory to provide information about your web application for the browser. ## Static Manifest file app/manifest.json | app/manifest.webmanifest…",
+        "Next.js gives you half of a PWA for free and leaves the other half to you. The manifest is built in. The service worker is not, and since Next.js 16 made Turbopack the default bundler, the old plugins that hooked into webpack no longer fit. This guide covers what to use now, and…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 2844,
+      "domain_hit": true,
+      "domain_precision": 0.4,
+      "matched_domains": [
+        "nextjs.org"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.009,
+      "reported_cost_usd": 0.004,
+      "resolved_search_type": "",
+      "server_search_time_ms": 105.9,
+      "cost_breakdown": {
+        "base_request_usd": 0.004,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.009
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "dev-postgres-hnsw-pgvector",
+      "category": "dev_docs",
+      "query": "pgvector HNSW index creation parameters m ef_construction PostgreSQL",
+      "mode": "lite_highlights",
+      "latency_ms": 870.48,
+      "latency_samples_ms": [
+        908.17,
+        745.54,
+        870.48
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://github.com/pgvector/pgvector/blob/master/README.md",
+        "https://www.enterprisedb.com/docs/pg_extensions/pgvector/using",
+        "https://www.crunchydata.com/blog/hnsw-indexes-with-postgres-and-pgvector",
+        "https://deepwiki.com/pgvector/pgvector/2.3-creating-your-first-index",
+        "https://pgvector.app/hnsw/"
+      ],
+      "titles": [
+        "README.md",
+        "Using pgvector",
+        "HNSW Indexes with Postgres and pgvector | Crunchy Data Blog",
+        "Creating Your First Index | pgvector/pgvector | DeepWiki",
+        "pgvector HNSW Tuning: m, ef_construction and ef_search"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "2023-09-01T00:00:00.000Z",
+        "2026-01-27T16:54:01.000Z",
+        "2026-10-06T00:00:00.000Z"
+      ],
+      "snippet_preview": [
+        "## Indexing By default, pgvector performs exact nearest neighbor search, which provides perfect recall. You can add an index to use approximate nearest neighbor search, which trades some recall for speed. Unlike typical indexes, you will see different results for queries after a…",
+        "### HNSW index Hierarchical Navigable Small World (HNSW) builds a multi-layer graph structure. It offers faster query performance and better recall than IVFFlat, but requires more memory and takes longer to build. ```sql CREATE INDEX ON embeddings USING hnsw (embedding vector_co…",
+        "HNSW is cutting edge for all vector based indexing. To build an HNSW index, run something like the following: ```pgsql CREATE INDEX ON recipes USING hnsw (embedding vector_l2_ops) WITH (m = 4, ef_construction = 10); ``` These indexes will: - use approximations (not precision) -…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 3262,
+      "domain_hit": true,
+      "domain_precision": 0.4,
+      "matched_domains": [
+        "github.com",
+        "crunchydata.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.009,
+      "reported_cost_usd": 0.004,
+      "resolved_search_type": "",
+      "server_search_time_ms": 97.0,
+      "cost_breakdown": {
+        "base_request_usd": 0.004,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.009
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "biz-european-launch-vehicles",
+      "category": "company_research",
+      "query": "European small launch vehicle startups Orbex Isar Aerospace Rocket Factory Augsburg",
+      "mode": "lite_highlights",
+      "latency_ms": 758.81,
+      "latency_samples_ms": [
+        758.81,
+        1292.07,
+        713.76
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://europeanspaceflight.com/top-european-launch-companies-of-2025/",
+        "https://arstechnica.com/space/2025/07/sizing-up-the-5-companies-selected-for-europes-launcher-challenge/",
+        "https://newspaceeconomy.ca/2025/06/30/a-guide-to-europes-commercial-launch-companies/",
+        "https://www.technologyreview.com/2025/03/20/1113582/europe-is-finally-getting-serious-about-commercial-rockets/",
+        "https://www.thespacereview.com/article/5141/1"
+      ],
+      "titles": [
+        "Top European Launch Companies of 2025 - European Spaceflight",
+        "Sizing up the 5 companies selected for Europe’s launcher challenge - Ars Technica",
+        "A Guide to Europe’s Commercial Launch Providers | New Space Economy",
+        "Europe is finally getting serious about commercial rockets | MIT Technology Review",
+        "The Space Review: Liftoff for European launch startups"
+      ],
+      "published_dates": [
+        "2026-01-06T14:35:05.000Z",
+        "2025-07-09T12:48:59.000Z",
+        "2025-06-30T04:00:00.000Z",
+        "2025-03-20T18:19:14.000Z",
+        "2026-01-19T00:00:00.000Z"
+      ],
+      "snippet_preview": [
+        "Orbex closed out the year having secured a £20 million investment from the UK government in January, as well as a launch services agreement with D-Orbit covering two flights of its Prime rocket. The company does, however, appear to be trailing the other",
+        "The European Space Agency has selected five launch startups to become eligible for up to 169 million euros ($198 million) in funding to develop alternatives to Arianespace, the continent’s incumbent launch service provider. The five companies ESA selected are Isar Aerospace, Mai…",
+        "The Orbex Prime is a two-stage micro-launch vehicle engineered for the dedicated launch of small satellites. Standing 19 meters tall, the rocket incorporates ... The Orbex Prime is designed to deliver a payload of up to 180 kg into a Sun-Synchronous Orbit."
+      ],
+      "answer_text": null,
+      "payload_tokens": 2633,
+      "domain_hit": false,
+      "domain_precision": 0.0,
+      "matched_domains": [],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.009,
+      "reported_cost_usd": 0.004,
+      "resolved_search_type": "",
+      "server_search_time_ms": 128.1,
+      "cost_breakdown": {
+        "base_request_usd": 0.004,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.009
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "biz-ai-voice-tts-providers",
+      "category": "company_research",
+      "query": "low latency AI voice TTS API providers comparison ElevenLabs Deepgram Cartesia",
+      "mode": "lite_highlights",
+      "latency_ms": 751.33,
+      "latency_samples_ms": [
+        631.23,
+        751.33,
+        975.4
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://nextlevel.ai/blog/elevenlabs-vs-cartesia-vs-deepgram-aura/",
+        "https://www.cartesia.ai/learn/lowest-latency-tts-api",
+        "https://sekin.in/select-a-real-time-voice-ai-api-by-latency-cost-and-quality/",
+        "https://apidog.com/blog/best-low-latency-tts-apis-voice-agents/",
+        "https://zian.ai/fastest-tts-for-voice-agents-latency-compared/"
+      ],
+      "titles": [
+        "ElevenLabs, Cartesia or Deepgram Aura? Choosing Voice TTS",
+        "Lowest latency TTS API: how fast streaming models compare | Cartesia",
+        "Cartesia vs Deepgram vs ElevenLabs: Real-Time Voice AI API Comparison (2026)",
+        "Top 10 Best Low-Latency TTS APIs for Voice Agents",
+        "Fastest TTS for Voice Agents: Latency Compared - Zian AI"
+      ],
+      "published_dates": [
+        null,
+        "2026-12-08T00:00:00.000Z",
+        "2026-10-18T12:17:30.000Z",
+        "2026-12-07T00:00:00.000Z",
+        "2026-09-10T15:24:07.000Z"
+      ],
+      "snippet_preview": [
+        "## Latency: three vendor claims, measured three different ways Each vendor publishes a headline number, but none of them is measured the same way: - ElevenLabs lists ~75 ms for Flash and a ~100 ms median inference latency for v4 Turbo, with the footnote \"Excluding application &…",
+        "They time different intervals. A number is only comparable with another when the start of the clock, the end of the clock, the place it was measured and the percentile all match. The differences that move the figure most: ... Model latency, the server’s first byte and the first…",
+        "For a conversational application, start by defining “latency.” A model-inference number, time to first byte (TTFB), first playable audio and end-to-end response time are different measurements. Cartesia advertises first audio in under 90 milliseconds, while its documentation des…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 2802,
+      "domain_hit": true,
+      "domain_precision": 0.2,
+      "matched_domains": [
+        "cartesia.ai"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.009,
+      "reported_cost_usd": 0.004,
+      "resolved_search_type": "",
+      "server_search_time_ms": 95.2,
+      "cost_breakdown": {
+        "base_request_usd": 0.004,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.009
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "biz-agent-eval-frameworks",
+      "category": "company_research",
+      "query": "LLM agent evaluation observability frameworks Braintrust LangSmith Arize Phoenix",
+      "mode": "lite_highlights",
+      "latency_ms": 687.8,
+      "latency_samples_ms": [
+        687.8,
+        662.99,
+        727.11
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://www.cipherprojects.com/blog/posts/langsmith-vs-phoenix-vs-braintrust/",
+        "https://www.noahsheldon.dev/blog/agent-evaluation-observability-tools-comparison",
+        "https://newruntime.com/analysis/guide-agent-observability-tools/",
+        "https://kanopylabs.com/blog/langsmith-vs-braintrust-vs-arize-llm-observability",
+        "https://arize.com/resources/llm-and-agent-evaluation-platforms/"
+      ],
+      "titles": [
+        "LangSmith vs Arize Phoenix vs Braintrust (2026): Tracing, Evals, and CI for Production Agents | Cipher Projects",
+        "LangSmith vs Langfuse vs Phoenix vs Braintrust for Agent Evaluation | Noah Sheldon",
+        "Tracing agents: Langfuse, LangSmith, Braintrust, Phoenix - New Runtime",
+        "LangSmith vs Braintrust vs Arize: LLM Observability Compared - Kanopy Labs",
+        "7 Best LLM Evaluation Platforms Compared (2026) | Arize"
+      ],
+      "published_dates": [
+        "2026-07-17T00:00:00.000Z",
+        "2026-12-06T00:00:00.000Z",
+        "2026-11-05T09:00:00.000Z",
+        "2026-04-29T00:00:00.000Z",
+        "2026-07-31T00:12:00.000Z"
+      ],
+      "snippet_preview": [
+        "| Decision area | LangSmith | Arize Phoenix | Braintrust | | --- | --- | --- | --- | | Primary strength | LangChain and LangGraph tracing and debugging | Open, OpenTelemetry aligned tracing and evaluation primitives | Evaluation, experiments, datasets, and CI gates | | Best team…",
+        "Use one ... - Can a developer follow the ... - Can a reviewer label a trace and add it to a dataset? - Can offline experiments compare prompt or model changes on the same cases? ... - Can you export traces and evaluation results if you change tools?",
+        "All four accept ... Loop ... Phoenix accepts traces over OpenTelemetry (OTLP) and auto-instruments LlamaIndex, LangChain, DSPy, Mastra, Vercel AI SDK, OpenAI, Bedrock, Anthropic in Python, TypeScript and Java via OpenInference. ... agas"
+      ],
+      "answer_text": null,
+      "payload_tokens": 2403,
+      "domain_hit": true,
+      "domain_precision": 0.2,
+      "matched_domains": [
+        "arize.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.009,
+      "reported_cost_usd": 0.004,
+      "resolved_search_type": "",
+      "server_search_time_ms": 114.9,
+      "cost_breakdown": {
+        "base_request_usd": 0.004,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.009
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "biz-serverless-postgres",
+      "category": "company_research",
+      "query": "serverless PostgreSQL branching pricing comparison Neon Supabase Turso",
+      "mode": "lite_highlights",
+      "latency_ms": 779.04,
+      "latency_samples_ms": [
+        847.86,
+        734.54,
+        779.04
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://neon.com/faqs/postgres-platforms-database-branching-git",
+        "https://zandigital.in/ai-agent-database-pricing",
+        "https://devops-daily.com/posts/best-branching-databases-2027",
+        "https://mani1000.tistory.com/78",
+        "https://dev.to/neotsangbrief/b2b-serverless-postgres-and-database-metering-supabase-vs-neon-vs-planetscale-55id"
+      ],
+      "titles": [
+        "Which Postgres platforms support branching a database like Git? - Neon FAQs",
+        "Database for AI Agents: Neon vs Supabase vs PlanetScale",
+        "Best Branching Databases in 2027: What a Branch Copies, How Fast It Is, and What 100 Branches Cost",
+        "Ten Preview Branches = $1,177/Year: Supabase vs Neon vs PlanetScale vs Turso in 2026 (Pricing, Branching & Hidden TCO Traps)",
+        "B2B Serverless Postgres and Database Metering: Supabase vs Neon vs PlanetScale - DEV Community"
+      ],
+      "published_dates": [
+        "2026-04-25T00:00:00.000Z",
+        "2026-10-19T00:00:00.000Z",
+        "2026-12-14T07:07:00.000Z",
+        "2026-12-03T12:13:41.000Z",
+        "2026-12-27T21:44:34.000Z"
+      ],
+      "snippet_preview": [
+        "Neon, Supabase, and Xata all support Git-style Postgres branching. Lakebase Postgres branches are copy-on-write at the storage layer: a new branch starts as a pointer to the parent's state and stores only the pages it changes. Creating a branch takes seconds regardless of databa…",
+        "How branching is priced, from each vendor's documentation | Vendor | Branch price | Branch limits | Catch | | --- | --- | --- | --- | | Turso | No added usage cost | No branch quota on the pricing page | SQLite semantics, not Postgres | | Neon | 10 included on Launch, 25 on Scal…",
+        "Prices and limits come from each vendor's live pricing page or docs, read on 9 December 2026 (verified on 2026-12-09; PlanetScale re-checked on 11 and 13 December 2026) and linked in each section. They change often: Neon's plans page changed the day before we read it, and Xata a…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 3207,
+      "domain_hit": false,
+      "domain_precision": 0.0,
+      "matched_domains": [],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.009,
+      "reported_cost_usd": 0.004,
+      "resolved_search_type": "",
+      "server_search_time_ms": 104.1,
+      "cost_breakdown": {
+        "base_request_usd": 0.004,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.009
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "biz-code-sandbox-apis",
+      "category": "company_research",
+      "query": "AI code interpreter sandbox API E2B Modal Daytona microVM execution",
+      "mode": "lite_highlights",
+      "latency_ms": 906.14,
+      "latency_samples_ms": [
+        906.14,
+        824.4,
+        944.68
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://blog.logrocket.com/comparing-ai-agent-sandbox-platforms-e2b-modal-daytona-and-more/",
+        "https://fleetkit.dev/guides/sandbox-platform",
+        "https://glintbase.dev/blog/e2b-vs-modal-vs-daytona-comparison",
+        "https://adk-rust.com/en/docs/sandbox/remote-providers",
+        "https://modal.com/resources/best-microvm-sandboxes-ai-code-execution"
+      ],
+      "titles": [
+        "Comparing AI agent sandbox platforms: E2B, Modal, Daytona, and more - LogRocket Blog",
+        "Sandbox Platform Guide: E2B, Modal, Daytona, MicroVMs",
+        "E2B vs Modal vs Daytona: Sandboxes Compared | Glintbase",
+        "Remote Sandbox Providers - ADK-Rust Documentation | ADK-Rust",
+        "Best microVM Sandboxes for AI Code Execution in 2026 | Modal Blog"
+      ],
+      "published_dates": [
+        "2026-08-04T13:00:54.000Z",
+        "2026-11-16T00:00:00.000Z",
+        "2026-10-07T00:00:00.000Z",
+        null,
+        null
+      ],
+      "snippet_preview": [
+        "# E2B ... result = sbx.commands.run(\"echo hello\") print(result.stdout) sbx.kill() ``` ... # Daytona ... daytona = ... sandbox = daytona.create() result = sandbox.process.exec(\"echo hello\") print(result.result) daytona.delete(sandbox) ```",
+        "Managed sandbox platforms wrap these runtimes into APIs and SDKs so applications and agents can create, inspect, pause, and destroy environments on demand. ... E2B (documented as of October 30, 2026) runs sandboxes as on-demand Linux VMs built on Firecracker. An E2B sandbox can…",
+        "Each sandbox exposes a minimal, streamlined interface for filesystem operations, process execution, and code execution cells. E2B does not pretend to be an interactive developer workstation—it is a secure, disposable interpreter for LLM reasoning steps."
+      ],
+      "answer_text": null,
+      "payload_tokens": 3233,
+      "domain_hit": true,
+      "domain_precision": 0.2,
+      "matched_domains": [
+        "modal.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.009,
+      "reported_cost_usd": 0.004,
+      "resolved_search_type": "",
+      "server_search_time_ms": 109.3,
+      "cost_breakdown": {
+        "base_request_usd": 0.004,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.009
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "news-ai-agents-mcp",
+      "category": "recent_news",
+      "query": "Model Context Protocol MCP enterprise adoption security updates",
+      "mode": "lite_highlights",
+      "latency_ms": 797.18,
+      "latency_samples_ms": [
+        758.26,
+        876.9,
+        797.18
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://blogs.cisco.com/security/do-your-agents-mcp-servers-pass-the-new-cis-benchmark-test-them-with-our-open-source-prober",
+        "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+        "https://openid.net/securing-ai-agents-mcp-interoperability-results-at-gartner/",
+        "https://blog.modelcontextprotocol.io/posts/enterprise-managed-auth/",
+        "https://labs.cloudsecurityalliance.org/research/csa-research-note-mcp-transport-trust-gap-20261109-csa-style/"
+      ],
+      "titles": [
+        "Cisco's Open-Source Prober Helps Govern MCP Server Risk for Enterprise AI Readiness - Cisco Blogs",
+        "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore | Artificial Intelligence",
+        "Securing AI agents: MCP interoperability results at Gartner",
+        "Enterprise-Managed Authorization: Zero-touch OAuth for MCP | Model Context Protocol Blog",
+        "MCP’s Transport Trust Gap: Security Implications and Guidance – Lab Space"
+      ],
+      "published_dates": [
+        "2026-12-18T16:00:36.000Z",
+        "2026-12-28T18:05:17.000Z",
+        "2026-12-08T14:29:23.000Z",
+        "2026-06-18T17:00:00.000Z",
+        "2026-11-09T13:48:02.000Z"
+      ],
+      "snippet_preview": [
+        "Its audits assume access to the server’s configuration and logs, and to the organization’s enterprise gateway. Many of the MCP servers agents use give no such access, yet the organization using them bears all of the risk. ... The CIS MCP Benchmark Prober, an open-source tool we…",
+        "## Results - Broad adoption – Nearly 6,500 team members, plus agents built by teams across WEX, use the gateway, both on behalf of users and as themselves. - Growing usage – Production AgentCore gateways have run since May 2026. In the 90 days ending December 1, 2026, production…",
+        "The OpenID Foundation’s AI Identity Management Community Group has partnered with Gartner on an interoperability test of open standards for securing Model Context Protocol (MCP). Participants have been testing their implementations against each other since the summer. Thirty-two…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 2516,
+      "domain_hit": true,
+      "domain_precision": 0.2,
+      "matched_domains": [
+        "blog.modelcontextprotocol.io"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.009,
+      "reported_cost_usd": 0.004,
+      "resolved_search_type": "",
+      "server_search_time_ms": 116.9,
+      "cost_breakdown": {
+        "base_request_usd": 0.004,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.009
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "news-frontier-ai-funding",
+      "category": "recent_news",
+      "query": "AI infrastructure chip funding data center expansion 2026",
+      "mode": "lite_highlights",
+      "latency_ms": 826.27,
+      "latency_samples_ms": [
+        826.27,
+        730.24,
+        852.87
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://about.bnef.com/insights/data-centers/financing-compute-the-1-8-trillion-bet-on-ai-data-centers/",
+        "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+        "https://www.wsj.com/tech/oracle-broadcom-and-spacex-seek-blockbuster-debt-deals-to-pay-for-ai-chips-848e8032",
+        "https://www.datacenterfrontier.com/machine-learning/news/55409580/ai-infrastructures-next-phase-capital-power-and-the-right-to-build",
+        "https://cib.bnpparibas/ai-infrastructure-investment-2026/"
+      ],
+      "titles": [
+        "Financing Compute: The $1.8 Trillion Bet on AI Data Centers | BloombergNEF",
+        "Oracle lines up to $15.7 billion to buy OpenAI chips, report says",
+        "Exclusive | Oracle, Broadcom and SpaceX Seek Blockbuster Debt Deals to Pay for AI Chips - WSJ",
+        "AI Infrastructure’s Next Phase: Capital, Power and the Right to Build | Data Center Frontier",
+        "AI infrastructure investment 2026: inside the USD1 trillion build-out - BNP Paribas CIB"
+      ],
+      "published_dates": [
+        "2026-11-19T22:17:43.000Z",
+        "2026-12-30T06:23:11.000Z",
+        "2026-10-07T21:01:00.000Z",
+        "2026-10-05T00:00:00.000Z",
+        "2026-10-05T09:53:11.000Z"
+      ],
+      "snippet_preview": [
+        "November 19, 2026 ### Key Takeaways: - $794 billion: Capital raised by data center developers between 3Q 2025 and 1H 2026 - 56%: Share of colocation financing from private markets in 1H 2026 - 18x: The year-over-year increase in neocloud maturing debt between 2029 and 2030 ### E…",
+        "Published Wed, Dec 30 ... Oracle Add To Watchlist has arranged to borrow up to $15.7 billion from Broadcom Add To Watchlist to buy OpenAI's custom Jalapeño chips, The Information reported, citing two people familiar with the deal. Under the arrangement, Oracle could buy the chip…",
+        "Big players in artificial intelligence are lining up a series of blockbuster financing deals to pay for computing hardware, part of a rush for capital as data-center build-outs race forward. In recent weeks, Broadcom has been working to arrange more than $50 billion in financing…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 2362,
+      "domain_hit": true,
+      "domain_precision": 0.4,
+      "matched_domains": [
+        "cnbc.com",
+        "wsj.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.009,
+      "reported_cost_usd": 0.004,
+      "resolved_search_type": "",
+      "server_search_time_ms": 118.6,
+      "cost_breakdown": {
+        "base_request_usd": 0.004,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.009
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "news-eu-ai-act",
+      "category": "recent_news",
+      "query": "EU AI Act compliance enforcement GPAI rules 2026",
+      "mode": "lite_highlights",
+      "latency_ms": 768.0,
+      "latency_samples_ms": [
+        768.0,
+        703.53,
+        773.1
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers",
+        "https://digital-strategy.ec.europa.eu/en/faqs/questions-and-answers-code-practice-general-purpose-ai",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1755",
+        "https://www.matheson.com/insights/the-european-commissions-first-use-of-ai-act-enforcement-powers/",
+        "https://iapp.org/news/a/takeaways-for-gpai-providers-from-the-ai-office-s-first-requests-for-information"
+      ],
+      "titles": [
+        "Guidelines for providers of general-purpose AI models | Shaping Europe’s digital future",
+        "Questions and answers on the code of practice for General-Purpose AI | Shaping Europe’s digital future",
+        "Commission Implementing Regulation (EU) 2026/1755 of 20 July 2026 on detailed arrangements for the conduct of certain proceedings by the Commission pursuant to Regulation (EU) 2024/1689 of the European Parliament and of the Council",
+        "The European Commission’s first use of EU AI Act investigatory powers | Insights | Matheson",
+        "Takeaways for GPAI providers from the AI Office's first requests for information | IAPP"
+      ],
+      "published_dates": [
+        "2026-11-25T00:00:00.000Z",
+        "2026-07-20T00:00:00.000Z",
+        "2026-07-20T00:00:00.000Z",
+        "2026-09-25T09:08:47.000Z",
+        "2026-11-30T16:46:16.000Z"
+      ],
+      "snippet_preview": [
+        "The guidelines on the scope of obligations for providers of general-purpose AI (GPAI) models (available in the 24 EU official languages) help actors in the AI ecosystem understand whether the obligations apply to them and what is expected of them, ensuring they can innovate with…",
+        "The Code has three chapters: Transparency and Copyright, both addressing all providers of general-purpose AI models, and Safety and Security, relevant only to a limited number of providers of the most advanced models, subject to the AI Act's obligations for providers of general-…",
+        "Article 5 Opening of proceedings 1. The Commission may initiate proceedings in view of the possible adoption of decisions pursuant to Article 101(1) of Regulation (EU) 2024/1689 in respect of relevant conduct by providers of general-purpose AI models set out in that Article. 2.…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 2481,
+      "domain_hit": true,
+      "domain_precision": 0.6,
+      "matched_domains": [
+        "digital-strategy.ec.europa.eu",
+        "iapp.org"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.009,
+      "reported_cost_usd": 0.004,
+      "resolved_search_type": "",
+      "server_search_time_ms": 131.7,
+      "cost_breakdown": {
+        "base_request_usd": 0.004,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.009
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "news-european-space-launches",
+      "category": "recent_news",
+      "query": "Ariane 6 or European rocket launch mission update 2026",
+      "mode": "lite_highlights",
+      "latency_ms": 782.91,
+      "latency_samples_ms": [
+        782.91,
+        700.37,
+        871.83
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://newsroom.arianespace.com/flight-va272-launch-update-543452/",
+        "https://www.numerama.com/sciences/2408879-ariane-6-loupe-son-ultime-creneau-de-2026-la-fusee-vega-c-lui-vole-la-vedette-avec-un-tir-parfaitement-reussi.html",
+        "https://newsroom.arianespace.com/mission-va272-ariane-6-launch-rescheduled-for-december-19-2026/",
+        "https://air-cosmos.latribune.fr/article/espace/51840759148161/ariane-6-n-aura-vole-que-cinq-fois-cette-annee",
+        "https://newsroom.arianespace.com/flight-va272-launch-update/"
+      ],
+      "titles": [
+        "Flight VA272: Launch update | Newsroom Arianespace",
+        "Ariane 6 loupe son ultime créneau de 2026, la fusée Vega C lui vole la vedette avec un tir parfaitement réussi - Numerama",
+        "Mission VA272: Ariane 6 Launch Rescheduled for December 19, 2026 | Newsroom Arianespace",
+        "Ariane 6 n’aura volé que cinq fois cette année",
+        "Flight VA272: Launch update | Newsroom Arianespace"
+      ],
+      "published_dates": [
+        "2026-12-22T18:51:41.000Z",
+        "2026-12-28T13:56:47.000Z",
+        "2026-12-18T21:23:01.000Z",
+        "2026-12-23T11:10:00.000Z",
+        "2026-12-18T08:40:00.000Z"
+      ],
+      "snippet_preview": [
+        "Flight VA272: Launch update | Newsroom Arianespace # Flight VA272: Launch update Ariane 6 22.12.2026 Following the technical event that occurred on Tuesday, December 22<sup>nd</sup>, affecting the launcher's ground support means, decision has been taken to reschedule VA272 launc…",
+        "Publié le 28 décembre 2026 à 14h56 # Ariane 6 loupe son ultime créneau de 2026, la fusée Vega C lui vole la vedette avec un tir parfaitement réussi ... Julien Lausson ... Une fusée Vega C a placé en orbite six satellites radar italiens Nimbus SAR ce lundi 28 décembre 2026, depui…",
+        "# Mission VA272: Ariane 6 Launch Rescheduled for December 19, 2026 Ariane 6 18.12.2026 Following the technical event that occurred on December 17 during the launch chronology, teams have carried out the necessary analyses and checks to prepare for the restart of launch operation…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 2304,
+      "domain_hit": true,
+      "domain_precision": 0.6,
+      "matched_domains": [
+        "newsroom.arianespace.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.009,
+      "reported_cost_usd": 0.004,
+      "resolved_search_type": "",
+      "server_search_time_ms": 135.3,
+      "cost_breakdown": {
+        "base_request_usd": 0.004,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.009
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "news-open-weight-llms",
+      "category": "recent_news",
+      "query": "open weight LLM release benchmark announcement 2026",
+      "mode": "lite_highlights",
+      "latency_ms": 720.33,
+      "latency_samples_ms": [
+        683.96,
+        801.79,
+        720.33
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://www.aboutamazon.com/amazon-ergo",
+        "https://venturebeat.com/technology/better-than-deepseek-xiaomis-mimo-v2-6-pro-debuts-as-the-top-open-weights-model-in-the-world-alongside-cheaper-v2-6-flash",
+        "https://artificialanalysis.ai/articles/nvidia-nemotron-3-super-the-new-leader-in-open-efficient-intelligence",
+        "https://www.nii.ac.jp/en/news/release/2026/0403.html",
+        "https://aleph-alpha.com/en/blog/bienenelfe-has-landed-a-sovereign-open-weight-model/"
+      ],
+      "titles": [
+        "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
+        "'Better than DeepSeek': Xiaomi's MiMo-V2.6-Pro debuts as the top open weights model in the world alongside cheaper V2.6-Flash | VentureBeat",
+        "NVIDIA Nemotron 3 Super: The new leader in open, efficient intelligence | Artificial Analysis",
+        "Release of New Japanese LLMs, \"LLM-jp-4 8B\" and \"LLM-jp-4 32B-A3B\", Trained on a High-Quality Corpus of Approximately 12 Trillion Tokens under an Open-Source LicenseSurpassing GPT-4o and Qwen3-8B on Several Standard Benchmarks - National Institute of Informatics",
+        "Bienenelfe Has Landed: A Sovereign Open-Weight Model — Aleph Alpha"
+      ],
+      "published_dates": [
+        "2026-12-01T17:45:05.000Z",
+        "2026-09-22T01:30:26.000Z",
+        "2026-03-11T00:00:00.000Z",
+        "2026-04-03T00:00:00.000Z",
+        "2026-10-03T00:00:00.000Z"
+      ],
+      "snippet_preview": [
+        "Written by Amazon Frontier Model Research (FMR) Published: December 01, 2026 Today we are introducing Amazon Ergo, an agentic reasoning model built for real-world work. We’ve designed Ergo to excel at enterprise agent and software development work while being one of the fastest…",
+        "6:30 pm, PT, September 21, 2026 ... In a surprising upset, Chinese electric car and consumer electronics manufacturer Xiaomi has released the latest version of its growing family of MiMo language models, and MiMo-V2.6-Pro has arrived as the top-performing open-weight model in th…",
+        "March 11, 2026 # NVIDIA Nemotron 3 Super: The new leader in open, efficient intelligence NVIDIA has released Nemotron 3 Super, a 120B (12B active) open weights reasoning model using a hybrid Mamba-Transformer MoE architecture. We were given access to this model ahead of launch,…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 3171,
+      "domain_hit": true,
+      "domain_precision": 0.2,
+      "matched_domains": [
+        "venturebeat.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.009,
+      "reported_cost_usd": 0.004,
+      "resolved_search_type": "",
+      "server_search_time_ms": 141.6,
+      "cost_breakdown": {
+        "base_request_usd": 0.004,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.009
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "tech-hallucination-verification",
+      "category": "tech_lookup",
+      "query": "LLM hallucination detection factual verification FActScore atomic facts paper",
+      "mode": "lite_highlights",
+      "latency_ms": 862.9,
+      "latency_samples_ms": [
+        958.29,
+        862.9,
+        777.76
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://aclanthology.org/2023.emnlp-main.741/",
+        "https://arxiv.org/abs/2305.14251",
+        "https://arxiv.org/pdf/2305.14251v2.pdf",
+        "https://par.nsf.gov/biblio/10523436-factscore-fine-grained-atomic-evaluation-factual-precision-long-form-text-generation",
+        "https://ai.meta.com/research/publications/factscore-fine-grained-atomic-evaluation-of-factual-precision-in-long-form-text-generation/"
+      ],
+      "titles": [
+        "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation - ACL Anthology",
+        "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation",
+        "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation",
+        "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation | NSF Public Access Repository",
+        "FactScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation | Research - AI at Meta"
+      ],
+      "published_dates": [
+        null,
+        "2023-01-01T00:00:00.000Z",
+        "2023-10-11T00:00:00.000Z",
+        "2023-01-01T00:00:00.000Z",
+        "2023-11-17T00:00:00.000Z"
+      ],
+      "snippet_preview": [
+        "Evaluating the factuality of long-form text generated by large language models ... Since human evaluation is costly, we also introduce an automated model that estimates FACTSCORE using retrieval and a strong language model, with less than a 2% error rate.",
+        "of ... the following: ... importance, following Krishna et al. (2023). ... overlap with each other. ... (Section 3.3). ... assumptions hold or may not hold in more detail in ... or generates text with fewer facts may have a higher",
+        "### 3.1 Definition FActScore is based on two key ideas. Key idea 1: Atomic fact as a unit. Long-form text consists of many pieces of information that can each be either true or false. Prior work has explored using a sentence as a unit; however, even a single sentence is a mix of…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 2941,
+      "domain_hit": true,
+      "domain_precision": 0.6,
+      "matched_domains": [
+        "aclanthology.org",
+        "arxiv.org"
+      ],
+      "term_coverage": 0.6667,
+      "missing_terms": [
+        "hallucination"
+      ],
+      "est_cost_usd": 0.009,
+      "reported_cost_usd": 0.004,
+      "resolved_search_type": "",
+      "server_search_time_ms": 143.0,
+      "cost_breakdown": {
+        "base_request_usd": 0.004,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.009
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "tech-rag-citation-eval",
+      "category": "tech_lookup",
+      "query": "evaluating RAG groundedness citation faithfulness RAGAS ALCE paper",
+      "mode": "lite_highlights",
+      "latency_ms": 714.73,
+      "latency_samples_ms": [
+        694.83,
+        714.73,
+        730.9
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://aclanthology.org/2023.emnlp-main.398/",
+        "https://aclanthology.org/2024.eacl-demo.16.pdf",
+        "https://arxiv.org/abs/2309.15217",
+        "https://arxiv.org/html/2309.15217",
+        "https://github.com/princeton-nlp/ALCE/"
+      ],
+      "titles": [
+        "Enabling Large Language Models to Generate Text with Citations - ACL Anthology",
+        "RAGAs: Automated Evaluation of Retrieval Augmented Generation",
+        "Ragas: Automated Evaluation of Retrieval Augmented Generation",
+        "Ragas: Automated Evaluation of Retrieval Augmented Generation",
+        "princeton-nlp/ALCE"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "2023-09-26T00:00:00.000Z",
+        "2025-04-28T00:00:00.000Z",
+        null
+      ],
+      "snippet_preview": [
+        "##### Abstract Large language models (LLMs) have emerged as a widely-used tool for information seeking, but their generated outputs are prone to hallucination. In this work, our aim is to allow LLMs to generate text with citations, improving their factual correctness and verifia…",
+        "We introduce RAGAs1 (**R**etrieval **A**ugmented **G**eneration **A**ssessment), a framework for reference-free evaluation of Retrieval Aug- ... RAG sys- tems are composed of a retrieval module and an LLM based generation module. They provide LLMs with knowledge from a reference…",
+        "First, **Faithfulness** refers to the idea that the an- swer should be grounded in the given context. This is important to avoid hallucinations, and to ensure ... for the generated answer. ... made in the answer can be inferred from the con- text."
+      ],
+      "answer_text": null,
+      "payload_tokens": 2771,
+      "domain_hit": true,
+      "domain_precision": 1.0,
+      "matched_domains": [
+        "aclanthology.org",
+        "arxiv.org",
+        "github.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.009,
+      "reported_cost_usd": 0.004,
+      "resolved_search_type": "",
+      "server_search_time_ms": 136.1,
+      "cost_breakdown": {
+        "base_request_usd": 0.004,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.009
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "tech-bm25-dense-hybrid",
+      "category": "tech_lookup",
+      "query": "hybrid retrieval BM25 dense embeddings Reciprocal Rank Fusion RRF evaluation",
+      "mode": "lite_highlights",
+      "latency_ms": 752.56,
+      "latency_samples_ms": [
+        752.56,
+        660.6,
+        1098.12
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://dl.acm.org/doi/full/10.1145/3596512",
+        "https://doi.org/10.1109/punecon67554.2025.11379254",
+        "https://doi.org/10.25258/ijddt.16.59s.94",
+        "https://arxiv.org/abs/2504.05324",
+        "https://ceur-ws.org/Vol-4173/T3-7.pdf"
+      ],
+      "titles": [
+        "An Analysis of Fusion Functions for Hybrid Retrieval | ACM Transactions on Information Systems",
+        "Evaluating Lexical, Dense, and Hybrid Retrieval Pipelines for RAG",
+        "Sparse-Dense Fusion with Reciprocal Rank Fusion for HallucinationMitigated Clinical Knowledge Retrieval",
+        "Hybrid Retrieval for Hallucination Mitigation in Large Language Models: A Comparative Analysis",
+        "Reciprocal Rank Fusion Based Hybrid Dense–Sparse Information Retrieval on Code-Mixed Banglish Social Media Text"
+      ],
+      "published_dates": [
+        "2023-08-18T00:00:00.000Z",
+        "2025-12-12T00:00:00.000Z",
+        "2026-06-29T00:00:00.000Z",
+        "2025-02-28T00:00:00.000Z",
+        null
+      ],
+      "snippet_preview": [
+        "### Abstract We study hybrid search in text retrieval where lexical and semantic search are fused together with the intuition that the two are complementary in how they model relevance. In particular, we examine fusion by a convex combination of lexical and semantic scores, as w…",
+        "## Abstract This paper presents a systematic evaluation of lexical, dense, and hybrid retrieval pipelines for retrieval-augmented generation (RAG) under matched, reproducible conditions. Using the BEIR Natural Questions benchmark with judged-document–aware sampling, we jointly a…",
+        "Table 5 presents the main retrieval results averaged across 10 ... BM25 (median p = 0.003, significant in 10/10 runs), Hybrid vs. FAISS (median p < 0.001, significant in 10/10 runs), and BM25 vs. FAISS (median p = 0.042, significant in 8/10 runs)."
+      ],
+      "answer_text": null,
+      "payload_tokens": 3500,
+      "domain_hit": true,
+      "domain_precision": 0.2,
+      "matched_domains": [
+        "arxiv.org"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.009,
+      "reported_cost_usd": 0.004,
+      "resolved_search_type": "",
+      "server_search_time_ms": 128.2,
+      "cost_breakdown": {
+        "base_request_usd": 0.004,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.009
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "tech-agent-search-benchmark",
+      "category": "tech_lookup",
+      "query": "web search benchmark for AI agents SimpleQA BrowseComp evaluation methodology",
+      "mode": "lite_highlights",
+      "latency_ms": 749.93,
+      "latency_samples_ms": [
+        710.79,
+        833.75,
+        749.93
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://openai.com/index/introducing-simpleqa/",
+        "https://parallel.ai/articles/how-we-evaluate-web-search-apis",
+        "https://artificialanalysis.ai/methodology/search-api",
+        "https://cdn.openai.com/papers/simpleqa.pdf",
+        "https://github.com/brave/brave-search-evals/"
+      ],
+      "titles": [
+        "Introducing SimpleQA | OpenAI",
+        "Search API Benchmark: How We Evaluate Web Search APIs | Parallel",
+        "Artificial Analysis Search Index: Search API Benchmarking Methodology | Artificial Analysis",
+        "Measuring short-form factuality in",
+        "brave/brave-search-evals"
+      ],
+      "published_dates": [
+        "2024-10-30T00:00:00.000Z",
+        "2026-09-28T22:03:35.000Z",
+        null,
+        null,
+        null
+      ],
+      "snippet_preview": [
+        "We hired AI trainers to browse the web and create short, fact-seeking questions and corresponding answers. To be included in the dataset, each question had to meet a strict set of criteria: it must have a single, indisputable answer for easy grading; the",
+        "We run every provider twice, once with an expensive agent and once with a cheap one, because agents in production come in both shapes. ... ** SimpleQA Verified** measures short factual lookups. Our page describes it as “a 1,000-question refinement of OpenAI’s SimpleQA with corre…",
+        "## Overview Search API Bench evaluates search providers in an agentic search setting. The benchmark is a provider-swap comparison. Every sample uses the same candidate answer model and benchmark task, and varies only the search provider. We evaluate results using a single answer…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 2707,
+      "domain_hit": true,
+      "domain_precision": 0.6,
+      "matched_domains": [
+        "openai.com",
+        "cdn.openai.com",
+        "github.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.009,
+      "reported_cost_usd": 0.004,
+      "resolved_search_type": "",
+      "server_search_time_ms": 117.7,
+      "cost_breakdown": {
+        "base_request_usd": 0.004,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.009
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "tech-prompt-caching-kv",
+      "category": "tech_lookup",
+      "query": "LLM prefix caching KV cache PagedAttention vLLM memory efficiency paper",
+      "mode": "lite_highlights",
+      "latency_ms": 788.4,
+      "latency_samples_ms": [
+        651.09,
+        788.4,
+        807.94
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://arxiv.org/abs/2309.06180",
+        "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2026/EECS-2026-206.pdf",
+        "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2025/Archive/EECS-2025-192.pdf",
+        "https://dl.acm.org/doi/pdf/10.1145/3600006.3613165",
+        "https://docs.vllm.ai/en/stable/design/prefix_caching/"
+      ],
+      "titles": [
+        "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+        "Building Open Source Inference Serving Systems",
+        "Contents",
+        "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+        "Automatic Prefix Caching - vLLM"
+      ],
+      "published_dates": [
+        "2023-10-03T00:00:00.000Z",
+        null,
+        null,
+        null,
+        "2026-06-23T00:00:00.000Z"
+      ],
+      "snippet_preview": [
+        "### 4.1. PagedAttention To address the memory challenges in §3, we introduce PagedAttention, an attention algorithm inspired by the classic idea of paging (Kilburn et al., 1962) in operating systems. Unlike the traditional attention algorithms, PagedAttention allows storing cont…",
+        "prefix lengths of 10,000, 50,000, and 100,000 tokens, comparing **cold** ... **warm** (cache hit) TTFT across 3 runs. ... TTFT falls from **534 ms to 53 ms** at 10K tokens, from **2,001 ms to 150 ms** at 50K, and from **4,535 ms to 281 ms** at 100K.",
+        "For the prefix that hits the cache, the scheduler can skip computation and directly use the cached KV values through the block tables in PagedAttention [46 ... num computed tokens *← L*cached*,* ∆ = *L*prompt *− L*cached*.* The initialization of num"
+      ],
+      "answer_text": null,
+      "payload_tokens": 3009,
+      "domain_hit": true,
+      "domain_precision": 0.6,
+      "matched_domains": [
+        "arxiv.org",
+        "dl.acm.org",
+        "docs.vllm.ai"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.009,
+      "reported_cost_usd": 0.004,
+      "resolved_search_type": "",
+      "server_search_time_ms": 150.5,
+      "cost_breakdown": {
+        "base_request_usd": 0.004,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.009
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "dev-stripe-webhooks",
+      "category": "dev_docs",
+      "query": "Stripe verify webhook signature raw body Node.js",
+      "mode": "auto_highlights",
+      "latency_ms": 844.24,
+      "latency_samples_ms": [
+        930.66,
+        844.24,
+        761.94
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://github.com/stripe/stripe-node/blob/master/examples/webhook-signing/express/main.ts",
+        "https://github.com/stripe/stripe-node",
+        "https://docs.stripe.com/webhooks",
+        "https://docs.stripe.com/events/set-up-events",
+        "https://github.com/stripe/stripe-node/blob/master/examples/webhook-signing/nextjs/pages/api/webhooks.ts"
+      ],
+      "titles": [
+        "examples/webhook-signing/express/main.ts",
+        "stripe/stripe-node",
+        "Receive Stripe events in your webhook endpoint | Stripe Documentation",
+        "Set up events | Stripe Documentation",
+        "examples/webhook-signing/nextjs/pages/api/webhooks.ts"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "snippet_preview": [
+        "# examples/webhook-signing/express/main.ts - Branch: master - Repository: stripe/stripe-node --- #!/usr/bin/env -S npm run-script run import Stripe from 'stripe'; import express from 'express'; import env from 'dotenv'; import {AddressInfo} from 'net'; env.config(); const stripe…",
+        "### Webhook signing Stripe can optionally sign the webhook events it sends to your endpoint, allowing you to validate that they were not sent by a third-party. You can read more about it here. Please note that you must pass the _raw_ request body, exactly as received from Stripe…",
+        "### Create an event destination for your webhook endpoint To create a new webhook endpoint in the Dashboard: 1. Open the Webhooks tab in Workbench. 2. Click Create an event destination. 3. Select Your account to listen to events from your own account. 4. Choose the payload forma…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 2638,
+      "domain_hit": true,
+      "domain_precision": 0.4,
+      "matched_domains": [
+        "docs.stripe.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 208.3,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "dev-supabase-rls-pgtap",
+      "category": "dev_docs",
+      "query": "Supabase Row Level Security RLS policies testing with pgTAP",
+      "mode": "auto_highlights",
+      "latency_ms": 813.61,
+      "latency_samples_ms": [
+        780.7,
+        902.49,
+        813.61
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://supabase.com/docs/guides/database/postgres/testing-row-level-security",
+        "https://supabase.com/docs/guides/database/postgres/row-level-security",
+        "https://supabase.com/docs/guides/local-development/testing/pgtap-extended",
+        "https://supabase.com/docs/guides/database/extensions/pgtap",
+        "https://helpmetest.com/blog/supabase-rls-policy-testing/"
+      ],
+      "titles": [
+        "Test Row Level Security policies with pgTAP | Supabase Docs",
+        "Row Level Security | Supabase Docs",
+        "Advanced pgTAP Testing | Supabase Docs",
+        "pgTAP: Unit Testing | Supabase Docs",
+        "Testing Supabase RLS Policies with pgTAP"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        "2026-05-19T10:00:00.000Z"
+      ],
+      "snippet_preview": [
+        "Test Row ... Catch policy mistakes before they reach production. Prove each Row Level Security (RLS) policy allows and blocks what you meant by running pgTAP tests against your local database. For more information about how policies work, see Row Level Security. Copy the followi…",
+        "Follow these steps for every table in an exposed schema: 1. Enable RLS and set the grants to match the app. 2. Write a policy per operation. 3. Create a `.sql` file under `supabase/tests/` that asserts allow and deny for `select`, `insert`, `update`, and `delete`, for `anon` and…",
+        "## Schema-wide Row Level Security testing When working with Row Level Security, it's crucial to ensure that RLS is enabled on all tables that need it. Create a basic test to verify RLS is enabled across an entire schema: ... 5 select tests. rls_enabled("
+      ],
+      "answer_text": null,
+      "payload_tokens": 3101,
+      "domain_hit": true,
+      "domain_precision": 0.8,
+      "matched_domains": [
+        "supabase.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 194.8,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "dev-fastapi-async-tests",
+      "category": "dev_docs",
+      "query": "FastAPI async testing with httpx AsyncClient pytest ASGITransport",
+      "mode": "auto_highlights",
+      "latency_ms": 1088.03,
+      "latency_samples_ms": [
+        1277.48,
+        1088.03,
+        811.5
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://fastapi.tiangolo.com/advanced/async-tests/",
+        "https://github.com/fastapi/fastapi/discussions/11785",
+        "https://fastapi.nicedx.com/fastapi-test-async-httpx-asgi-transport/",
+        "https://adamontherun.github.io/fastapi-in-production/chapters/ch12.html",
+        "https://async-concurrency.com/resilience-cancellation-error-handling/testing-async-code/testing-asgi-apps-with-httpx-asgitransport/"
+      ],
+      "titles": [
+        "Async Tests - FastAPI",
+        "How to test with async client · fastapi/fastapi · Discussion #11785 · GitHub",
+        "Testing FastAPI Async Endpoints With httpx AsyncClient and ASGITransport — fastapi",
+        "Ch 12 · Testing the Whole Stack — FastAPI in Production",
+        "Testing ASGI Apps with httpx ASGITransport"
+      ],
+      "published_dates": [
+        null,
+        "2024-07-02T00:00:00.000Z",
+        "2026-08-24T07:11:04.000Z",
+        null,
+        null
+      ],
+      "snippet_preview": [
+        "You have already seen how to test your FastAPI applications using the provided `TestClient`. Up to now, you have only seen how to write synchronous tests, without using `async` functions. Being able to use asynchronous functions in your tests could be useful, for example, when y…",
+        "@pytest.fixture(scope=\"se ... async def client(app): ... async with AsyncClient(transport=transport, base_url=\"http://test\") as client: ... async def test_fetch_users(mock_repository, client: AsyncClient): response = await client.get(\"/v1/users\")",
+        "Second, the `async with` block is important: `AsyncClient` holds open resources (the ASGI lifespan is a good example) and expects to be closed asynchronously. If you drop the context manager and just call `AsyncClient(...)`, you'll leak the transport and"
+      ],
+      "answer_text": null,
+      "payload_tokens": 2890,
+      "domain_hit": true,
+      "domain_precision": 0.4,
+      "matched_domains": [
+        "fastapi.tiangolo.com",
+        "github.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 204.9,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "dev-nextjs-pwa-service-worker",
+      "category": "dev_docs",
+      "query": "Next.js App Router progressive web app service worker manifest",
+      "mode": "auto_highlights",
+      "latency_ms": 864.91,
+      "latency_samples_ms": [
+        864.91,
+        814.06,
+        876.21
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://nextjs.org/docs/app/guides/progressive-web-apps",
+        "https://nextjs.org/docs/app/api-reference/file-conventions/metadata/manifest",
+        "https://www.pwa.live/learn/nextjs-pwa/",
+        "https://heyneuron.com/en/blog/how-to-build-pwa-with-nextjs-2026",
+        "https://www.buildwithmatija.com/blog/turn-nextjs-16-app-into-pwa"
+      ],
+      "titles": [
+        "How to build a Progressive Web Application (PWA) with Next.js",
+        "manifest.json",
+        "PWA with Next.js: Manifest, Service Worker and Serwist | pwa.live",
+        "How to Build a PWA with Next.js in 2026: The Complete Technical Guide",
+        "Next.js PWA Setup: Manifest, Service Worker & Push | Build with Matija"
+      ],
+      "published_dates": [
+        "2026-11-23T00:00:00.000Z",
+        "2026-03-03T00:00:00.000Z",
+        "2026-11-27T06:30:00.000Z",
+        "2026-08-20T02:04:33.000Z",
+        "2025-11-03T06:00:00.000Z"
+      ],
+      "snippet_preview": [
+        "## Creating a PWA with Next.js ### Creating the Web App Manifest Next.js provides built-in support for creating a web app manifest using the App Router. You can create either a static or dynamic manifest file: For example, create a `app/manifest.ts` or `app/manifest.json` file:…",
+        "# manifest.json Add or generate a `manifest.(json|webmanifest)` file that matches the Web Manifest Specification in the root of `app` directory to provide information about your web application for the browser. ## Static Manifest file app/manifest.json | app/manifest.webmanifest…",
+        "Next.js gives you half of a PWA for free and leaves the other half to you. The manifest is built in. The service worker is not, and since Next.js 16 made Turbopack the default bundler, the old plugins that hooked into webpack no longer fit. This guide covers what to use now, and…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 2844,
+      "domain_hit": true,
+      "domain_precision": 0.4,
+      "matched_domains": [
+        "nextjs.org"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 206.6,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "dev-postgres-hnsw-pgvector",
+      "category": "dev_docs",
+      "query": "pgvector HNSW index creation parameters m ef_construction PostgreSQL",
+      "mode": "auto_highlights",
+      "latency_ms": 759.45,
+      "latency_samples_ms": [
+        714.15,
+        759.45,
+        833.56
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://github.com/pgvector/pgvector/blob/master/README.md",
+        "https://www.enterprisedb.com/docs/pg_extensions/pgvector/using",
+        "https://www.crunchydata.com/blog/hnsw-indexes-with-postgres-and-pgvector",
+        "https://deepwiki.com/pgvector/pgvector/2.3-creating-your-first-index",
+        "https://pgvector.app/hnsw/"
+      ],
+      "titles": [
+        "README.md",
+        "Using pgvector",
+        "HNSW Indexes with Postgres and pgvector | Crunchy Data Blog",
+        "Creating Your First Index | pgvector/pgvector | DeepWiki",
+        "pgvector HNSW Tuning: m, ef_construction and ef_search"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "2023-09-01T00:00:00.000Z",
+        "2026-01-27T16:54:01.000Z",
+        "2026-10-06T00:00:00.000Z"
+      ],
+      "snippet_preview": [
+        "## Indexing By default, pgvector performs exact nearest neighbor search, which provides perfect recall. You can add an index to use approximate nearest neighbor search, which trades some recall for speed. Unlike typical indexes, you will see different results for queries after a…",
+        "### HNSW index Hierarchical Navigable Small World (HNSW) builds a multi-layer graph structure. It offers faster query performance and better recall than IVFFlat, but requires more memory and takes longer to build. ```sql CREATE INDEX ON embeddings USING hnsw (embedding vector_co…",
+        "To build an HNSW index, run something like the following: ```pgsql CREATE INDEX ON recipes USING hnsw (embedding vector_l2_ops) WITH (m = 4, ef_construction = 10); ... - Indexes will take longer to build depending on values for m and ef_construction. When increased, these values…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 3272,
+      "domain_hit": true,
+      "domain_precision": 0.4,
+      "matched_domains": [
+        "github.com",
+        "crunchydata.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 202.4,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "biz-european-launch-vehicles",
+      "category": "company_research",
+      "query": "European small launch vehicle startups Orbex Isar Aerospace Rocket Factory Augsburg",
+      "mode": "auto_highlights",
+      "latency_ms": 1159.59,
+      "latency_samples_ms": [
+        1159.59,
+        1349.6,
+        894.4
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://arstechnica.com/space/2025/07/sizing-up-the-5-companies-selected-for-europes-launcher-challenge/",
+        "https://newspaceeconomy.ca/2025/06/30/a-guide-to-europes-commercial-launch-companies/",
+        "https://europeanspaceflight.com/top-european-launch-companies-of-2025/",
+        "https://www.thespacereview.com/article/5141/1",
+        "https://spacenews.com/uk-launcher-orbex-files-for-administration-after-failed-funding-efforts/"
+      ],
+      "titles": [
+        "Sizing up the 5 companies selected for Europe’s launcher challenge - Ars Technica",
+        "A Guide to Europe’s Commercial Launch Providers | New Space Economy",
+        "Top European Launch Companies of 2025 - European Spaceflight",
+        "The Space Review: Liftoff for European launch startups",
+        "UK launcher Orbex files for administration after failed funding efforts - SpaceNews"
+      ],
+      "published_dates": [
+        "2025-07-09T12:48:59.000Z",
+        "2025-06-30T04:00:00.000Z",
+        "2026-01-06T14:35:05.000Z",
+        "2026-01-19T00:00:00.000Z",
+        "2026-02-11T21:50:49.000Z"
+      ],
+      "snippet_preview": [
+        "The European Space Agency has selected five launch startups to become eligible for up to 169 million euros ($198 million) in funding to develop alternatives to Arianespace, the continent’s incumbent launch service provider. The five companies ESA selected are Isar Aerospace, Mai…",
+        "The Orbex Prime is a two-stage micro-launch vehicle engineered for the dedicated launch of small satellites. Standing 19 meters tall, the rocket ... . The Orbex Prime is designed to deliver a payload of up to 180 kg into a Sun-Synchronous Orbit.",
+        "out the year having secured a £20 million investment from the UK government in January, as well as a launch services agreement with D-Orbit covering two flights of its Prime rocket. The company does, however, appear to be trailing the other firms selected"
+      ],
+      "answer_text": null,
+      "payload_tokens": 2651,
+      "domain_hit": true,
+      "domain_precision": 0.2,
+      "matched_domains": [
+        "spacenews.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 455.9,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "biz-ai-voice-tts-providers",
+      "category": "company_research",
+      "query": "low latency AI voice TTS API providers comparison ElevenLabs Deepgram Cartesia",
+      "mode": "auto_highlights",
+      "latency_ms": 1117.7,
+      "latency_samples_ms": [
+        1117.7,
+        812.34,
+        1139.56
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://www.coval.ai/blog/best-text-to-speech-providers-in-2026-how-to-choose-%28and-why-vendor-benchmarks-lie%29",
+        "https://nextlevel.ai/blog/elevenlabs-vs-cartesia-vs-deepgram-aura/",
+        "https://www.cartesia.ai/learn/lowest-latency-tts-api",
+        "https://sekin.in/select-a-real-time-voice-ai-api-by-latency-cost-and-quality/",
+        "https://apidog.com/blog/best-low-latency-tts-apis-voice-agents/"
+      ],
+      "titles": [
+        "Best TTS Providers in 2026: Ranked on Measured Speed and Voice Quality",
+        "ElevenLabs, Cartesia or Deepgram Aura? Choosing Voice TTS",
+        "Lowest latency TTS API: how fast streaming models compare | Cartesia",
+        "Cartesia vs Deepgram vs ElevenLabs: Real-Time Voice AI API Comparison (2026)",
+        "Top 10 Best Low-Latency TTS APIs for Voice Agents"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "2026-12-08T00:00:00.000Z",
+        "2026-10-18T12:17:30.000Z",
+        "2026-12-07T00:00:00.000Z"
+      ],
+      "snippet_preview": [
+        "The table below puts all nine picks side by side. Speeds and word error rates come from our own TTS benchmark, and list prices come from each vendor’s own pricing page. For speed we give two numbers: the average time to first audio and the p95, the time by which 95% of requests…",
+        "- Whatever you choose, treat every latency figure here as a vendor claim. None of the three publishes an independent, like-for-like benchmark for 8 kHz phone audio, and we did not test these vendors. Run your own pilot. This article compares only the TTS layer, not complete voic…",
+        "A number is only comparable with another ... - Where the clock stops. Model latency, the server’s first byte and the first audible sample at the client are three different moments. A first chunk can start with silence, and the listener hears nothing until it ends. - Where the cl…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 3023,
+      "domain_hit": true,
+      "domain_precision": 0.2,
+      "matched_domains": [
+        "cartesia.ai"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 458.8,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "biz-agent-eval-frameworks",
+      "category": "company_research",
+      "query": "LLM agent evaluation observability frameworks Braintrust LangSmith Arize Phoenix",
+      "mode": "auto_highlights",
+      "latency_ms": 853.92,
+      "latency_samples_ms": [
+        1001.04,
+        731.19,
+        853.92
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://www.cipherprojects.com/blog/posts/langsmith-vs-phoenix-vs-braintrust/",
+        "https://www.noahsheldon.dev/blog/agent-evaluation-observability-tools-comparison",
+        "https://newruntime.com/analysis/guide-agent-observability-tools/",
+        "https://kanopylabs.com/blog/langsmith-vs-braintrust-vs-arize-llm-observability",
+        "https://arize.com/resources/llm-and-agent-evaluation-platforms/"
+      ],
+      "titles": [
+        "LangSmith vs Arize Phoenix vs Braintrust (2026): Tracing, Evals, and CI for Production Agents | Cipher Projects",
+        "LangSmith vs Langfuse vs Phoenix vs Braintrust for Agent Evaluation | Noah Sheldon",
+        "Tracing agents: Langfuse, LangSmith, Braintrust, Phoenix - New Runtime",
+        "LangSmith vs Braintrust vs Arize: LLM Observability Compared - Kanopy Labs",
+        "7 Best LLM Evaluation Platforms Compared (2026) | Arize"
+      ],
+      "published_dates": [
+        "2026-07-17T00:00:00.000Z",
+        "2026-12-06T00:00:00.000Z",
+        "2026-11-05T09:00:00.000Z",
+        "2026-04-29T00:00:00.000Z",
+        "2026-07-31T00:12:00.000Z"
+      ],
+      "snippet_preview": [
+        "## At a glance | Decision area | LangSmith | Arize Phoenix | Braintrust | | --- | --- | --- | --- | | Primary strength | LangChain and LangGraph tracing and debugging | Open, OpenTelemetry aligned tracing and evaluation primitives | Evaluation, experiments, datasets, and CI gate…",
+        "Instrument the ... Then ask: ... - Can production feedback and online scoring use the same definitions? - Can the platform run in your required region or environment? - Can you export traces and evaluation results if you change tools? ... coverage",
+        "Phoenix accepts traces over OpenTelemetry (OTLP) and auto-instruments LlamaIndex, LangChain, ... - Evals in the Phoenix UI. Score traces and spans with LLM-based evaluators, code checks or human labels; bring evaluators from Ragas, Deepeval or Cleanlab."
+      ],
+      "answer_text": null,
+      "payload_tokens": 2404,
+      "domain_hit": true,
+      "domain_precision": 0.2,
+      "matched_domains": [
+        "arize.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 222.9,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "biz-serverless-postgres",
+      "category": "company_research",
+      "query": "serverless PostgreSQL branching pricing comparison Neon Supabase Turso",
+      "mode": "auto_highlights",
+      "latency_ms": 896.1,
+      "latency_samples_ms": [
+        896.1,
+        1403.13,
+        813.87
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://neon.com/faqs/postgres-platforms-database-branching-git",
+        "https://neon.com/guides/neon-launch-plan-vs-supabase-pro-plan",
+        "https://postgreshosts.com/branching/",
+        "https://devops-daily.com/posts/best-branching-databases-2027",
+        "https://mani1000.tistory.com/78"
+      ],
+      "titles": [
+        "Which Postgres platforms support branching a database like Git? - Neon FAQs",
+        "Neon Launch vs Supabase Pro: Pricing and Features (2026) - Neon Guides",
+        "Postgres database branching compared (Dec 2026)",
+        "Best Branching Databases in 2027: What a Branch Copies, How Fast It Is, and What 100 Branches Cost",
+        "Ten Preview Branches = $1,177/Year: Supabase vs Neon vs PlanetScale vs Turso in 2026 (Pricing, Branching & Hidden TCO Traps)"
+      ],
+      "published_dates": [
+        "2026-04-25T00:00:00.000Z",
+        "2026-07-15T00:00:00.000Z",
+        "2026-12-05T00:00:00.000Z",
+        "2026-12-14T07:07:00.000Z",
+        "2026-12-03T12:13:41.000Z"
+      ],
+      "snippet_preview": [
+        "## How Lakebase Postgres branching works A branch on Neon is a writable copy of your database at a point in time. Behind the scenes: 1. Storage is versioned at the page level. Creating a branch records a new pointer to the parent's state. 2. The branch gets its own compute and c…",
+        "### 4. Branches | | Neon Launch | Supabase Pro | | --- | --- | --- | | Included | 10 per project | None | | Price | $1.50/branch-month after 10, plus compute only while a branch runs | $0.01344/hour per branch on Micro (about $10 a month) | | What a branch starts with | Producti…",
+        "| Neon | Copy-on-write clone with the parent's data | Compute at $0.106 per CU-hour on Launch or $0.222 on Scale, plus $0.35 per GB-month for the data the branch changes. 10 branches included on Free and Launch, 25 on Scale, then $1.50 per branch-month."
+      ],
+      "answer_text": null,
+      "payload_tokens": 3354,
+      "domain_hit": false,
+      "domain_precision": 0.0,
+      "matched_domains": [],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 430.0,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "biz-code-sandbox-apis",
+      "category": "company_research",
+      "query": "AI code interpreter sandbox API E2B Modal Daytona microVM execution",
+      "mode": "auto_highlights",
+      "latency_ms": 832.83,
+      "latency_samples_ms": [
+        832.83,
+        852.04,
+        715.41
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://blog.logrocket.com/comparing-ai-agent-sandbox-platforms-e2b-modal-daytona-and-more/",
+        "https://fleetkit.dev/guides/sandbox-platform",
+        "https://modal.com/resources/best-microvm-sandboxes-ai-code-execution",
+        "https://glintbase.dev/blog/e2b-vs-modal-vs-daytona-comparison",
+        "https://adk-rust.com/en/docs/sandbox/remote-providers"
+      ],
+      "titles": [
+        "Comparing AI agent sandbox platforms: E2B, Modal, Daytona, and more - LogRocket Blog",
+        "Sandbox Platform Guide: E2B, Modal, Daytona, MicroVMs",
+        "Best microVM Sandboxes for AI Code Execution in 2026 | Modal Blog",
+        "E2B vs Modal vs Daytona: Sandboxes Compared | Glintbase",
+        "Remote Sandbox Providers - ADK-Rust Documentation | ADK-Rust"
+      ],
+      "published_dates": [
+        "2026-08-04T13:00:54.000Z",
+        "2026-11-16T00:00:00.000Z",
+        null,
+        "2026-10-07T00:00:00.000Z",
+        null
+      ],
+      "snippet_preview": [
+        "E2B and Daytona ... # E2B ... sb ... print(result.stdout) ... ``` ```python # Daytona ... They are nearly identical in shape, except for naming friction: E2B returns `.stdout`, while Daytona returns `.result` through a `.process` namespace.",
+        "E2B (documented as of October 30, 2026) runs sandboxes as on-demand Linux VMs built on Firecracker. An E2B sandbox can run continuously for up to 1 hour on the Hobby tier or up to 24 hours on the Pro tier. Pausing an E2B sandbox saves both its filesystem and its active memory (R…",
+        "E2B ... Daytona offers isolated sandboxes and development environments built around persistence. - Provisioning: Sandboxes are created and ... - Multi-SDK support: Daytona provides Python, TypeScript, Ruby, Go, and Java SDKs plus a REST API."
+      ],
+      "answer_text": null,
+      "payload_tokens": 3209,
+      "domain_hit": true,
+      "domain_precision": 0.2,
+      "matched_domains": [
+        "modal.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 202.6,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "news-ai-agents-mcp",
+      "category": "recent_news",
+      "query": "Model Context Protocol MCP enterprise adoption security updates",
+      "mode": "auto_highlights",
+      "latency_ms": 976.56,
+      "latency_samples_ms": [
+        976.56,
+        1012.94,
+        918.5
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://blogs.cisco.com/security/do-your-agents-mcp-servers-pass-the-new-cis-benchmark-test-them-with-our-open-source-prober",
+        "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+        "https://openid.net/securing-ai-agents-mcp-interoperability-results-at-gartner/",
+        "https://techcommunity.microsoft.com/blog/microsoft-security-blog/the-state-of-mcp-security-in-2026/4531327",
+        "https://labs.cloudsecurityalliance.org/research/csa-research-note-mcp-transport-trust-gap-20261109-csa-style/"
+      ],
+      "titles": [
+        "Cisco's Open-Source Prober Helps Govern MCP Server Risk for Enterprise AI Readiness - Cisco Blogs",
+        "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore | Artificial Intelligence",
+        "Securing AI agents: MCP interoperability results at Gartner",
+        "The state of MCP security in 2026 | Microsoft Community Hub",
+        "MCP’s Transport Trust Gap: Security Implications and Guidance – Lab Space"
+      ],
+      "published_dates": [
+        "2026-12-18T16:00:36.000Z",
+        "2026-12-28T18:05:17.000Z",
+        "2026-12-08T14:29:23.000Z",
+        "2026-06-26T16:21:41.000Z",
+        "2026-11-09T13:48:02.000Z"
+      ],
+      "snippet_preview": [
+        "### MCP servers are a new control point in the enterprise AI operating model: they connect agents to systems and data, and a weak server can expose private repositories or extend third-party access beyond your control. Cisco helped author the CIS MCP Server Benchmark and built a…",
+        "WEX is a global leader in intelligent payment solutions serving the mobility, corporate payments, and benefits industries. Today, nearly 6,500 team members, along with a growing number of AI agents, reach enterprise systems through one shared Model Context Protocol (MCP) service…",
+        "The OpenID Foundation’s AI Identity Management Community Group has partnered with Gartner on an interoperability test of open standards for securing Model Context Protocol (MCP). Participants have been testing their implementations against each other since the summer. Thirty-two…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 2540,
+      "domain_hit": false,
+      "domain_precision": 0.0,
+      "matched_domains": [],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 439.5,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "news-frontier-ai-funding",
+      "category": "recent_news",
+      "query": "AI infrastructure chip funding data center expansion 2026",
+      "mode": "auto_highlights",
+      "latency_ms": 1018.55,
+      "latency_samples_ms": [
+        1244.13,
+        1018.55,
+        995.43
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://about.bnef.com/insights/data-centers/financing-compute-the-1-8-trillion-bet-on-ai-data-centers/",
+        "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+        "https://www.wsj.com/tech/oracle-broadcom-and-spacex-seek-blockbuster-debt-deals-to-pay-for-ai-chips-848e8032",
+        "https://cib.bnpparibas/ai-infrastructure-investment-2026/",
+        "https://www.datacenterfrontier.com/machine-learning/news/55409580/ai-infrastructures-next-phase-capital-power-and-the-right-to-build"
+      ],
+      "titles": [
+        "Financing Compute: The $1.8 Trillion Bet on AI Data Centers | BloombergNEF",
+        "Oracle lines up to $15.7 billion to buy OpenAI chips, report says",
+        "Exclusive | Oracle, Broadcom and SpaceX Seek Blockbuster Debt Deals to Pay for AI Chips - WSJ",
+        "AI infrastructure investment 2026: inside the USD1 trillion build-out - BNP Paribas CIB",
+        "AI Infrastructure’s Next Phase: Capital, Power and the Right to Build | Data Center Frontier"
+      ],
+      "published_dates": [
+        "2026-11-19T22:17:43.000Z",
+        "2026-12-30T06:23:11.000Z",
+        "2026-10-07T21:01:00.000Z",
+        "2026-10-05T09:53:11.000Z",
+        "2026-10-05T00:00:00.000Z"
+      ],
+      "snippet_preview": [
+        "November 19, 2026 ### Key Takeaways: - $794 billion: Capital raised by data center developers between 3Q 2025 and 1H 2026 - 56%: Share of colocation financing from private markets in 1H 2026 - 18x: The year-over-year increase in neocloud maturing debt between 2029 and 2030 ### E…",
+        "Published Wed, Dec 30 2026 1:23 AM EST ... Oracle Add To Watchlist has arranged to borrow up to $15.7 billion from Broadcom Add To Watchlist to buy OpenAI's custom Jalapeño chips, The Information reported, citing two people familiar with the deal. Under the arrangement, Oracle c…",
+        "Big players in artificial intelligence are lining up a series of blockbuster financing deals to pay for computing hardware, part of a rush for capital as data-center build-outs race forward. In recent weeks, Broadcom has been working to arrange more than $50 billion in financing…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 2364,
+      "domain_hit": true,
+      "domain_precision": 0.4,
+      "matched_domains": [
+        "cnbc.com",
+        "wsj.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 494.0,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "news-eu-ai-act",
+      "category": "recent_news",
+      "query": "EU AI Act compliance enforcement GPAI rules 2026",
+      "mode": "auto_highlights",
+      "latency_ms": 810.23,
+      "latency_samples_ms": [
+        810.23,
+        687.57,
+        1187.18
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers",
+        "https://digital-strategy.ec.europa.eu/en/faqs/questions-and-answers-code-practice-general-purpose-ai",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1755",
+        "https://www.matheson.com/insights/the-european-commissions-first-use-of-ai-act-enforcement-powers/",
+        "https://iapp.org/news/a/takeaways-for-gpai-providers-from-the-ai-office-s-first-requests-for-information"
+      ],
+      "titles": [
+        "Guidelines for providers of general-purpose AI models | Shaping Europe’s digital future",
+        "Questions and answers on the code of practice for General-Purpose AI | Shaping Europe’s digital future",
+        "Commission Implementing Regulation (EU) 2026/1755 of 20 July 2026 on detailed arrangements for the conduct of certain proceedings by the Commission pursuant to Regulation (EU) 2024/1689 of the European Parliament and of the Council",
+        "The European Commission’s first use of EU AI Act investigatory powers | Insights | Matheson",
+        "Takeaways for GPAI providers from the AI Office's first requests for information | IAPP"
+      ],
+      "published_dates": [
+        "2026-11-25T00:00:00.000Z",
+        "2026-07-20T00:00:00.000Z",
+        "2026-07-20T00:00:00.000Z",
+        "2026-09-25T09:08:47.000Z",
+        "2026-11-30T16:46:16.000Z"
+      ],
+      "snippet_preview": [
+        "The Commission has issued guidelines to clarify the scope of the obligations for providers of general-purpose AI models under the AI Act. These obligations entered into application on 2 August 2025. The guidelines on the scope of obligations for providers of general-purpose AI (…",
+        "The Code has three chapters: Transparency and Copyright, both addressing all providers of general-purpose AI models, and Safety and Security, relevant only to a limited number of providers of the most advanced models, subject to the AI Act's obligations for providers of general-…",
+        "Article 5 Opening of proceedings 1. The Commission may initiate proceedings in view of the possible adoption of decisions pursuant to Article 101(1) of Regulation (EU) 2024/1689 in respect of relevant conduct by providers of general-purpose AI models set out in that Article. 2.…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 2486,
+      "domain_hit": true,
+      "domain_precision": 0.6,
+      "matched_domains": [
+        "digital-strategy.ec.europa.eu",
+        "iapp.org"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 230.8,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "news-european-space-launches",
+      "category": "recent_news",
+      "query": "Ariane 6 or European rocket launch mission update 2026",
+      "mode": "auto_highlights",
+      "latency_ms": 1119.52,
+      "latency_samples_ms": [
+        1124.91,
+        1119.52,
+        1020.13
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://newsroom.arianespace.com/flight-va272-launch-update-543452/",
+        "https://www.numerama.com/sciences/2408879-ariane-6-loupe-son-ultime-creneau-de-2026-la-fusee-vega-c-lui-vole-la-vedette-avec-un-tir-parfaitement-reussi.html",
+        "https://scopetrader.com/ariane-6-launch-delay/",
+        "https://newsroom.arianespace.com/mission-va272-ariane-6-launch-rescheduled-for-december-19-2026/",
+        "https://air-cosmos.latribune.fr/article/espace/51840759148161/ariane-6-n-aura-vole-que-cinq-fois-cette-annee"
+      ],
+      "titles": [
+        "Flight VA272: Launch update | Newsroom Arianespace",
+        "Ariane 6 loupe son ultime créneau de 2026, la fusée Vega C lui vole la vedette avec un tir parfaitement réussi - Numerama",
+        "Ariane 6 Launch Delay | ScopeTrader",
+        "Mission VA272: Ariane 6 Launch Rescheduled for December 19, 2026 | Newsroom Arianespace",
+        "Ariane 6 n’aura volé que cinq fois cette année"
+      ],
+      "published_dates": [
+        "2026-12-22T18:51:41.000Z",
+        "2026-12-28T13:56:47.000Z",
+        "2026-12-24T21:30:57.000Z",
+        "2026-12-18T21:23:01.000Z",
+        "2026-12-23T11:10:00.000Z"
+      ],
+      "snippet_preview": [
+        "# Flight VA272: Launch update Ariane 6 22.12.2026 Following the technical event that occurred on Tuesday, December 22<sup>nd</sup>, affecting the launcher's ground support means, decision has been taken to reschedule VA272 launch earlyJanuary 2027. The new launch date will be an…",
+        "Publié le 28 décembre 2026 à 14h56 # Ariane 6 loupe son ultime créneau de 2026, la fusée Vega C lui vole la vedette avec un tir parfaitement réussi ... Une fusée Vega C a placé en orbite six satellites radar italiens Nimbus SAR ce lundi 28 décembre 2026, depuis Kourou, avec cinq…",
+        "Richard Harris Founder and Editor-in-Chief Published December 24, 2026 at 3:30:57 PM Central ... VA272 was first planned for December 17, then moved several times because of a technical event and unfavorable high-altitude winds, before the December 22 countdown was stopped by an…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 3316,
+      "domain_hit": true,
+      "domain_precision": 0.4,
+      "matched_domains": [
+        "newsroom.arianespace.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 521.4,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "news-open-weight-llms",
+      "category": "recent_news",
+      "query": "open weight LLM release benchmark announcement 2026",
+      "mode": "auto_highlights",
+      "latency_ms": 1121.26,
+      "latency_samples_ms": [
+        1123.01,
+        1121.26,
+        815.76
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://www.aboutamazon.com/amazon-ergo",
+        "https://ifm.ai/blog/k2/",
+        "https://aleph-alpha.com/en/blog/bienenelfe-has-landed-a-sovereign-open-weight-model/",
+        "https://www.nii.ac.jp/en/news/release/2026/0403.html",
+        "https://venturebeat.com/technology/better-than-deepseek-xiaomis-mimo-v2-6-pro-debuts-as-the-top-open-weights-model-in-the-world-alongside-cheaper-v2-6-flash"
+      ],
+      "titles": [
+        "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
+        "Introducing K2 Horizon: Frontier Performance, Radically Open",
+        "Bienenelfe Has Landed: A Sovereign Open-Weight Model — Aleph Alpha",
+        "Release of New Japanese LLMs, \"LLM-jp-4 8B\" and \"LLM-jp-4 32B-A3B\", Trained on a High-Quality Corpus of Approximately 12 Trillion Tokens under an Open-Source LicenseSurpassing GPT-4o and Qwen3-8B on Several Standard Benchmarks - National Institute of Informatics",
+        "'Better than DeepSeek': Xiaomi's MiMo-V2.6-Pro debuts as the top open weights model in the world alongside cheaper V2.6-Flash | VentureBeat"
+      ],
+      "published_dates": [
+        "2026-12-01T17:45:05.000Z",
+        "2026-09-03T00:00:00.000Z",
+        "2026-10-03T00:00:00.000Z",
+        "2026-04-03T00:00:00.000Z",
+        "2026-09-22T01:30:26.000Z"
+      ],
+      "snippet_preview": [
+        "Written by Amazon Frontier Model Research (FMR) Published: December 01, 2026 Today we are introducing Amazon Ergo, an agentic reasoning model built for real-world work. We’ve designed Ergo to excel at enterprise agent and software development work while being one of the fastest…",
+        "September 3, 2026 · Institute of Foundation Models Today IFM is releasing K2 Horizon, a connected fleet of six models: 375B-A23B, 36B-A4B, 32B, 7B, 3.7B, and 0.9B. Across reasoning, mathematics, coding, agentic tasks, and general capabilities, K2 Horizon delivers top-tier perfor…",
+        "03/10/2026 # Bienenelfe Has Landed: A Sovereign Open-Weight Model On the Day of German Reunification, we are releasing our new model: Bienenelfe. Bienenelfe is an English-German Mixture-of-Experts Transformer with 78B total parameters, 3B active. It supports context lengths of u…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 3374,
+      "domain_hit": true,
+      "domain_precision": 0.2,
+      "matched_domains": [
+        "venturebeat.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 473.7,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "tech-hallucination-verification",
+      "category": "tech_lookup",
+      "query": "LLM hallucination detection factual verification FActScore atomic facts paper",
+      "mode": "auto_highlights",
+      "latency_ms": 1345.74,
+      "latency_samples_ms": [
+        1345.74,
+        1426.07,
+        1044.84
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://aclanthology.org/2023.emnlp-main.741/",
+        "https://arxiv.org/abs/2305.14251",
+        "https://arxiv.org/pdf/2305.14251v2.pdf",
+        "https://par.nsf.gov/biblio/10523436-factscore-fine-grained-atomic-evaluation-factual-precision-long-form-text-generation",
+        "https://ai.meta.com/research/publications/factscore-fine-grained-atomic-evaluation-of-factual-precision-in-long-form-text-generation/"
+      ],
+      "titles": [
+        "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation - ACL Anthology",
+        "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation",
+        "FACTSCORE: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation",
+        "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation | NSF Public Access Repository",
+        "FactScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation | Research - AI at Meta"
+      ],
+      "published_dates": [
+        null,
+        "2023-01-01T00:00:00.000Z",
+        "2023-10-11T00:00:00.000Z",
+        "2023-01-01T00:00:00.000Z",
+        "2023-11-17T00:00:00.000Z"
+      ],
+      "snippet_preview": [
+        "Evaluating the factuality of long-form text generated by large language models (LMs) is non-trivial because (1) generations often contain a mixture of supported and unsupported pieces of information, making binary judgments of quality inadequate, and (2)",
+        "the following: 1. Whether or not an atomic fact is ... importance, following Krishna et al. (2023). 3. Pieces of information in \\(\\mathcal{C}\\) do not conflict or overlap with each other. In the rest of the paper, we propose to use people ... We",
+        "### 3.1 Definition FActScore is based on two key ideas. Key idea 1: Atomic fact as a unit. Long-form text consists of many pieces of information that can each be either true or false. Prior work has explored using a sentence as a unit; however, even a single sentence is a mix of…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 2982,
+      "domain_hit": true,
+      "domain_precision": 0.6,
+      "matched_domains": [
+        "aclanthology.org",
+        "arxiv.org"
+      ],
+      "term_coverage": 0.6667,
+      "missing_terms": [
+        "hallucination"
+      ],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 486.2,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "tech-rag-citation-eval",
+      "category": "tech_lookup",
+      "query": "evaluating RAG groundedness citation faithfulness RAGAS ALCE paper",
+      "mode": "auto_highlights",
+      "latency_ms": 918.34,
+      "latency_samples_ms": [
+        1107.44,
+        918.34,
+        632.65
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://aclanthology.org/2023.emnlp-main.398/",
+        "https://aclanthology.org/2024.eacl-demo.16.pdf",
+        "https://arxiv.org/abs/2412.18004",
+        "https://doi.org/10.18653/v1/2024.inlg-main.35",
+        "https://github.com/princeton-nlp/ALCE/"
+      ],
+      "titles": [
+        "Enabling Large Language Models to Generate Text with Citations - ACL Anthology",
+        "RAGAS: Automated Evaluation of Retrieval Augmented Generation",
+        "Correctness is not Faithfulness in Retrieval Augmented Generation Attributions",
+        "Towards Fine-Grained Citation Evaluation in Generated Text: A Comparative Analysis of Faithfulness Metrics",
+        "princeton-nlp/ALCE"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "2025-07-18T00:00:00.000Z",
+        "2024-01-01T00:00:00.000Z",
+        null
+      ],
+      "snippet_preview": [
+        "##### Abstract Large language models (LLMs) have emerged as a widely-used tool for information seeking, but their generated outputs are prone to hallucination. In this work, our aim is to allow LLMs to generate text with citations, improving their factual correctness and verifia…",
+        "## Abstract We introduce RAGAs1 (**R**etrieval **A**ugmented **G**eneration **A**ssessment), a framework for reference-free evaluation of Retrieval Aug- mented Generation (RAG) pipelines. RAG sys- tems are composed of a retrieval module and an LLM based generation module. They p…",
+        "### 4.1 Towards a Definition of Citation Faithfulness We offer the following definition of citation faithfulness. The second condition, often referred to as the “correctness” of the citation, has been a focal point in previous studies evaluating RAG attribution. Correctness usua…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 2727,
+      "domain_hit": true,
+      "domain_precision": 0.8,
+      "matched_domains": [
+        "aclanthology.org",
+        "arxiv.org",
+        "github.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 251.2,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "tech-bm25-dense-hybrid",
+      "category": "tech_lookup",
+      "query": "hybrid retrieval BM25 dense embeddings Reciprocal Rank Fusion RRF evaluation",
+      "mode": "auto_highlights",
+      "latency_ms": 1139.32,
+      "latency_samples_ms": [
+        1160.9,
+        966.36,
+        1139.32
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://dl.acm.org/doi/full/10.1145/3596512",
+        "https://www.nature.com/articles/s41598-026-71757-y",
+        "https://aclanthology.org/2026.nllp-1.31.pdf",
+        "https://doi.org/10.1109/punecon67554.2025.11379254",
+        "https://arxiv.org/abs/2604.01733"
+      ],
+      "titles": [
+        "An Analysis of Fusion Functions for Hybrid Retrieval | ACM Transactions on Information Systems",
+        "Benchmarking retrieval strategies for curriculum-aligned retrieval-augmented generation using NCERT-RAG-Eval STEM textbooks | Scientific Reports",
+        "Retrieval for Legal AI: Complementarity and Cross-Collection Interference in Brazilian Legal Collections",
+        "Evaluating Lexical, Dense, and Hybrid Retrieval Pipelines for RAG",
+        "From BM25 to Corrective RAG: Benchmarking Retrieval Strategies for Text-and-Table Documents"
+      ],
+      "published_dates": [
+        "2023-08-18T00:00:00.000Z",
+        "2026-09-17T00:00:00.000Z",
+        null,
+        "2025-12-12T00:00:00.000Z",
+        "2026-04-02T00:00:00.000Z"
+      ],
+      "snippet_preview": [
+        "### Abstract We study hybrid search in text retrieval where lexical and semantic search are fused together with the intuition that the two are complementary in how they model relevance. In particular, we examine fusion by a convex combination of lexical and semantic scores, as w…",
+        "0.807 Recall, a difference of a single question out of 88 and well within sampling noise: the 95% Wilson intervals are [0.725, 0.885] for Hybrid and [0.712, 0.876] for FAISS). By contrast, the gap between BM25 (Recall 0.682, 95% CI [0.579, 0.770]) and the two dense-based methods…",
+        "## 5.1 Complementarity and Fixed Fusion Table 2 reports dataset-macro NDCG@10 for component systems, hybrid baselines, standard RRF, and the per-query selector oracle. Stan- dard equal-weight RRF consistently outperforms both Weighted RRF and Normalized Score Fusion across all s…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 3534,
+      "domain_hit": true,
+      "domain_precision": 0.4,
+      "matched_domains": [
+        "aclanthology.org",
+        "arxiv.org"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 514.1,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "tech-agent-search-benchmark",
+      "category": "tech_lookup",
+      "query": "web search benchmark for AI agents SimpleQA BrowseComp evaluation methodology",
+      "mode": "auto_highlights",
+      "latency_ms": 933.54,
+      "latency_samples_ms": [
+        816.03,
+        933.54,
+        961.5
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://openai.com/index/introducing-simpleqa/",
+        "https://parallel.ai/articles/how-we-evaluate-web-search-apis",
+        "https://cdn.openai.com/papers/simpleqa.pdf",
+        "https://artificialanalysis.ai/methodology/search-api",
+        "https://github.com/brave/brave-search-evals/"
+      ],
+      "titles": [
+        "Introducing SimpleQA | OpenAI",
+        "Search API Benchmark: How We Evaluate Web Search APIs | Parallel",
+        "Measuring short-form factuality in large language models",
+        "Artificial Analysis Search Index: Search API Benchmarking Methodology | Artificial Analysis",
+        "brave/brave-search-evals"
+      ],
+      "published_dates": [
+        "2024-10-30T00:00:00.000Z",
+        "2026-09-28T22:03:35.000Z",
+        null,
+        null,
+        null
+      ],
+      "snippet_preview": [
+        "We hired AI trainers to browse the web and create short, fact-seeking questions and ... , ... To further improve the quality of the dataset, a second, independent AI trainer answered each question without seeing the original response. ... We",
+        "** SimpleQA Verified** measures short factual lookups. Our page describes it as “a 1,000-question refinement of OpenAI’s SimpleQA with corrected labels and balanced topics,” created by Google DeepMind, and reports “a sample of 100 questions.” Every configuration scores 91% or hi…",
+        "## 2 Data collection and verification Data collection for SimpleQA was done in two stages. First, AI trainers (i.e., human an-notators) created question and answer pairs. Then, questions were independently answered by another AI trainer and only kept if answers from both trainer…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 2758,
+      "domain_hit": true,
+      "domain_precision": 0.6,
+      "matched_domains": [
+        "openai.com",
+        "cdn.openai.com",
+        "github.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 279.9,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "tech-prompt-caching-kv",
+      "category": "tech_lookup",
+      "query": "LLM prefix caching KV cache PagedAttention vLLM memory efficiency paper",
+      "mode": "auto_highlights",
+      "latency_ms": 877.38,
+      "latency_samples_ms": [
+        877.38,
+        1095.43,
+        829.51
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://arxiv.org/abs/2309.06180",
+        "https://dl.acm.org/doi/pdf/10.1145/3600006.3613165",
+        "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2026/EECS-2026-206.pdf",
+        "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2025/Archive/EECS-2025-192.pdf",
+        "https://arxiv.org/abs/2609.19657"
+      ],
+      "titles": [
+        "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+        "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+        "Building Open Source Inference Serving Systems",
+        "Professor Ion Stoica, Chair Professor Joseph E. Gonzalez Professor Scott Shenker Professor Hao Zhang",
+        "PrefixBench-H100: Characterizing Prefix Reuse and Time-to-First-Token in H100 LLM Serving"
+      ],
+      "published_dates": [
+        "2023-09-12T00:00:00.000Z",
+        null,
+        null,
+        null,
+        "2026-09-17T00:00:00.000Z"
+      ],
+      "snippet_preview": [
+        "Unlike the traditional attention algorithms, ... Specifically, PagedAttention partitions the KV cache of each sequence into KV blocks. Each block contains the key and value vectors for a fixed number of tokens,[^8] which we denote as KV block size ($B$).",
+        "## Abstract High throughput serving of large language models (LLMs) requires batching sufficiently many requests at a time. How- ever, existing systems struggle because the key-value cache (KV cache) memory for each request is huge and grows and shrinks dynamically. When managed…",
+        "**Prefix caching** eliminates this redundancy through automatic detection and reuse. The system hashes token prefixes at block granularity, forming a hash chain (each block’s hash ... The impact depends on the ratio of shared prefix to unique suffix."
+      ],
+      "answer_text": null,
+      "payload_tokens": 3244,
+      "domain_hit": true,
+      "domain_precision": 0.6,
+      "matched_domains": [
+        "arxiv.org",
+        "dl.acm.org"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 306.6,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "dev-stripe-webhooks",
+      "category": "dev_docs",
+      "query": "Stripe verify webhook signature raw body Node.js",
+      "mode": "auto_text",
+      "latency_ms": 778.59,
+      "latency_samples_ms": [
+        1208.78,
+        742.92,
+        778.59
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://github.com/stripe/stripe-node/blob/master/examples/webhook-signing/express/main.ts",
+        "https://github.com/stripe/stripe-node",
+        "https://docs.stripe.com/webhooks",
+        "https://docs.stripe.com/events/set-up-events",
+        "https://github.com/stripe/stripe-node/blob/master/examples/webhook-signing/nextjs/pages/api/webhooks.ts"
+      ],
+      "titles": [
+        "examples/webhook-signing/express/main.ts",
+        "stripe/stripe-node",
+        "Receive Stripe events in your webhook endpoint | Stripe Documentation",
+        "Set up events | Stripe Documentation",
+        "examples/webhook-signing/nextjs/pages/api/webhooks.ts"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "snippet_preview": [
+        "# examples/webhook-signing/express/main.ts - Branch: master - Repository: stripe/stripe-node --- #!/usr/bin/env -S npm run-script run import Stripe from 'stripe'; import express from 'express'; import env from 'dotenv'; import {AddressInfo} from 'net'; env.config(); const stripe…",
+        "# stripe/stripe-node Node.js library for the Stripe API. - Stars: 4607 - Forks: 970 - Watchers: 4607 - Open issues: 51 - License: MIT License - Homepage: https://stripe.com - Default branch: master - Created: 2011-09-28T00:28:33Z ## Languages - JavaScript - Just - Makefile - Typ…",
+        "Receive Stripe events in your webhook endpoint | Stripe Documentation # Receive Stripe events in your webhook endpoint ## Listen for events from Stripe on your webhook endpoint so your integration can automatically trigger reactions. You can create an HTTPS webhook endpoint to r…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 14152,
+      "domain_hit": true,
+      "domain_precision": 0.4,
+      "matched_domains": [
+        "docs.stripe.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 135.7,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "dev-supabase-rls-pgtap",
+      "category": "dev_docs",
+      "query": "Supabase Row Level Security RLS policies testing with pgTAP",
+      "mode": "auto_text",
+      "latency_ms": 835.97,
+      "latency_samples_ms": [
+        913.47,
+        835.97,
+        820.61
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://supabase.com/docs/guides/database/postgres/testing-row-level-security",
+        "https://supabase.com/docs/guides/database/postgres/row-level-security",
+        "https://supabase.com/docs/guides/local-development/testing/pgtap-extended",
+        "https://supabase.com/docs/guides/database/extensions/pgtap",
+        "https://helpmetest.com/blog/supabase-rls-policy-testing/"
+      ],
+      "titles": [
+        "Test Row Level Security policies with pgTAP | Supabase Docs",
+        "Row Level Security | Supabase Docs",
+        "Advanced pgTAP Testing | Supabase Docs",
+        "pgTAP: Unit Testing | Supabase Docs",
+        "Testing Supabase RLS Policies with pgTAP"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        "2026-05-19T10:00:00.000Z"
+      ],
+      "snippet_preview": [
+        "Test Row Level Security policies with pgTAP | Supabase Docs Updated Dec 16, 2026 Test Row Level Security policies with pgTAP Catch policy mistakes before they reach production. Prove each Row Level Security (RLS) policy allows and blocks what you meant by running pgTAP tests aga…",
+        "Row Level Security | Supabase Docs Updated Dec 16, 2026 Row Level Security Secure your data using Postgres Row Level Security. Postgres Row Level Security (RLS) gives you granular authorization rules that run inside the database. A table in an exposed schema without RLS is reada…",
+        "Advanced pgTAP Testing | Supabase Docs Updated Dec 20, 2026 Advanced pgTAP Testing While basic pgTAP provides excellent testing capabilities, you can enhance the testing workflow using database development tools and helper packages. This guide covers advanced testing techniques…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 20882,
+      "domain_hit": true,
+      "domain_precision": 0.8,
+      "matched_domains": [
+        "supabase.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 184.6,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "dev-fastapi-async-tests",
+      "category": "dev_docs",
+      "query": "FastAPI async testing with httpx AsyncClient pytest ASGITransport",
+      "mode": "auto_text",
+      "latency_ms": 835.22,
+      "latency_samples_ms": [
+        835.22,
+        755.56,
+        978.99
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://fastapi.tiangolo.com/advanced/async-tests/",
+        "https://github.com/fastapi/fastapi/discussions/11785",
+        "https://async-concurrency.com/resilience-cancellation-error-handling/testing-async-code/testing-asgi-apps-with-httpx-asgitransport/",
+        "https://adamontherun.github.io/fastapi-in-production/chapters/ch12.html",
+        "https://fastapi.nicedx.com/fastapi-test-async-httpx-asgi-transport/"
+      ],
+      "titles": [
+        "Async Tests - FastAPI",
+        "How to test with async client · fastapi/fastapi · Discussion #11785 · GitHub",
+        "Testing ASGI Apps with httpx ASGITransport",
+        "Ch 12 · Testing the Whole Stack — FastAPI in Production",
+        "Testing FastAPI Async Endpoints With httpx AsyncClient and ASGITransport — fastapi"
+      ],
+      "published_dates": [
+        null,
+        "2024-07-02T00:00:00.000Z",
+        null,
+        null,
+        "2026-08-24T07:11:04.000Z"
+      ],
+      "snippet_preview": [
+        "Async Tests - FastAPI # Async Tests¶ AI coding agents Use the official FastAPI skill for your installed version. Install it from your project directory: ``` uvx library-skills ``` See Develop with AI. You have already seen how to test your FastAPI applications using the provided…",
+        "How to test with async client · fastapi/fastapi · Discussion #11785 · GitHub # How to test with async client #11785 michaelxswe asked this question in Questions How to test with async client #11785 michaelxswe Jul 2, 2024 michaelxswe ### First Check - Completed task I added a ve…",
+        "Testing ASGI Apps with httpx ASGITransport # Testing ASGI Apps with httpx ASGITransport¶ httpx can call an ASGI application directly through `httpx.ASGITransport`, without a server or a socket — which makes API tests fast and keeps them in the same event loop as the test. The tr…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 9071,
+      "domain_hit": true,
+      "domain_precision": 0.4,
+      "matched_domains": [
+        "fastapi.tiangolo.com",
+        "github.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 187.7,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "dev-nextjs-pwa-service-worker",
+      "category": "dev_docs",
+      "query": "Next.js App Router progressive web app service worker manifest",
+      "mode": "auto_text",
+      "latency_ms": 733.54,
+      "latency_samples_ms": [
+        781.5,
+        712.19,
+        733.54
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://nextjs.org/docs/app/guides/progressive-web-apps",
+        "https://nextjs.org/docs/app/api-reference/file-conventions/metadata/manifest",
+        "https://www.pwa.live/learn/nextjs-pwa/",
+        "https://heyneuron.com/en/blog/how-to-build-pwa-with-nextjs-2026",
+        "https://www.buildwithmatija.com/blog/turn-nextjs-16-app-into-pwa"
+      ],
+      "titles": [
+        "How to build a Progressive Web Application (PWA) with Next.js",
+        "manifest.json",
+        "PWA with Next.js: Manifest, Service Worker and Serwist | pwa.live",
+        "How to Build a PWA with Next.js in 2026: The Complete Technical Guide",
+        "Next.js PWA Setup: Manifest, Service Worker & Push | Build with Matija"
+      ],
+      "published_dates": [
+        "2026-11-23T00:00:00.000Z",
+        "2026-03-03T00:00:00.000Z",
+        "2026-11-27T06:30:00.000Z",
+        "2026-08-20T02:04:33.000Z",
+        "2025-11-03T06:00:00.000Z"
+      ],
+      "snippet_preview": [
+        "How to build a Progressive Web Application (PWA) with Next.js # How to build a Progressive Web Application (PWA) with Next.js Progressive Web Applications (PWAs) offer the reach and accessibility of web applications combined with the features and user experience of native mobile…",
+        "manifest.json # manifest.json Add or generate a `manifest.(json|webmanifest)` file that matches the Web Manifest Specification in the root of `app` directory to provide information about your web application for the browser. ## Static Manifest file app/manifest.json | app/manife…",
+        "PWA with Next.js: Manifest, Service Worker and Serwist | pwa.live # PWA with Next.js: Manifest, Service Worker and Serwist Manifest built in; choose a small worker or Serwist. Frameworks Intermediate 4 min read Reviewed Dec 14, 2026 Save for Offline Next.js gives you half of a P…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 18487,
+      "domain_hit": true,
+      "domain_precision": 0.4,
+      "matched_domains": [
+        "nextjs.org"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 183.7,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "dev-postgres-hnsw-pgvector",
+      "category": "dev_docs",
+      "query": "pgvector HNSW index creation parameters m ef_construction PostgreSQL",
+      "mode": "auto_text",
+      "latency_ms": 739.73,
+      "latency_samples_ms": [
+        854.71,
+        696.81,
+        739.73
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://github.com/pgvector/pgvector/blob/master/README.md",
+        "https://www.enterprisedb.com/docs/pg_extensions/pgvector/using",
+        "https://www.crunchydata.com/blog/hnsw-indexes-with-postgres-and-pgvector",
+        "https://deepwiki.com/pgvector/pgvector/2.3-creating-your-first-index",
+        "https://pgvector.app/hnsw/"
+      ],
+      "titles": [
+        "README.md",
+        "Using pgvector",
+        "HNSW Indexes with Postgres and pgvector | Crunchy Data Blog",
+        "Creating Your First Index | pgvector/pgvector | DeepWiki",
+        "pgvector HNSW Tuning: m, ef_construction and ef_search"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "2023-09-01T00:00:00.000Z",
+        "2026-01-27T16:54:01.000Z",
+        "2026-10-06T00:00:00.000Z"
+      ],
+      "snippet_preview": [
+        "# README.md - Branch: master - Repository: pgvector/pgvector --- # pgvector Open-source vector similarity search for Postgres Store your vectors with the rest of your data. Supports: - exact and approximate nearest neighbor search - single-precision, half-precision, binary, and…",
+        "# Using pgvector Store and query vector data, choose and configure an index type, and optimize storage for vector workloads. ## Storing vectors After enabling the extension, add a `vector` column to a table, specifying the number of dimensions: ```sql CREATE TABLE embeddings ( i…",
+        "HNSW Indexes with Postgres and pgvector | Crunchy Data Blog Christopher Winslett Sep 1, 2023· 12 min read # HNSW Indexes with Postgres and pgvector Christopher Winslett Sep 1, 2023· 12 min read· More by this author Postgres’ pgvector extension recently added HNSW as a new index…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 23801,
+      "domain_hit": true,
+      "domain_precision": 0.4,
+      "matched_domains": [
+        "github.com",
+        "crunchydata.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 205.5,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "biz-european-launch-vehicles",
+      "category": "company_research",
+      "query": "European small launch vehicle startups Orbex Isar Aerospace Rocket Factory Augsburg",
+      "mode": "auto_text",
+      "latency_ms": 1010.0,
+      "latency_samples_ms": [
+        1010.0,
+        1082.54,
+        948.17
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://arstechnica.com/space/2025/07/sizing-up-the-5-companies-selected-for-europes-launcher-challenge/",
+        "https://newspaceeconomy.ca/2025/06/30/a-guide-to-europes-commercial-launch-companies/",
+        "https://europeanspaceflight.com/top-european-launch-companies-of-2025/",
+        "https://www.technologyreview.com/2025/03/20/1113582/europe-is-finally-getting-serious-about-commercial-rockets/",
+        "https://www.thespacereview.com/article/5141/1"
+      ],
+      "titles": [
+        "Sizing up the 5 companies selected for Europe’s launcher challenge - Ars Technica",
+        "A Guide to Europe’s Commercial Launch Providers | New Space Economy",
+        "Top European Launch Companies of 2025 - European Spaceflight",
+        "Europe is finally getting serious about commercial rockets | MIT Technology Review",
+        "The Space Review: Liftoff for European launch startups"
+      ],
+      "published_dates": [
+        "2025-07-09T12:48:59.000Z",
+        "2025-06-30T04:00:00.000Z",
+        "2026-01-06T14:35:05.000Z",
+        "2025-03-20T18:19:14.000Z",
+        "2026-01-19T00:00:00.000Z"
+      ],
+      "snippet_preview": [
+        "Sizing up the 5 companies selected for Europe’s launcher challenge - Ars Technica # Sizing up the 5 companies selected for Europe’s launcher challenge Europe takes another step toward fostering competition in a stagnant launch market. Stephen Clark – Jul 9, 2025 8:48 am | 54 Isa…",
+        "A Guide to Europe’s Commercial Launch Providers | New Space Economy # A Guide to Europe’s Commercial Launch Providers Table Of Contents 1. Introduction - European & UK Commercial Launch Vehicles at a Glance 2. The Established Leaders: Pillars of European Launch - Arianespace / A…",
+        "Top European Launch Companies of 2025 - European Spaceflight # Top European Launch Companies of 2025 By Andrew Parsonson January 6, 2026 Credit: CNW Group / Maritime Launch Services / SpaceForest / DLR / ESA CNES / Arianespace / Optique vidéo du CSG / P. Piron / Isar Aerospace /…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 21209,
+      "domain_hit": false,
+      "domain_precision": 0.0,
+      "matched_domains": [],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 380.0,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "biz-ai-voice-tts-providers",
+      "category": "company_research",
+      "query": "low latency AI voice TTS API providers comparison ElevenLabs Deepgram Cartesia",
+      "mode": "auto_text",
+      "latency_ms": 954.88,
+      "latency_samples_ms": [
+        954.88,
+        1383.89,
+        900.71
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://nextlevel.ai/blog/elevenlabs-vs-cartesia-vs-deepgram-aura/",
+        "https://www.coval.ai/blog/best-text-to-speech-providers-in-2026-how-to-choose-%28and-why-vendor-benchmarks-lie%29",
+        "https://www.cartesia.ai/learn/lowest-latency-tts-api",
+        "https://sekin.in/select-a-real-time-voice-ai-api-by-latency-cost-and-quality/",
+        "https://apidog.com/blog/best-low-latency-tts-apis-voice-agents/"
+      ],
+      "titles": [
+        "ElevenLabs, Cartesia or Deepgram Aura? Choosing Voice TTS",
+        "Best TTS Providers in 2026: Ranked on Measured Speed and Voice Quality",
+        "Lowest latency TTS API: how fast streaming models compare | Cartesia",
+        "Cartesia vs Deepgram vs ElevenLabs: Real-Time Voice AI API Comparison (2026)",
+        "Top 10 Best Low-Latency TTS APIs for Voice Agents"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "2026-12-08T00:00:00.000Z",
+        "2026-10-18T12:17:30.000Z",
+        "2026-12-07T00:00:00.000Z"
+      ],
+      "snippet_preview": [
+        "ElevenLabs, Cartesia or Deepgram Aura? Choosing Voice TTS # ElevenLabs vs Cartesia vs Deepgram Aura for Real-Time Voice Agents ML Mike Lazor Founder & CEO · NextLevel.AI Table of Contents 1. Side-by-side comparison 2. Price: the same unit, different packaging 3. Latency: three v…",
+        "Pricing Log In Get Started Overview Simulate Observe Human Review By Use Case Agent Platforms Agent Behaviors Vendor Bakeoffs In-House Builders By Industry Customer Support Financial Services Healthcare Hospitality Insurance Retail Travel Free Voice Agent Audit Benchmarks Docume…",
+        "Lowest latency TTS API: how fast streaming models compare | Cartesia # Lowest latency TTS API: how fast streaming models compare Rene Dec 8, 2026 The fastest streaming text-to-speech APIs publish first-audio times under about 100 ms, and Cartesia’s Sonic is one of them. It produ…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 22521,
+      "domain_hit": true,
+      "domain_precision": 0.2,
+      "matched_domains": [
+        "cartesia.ai"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 384.6,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "biz-agent-eval-frameworks",
+      "category": "company_research",
+      "query": "LLM agent evaluation observability frameworks Braintrust LangSmith Arize Phoenix",
+      "mode": "auto_text",
+      "latency_ms": 921.36,
+      "latency_samples_ms": [
+        921.36,
+        1045.05,
+        774.4
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://www.cipherprojects.com/blog/posts/langsmith-vs-phoenix-vs-braintrust/",
+        "https://www.noahsheldon.dev/blog/agent-evaluation-observability-tools-comparison",
+        "https://newruntime.com/analysis/guide-agent-observability-tools/",
+        "https://kanopylabs.com/blog/langsmith-vs-braintrust-vs-arize-llm-observability",
+        "https://arize.com/resources/llm-and-agent-evaluation-platforms/"
+      ],
+      "titles": [
+        "LangSmith vs Arize Phoenix vs Braintrust (2026): Tracing, Evals, and CI for Production Agents | Cipher Projects",
+        "LangSmith vs Langfuse vs Phoenix vs Braintrust for Agent Evaluation | Noah Sheldon",
+        "Tracing agents: Langfuse, LangSmith, Braintrust, Phoenix - New Runtime",
+        "LangSmith vs Braintrust vs Arize: LLM Observability Compared - Kanopy Labs",
+        "7 Best LLM Evaluation Platforms Compared (2026) | Arize"
+      ],
+      "published_dates": [
+        "2026-07-17T00:00:00.000Z",
+        "2026-12-06T00:00:00.000Z",
+        "2026-11-05T09:00:00.000Z",
+        "2026-04-29T00:00:00.000Z",
+        "2026-07-31T00:12:00.000Z"
+      ],
+      "snippet_preview": [
+        "LangSmith vs Arize Phoenix vs Braintrust (2026): Tracing, Evals, and CI for Production Agents | Cipher Projects # LangSmith vs Arize Phoenix vs Braintrust (2026): Tracing, Evals, and CI for Production Agents Compare LangSmith, Phoenix, and Braintrust for agent tracing, evaluatio…",
+        "LangSmith vs Langfuse vs Phoenix vs Braintrust for Agent Evaluation | Noah Sheldon noah@noahsheldon.dev © 2026 Noah Sheldon. All rights reserved. # LangSmith vs Langfuse vs Phoenix vs Braintrust for Agent Evaluation Compare tracing and evaluation workflows by how well they turn…",
+        "Tracing agents: Langfuse, LangSmith, Braintrust, Phoenix - New Runtime Analysis Nov 5, 2026 5 min read 11 sources # Tracing agents: Langfuse, LangSmith, Braintrust, Phoenix ## Which one to pick Facts checked Oct 23, 2026 - Langfuse if you want a managed service with data kept in…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 21913,
+      "domain_hit": true,
+      "domain_precision": 0.2,
+      "matched_domains": [
+        "arize.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 141.4,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "biz-serverless-postgres",
+      "category": "company_research",
+      "query": "serverless PostgreSQL branching pricing comparison Neon Supabase Turso",
+      "mode": "auto_text",
+      "latency_ms": 1226.91,
+      "latency_samples_ms": [
+        1226.91,
+        1016.98,
+        1373.74
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://neon.com/faqs/postgres-platforms-database-branching-git",
+        "https://zandigital.in/ai-agent-database-pricing",
+        "https://devops-daily.com/posts/best-branching-databases-2027",
+        "https://mani1000.tistory.com/78",
+        "https://faundr.dev/resources/tools/database/compare/turso-vs-neon-vs-supabase"
+      ],
+      "titles": [
+        "Which Postgres platforms support branching a database like Git? - Neon FAQs",
+        "Database for AI Agents: Neon vs Supabase vs PlanetScale",
+        "Best Branching Databases in 2027: What a Branch Copies, How Fast It Is, and What 100 Branches Cost",
+        "Ten Preview Branches = $1,177/Year: Supabase vs Neon vs PlanetScale vs Turso in 2026 (Pricing, Branching & Hidden TCO Traps)",
+        "Turso vs Neon vs Supabase: pricing, free tier and which to pick · Faundr"
+      ],
+      "published_dates": [
+        "2026-04-25T00:00:00.000Z",
+        "2026-10-19T00:00:00.000Z",
+        "2026-12-14T07:07:00.000Z",
+        "2026-12-03T12:13:41.000Z",
+        null
+      ],
+      "snippet_preview": [
+        "Which Postgres platforms support branching a database like Git? - Neon FAQs # Which Postgres platforms support branching a database like Git? Neon, Supabase, and Xata all offer Git-style Postgres branching. Lakebase Postgres branches are copy-on-write, instant to create, and shi…",
+        "Database for AI Agents: Neon vs Supabase vs PlanetScale # Databases for AI Agents: Supabase With Turso vs Neon vs PlanetScale on Price By Aryan Vatsa· LinkedIn· 19 October 2026· 14 min read On this page 1. Why agents break database pricing 2. Supabase with Turso 3. Neon under Da…",
+        "Best Branching Databases in 2027: What a Branch Copies, How Fast It Is, and What 100 Branches Cost Cloud 2026-12-14 20 min read DevOps Daily Team # Best Branching Databases in 2027: What a Branch Copies, How Fast It Is, and What 100 Branches Cost Short answer: \"branch\" means thr…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 21722,
+      "domain_hit": false,
+      "domain_precision": 0.0,
+      "matched_domains": [],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 291.8,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "biz-code-sandbox-apis",
+      "category": "company_research",
+      "query": "AI code interpreter sandbox API E2B Modal Daytona microVM execution",
+      "mode": "auto_text",
+      "latency_ms": 864.85,
+      "latency_samples_ms": [
+        864.85,
+        767.11,
+        1776.42
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://blog.logrocket.com/comparing-ai-agent-sandbox-platforms-e2b-modal-daytona-and-more/",
+        "https://fleetkit.dev/guides/sandbox-platform",
+        "https://modal.com/resources/best-microvm-sandboxes-ai-code-execution",
+        "https://glintbase.dev/blog/e2b-vs-modal-vs-daytona-comparison",
+        "https://adk-rust.com/en/docs/sandbox/remote-providers"
+      ],
+      "titles": [
+        "Comparing AI agent sandbox platforms: E2B, Modal, Daytona, and more - LogRocket Blog",
+        "Sandbox Platform Guide: E2B, Modal, Daytona, MicroVMs",
+        "Best microVM Sandboxes for AI Code Execution in 2026 | Modal Blog",
+        "E2B vs Modal vs Daytona: Sandboxes Compared | Glintbase",
+        "Remote Sandbox Providers - ADK-Rust Documentation | ADK-Rust"
+      ],
+      "published_dates": [
+        "2026-08-04T13:00:54.000Z",
+        "2026-11-16T00:00:00.000Z",
+        null,
+        "2026-10-07T00:00:00.000Z",
+        null
+      ],
+      "snippet_preview": [
+        "Comparing AI agent sandbox platforms: E2B, Modal, Daytona, and more - LogRocket Blog 2026-08-04 3071 #ai Ikeh Akinyemi 214680 116 Aug 4, 2026 ⋅ 10 min read # Comparing AI agent sandbox platforms: E2B, Modal, Daytona, and more Ikeh Akinyemi Ikeh Akinyemi is a software engineer ba…",
+        "Sandbox Platform Guide: E2B, Modal, Daytona, MicroVMs # Sandbox Platform Reference: Runtimes, SDKs, and Limits A sandbox platform provisions isolated cloud environments, either hardware-virtualized microVMs or application-kernel containers, where AI agents and untrusted code run…",
+        "Best microVM Sandboxes for AI Code Execution in 2026 | Modal Blog June 2026· 20 min read # Best microVM Sandboxes for AI Code Execution in 2026 AI agents that write and execute code autonomously require secure, isolated environments to run untrusted code at scale. Secure sandbox…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 22337,
+      "domain_hit": true,
+      "domain_precision": 0.2,
+      "matched_domains": [
+        "modal.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 154.4,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "news-ai-agents-mcp",
+      "category": "recent_news",
+      "query": "Model Context Protocol MCP enterprise adoption security updates",
+      "mode": "auto_text",
+      "latency_ms": 1429.72,
+      "latency_samples_ms": [
+        1429.72,
+        1118.52,
+        1500.21
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://blogs.cisco.com/security/do-your-agents-mcp-servers-pass-the-new-cis-benchmark-test-them-with-our-open-source-prober",
+        "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+        "https://openid.net/securing-ai-agents-mcp-interoperability-results-at-gartner/",
+        "https://techcommunity.microsoft.com/blog/microsoft-security-blog/the-state-of-mcp-security-in-2026/4531327",
+        "https://blog.modelcontextprotocol.io/posts/enterprise-managed-auth/"
+      ],
+      "titles": [
+        "Cisco's Open-Source Prober Helps Govern MCP Server Risk for Enterprise AI Readiness - Cisco Blogs",
+        "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore | Artificial Intelligence",
+        "Securing AI agents: MCP interoperability results at Gartner",
+        "The state of MCP security in 2026 | Microsoft Community Hub",
+        "Enterprise-Managed Authorization: Zero-touch OAuth for MCP | Model Context Protocol Blog"
+      ],
+      "published_dates": [
+        "2026-12-18T16:00:36.000Z",
+        "2026-12-28T18:05:17.000Z",
+        "2026-12-08T14:29:23.000Z",
+        "2026-06-26T16:21:41.000Z",
+        "2026-06-18T17:00:00.000Z"
+      ],
+      "snippet_preview": [
+        "Cisco's Open-Source Prober Helps Govern MCP Server Risk for Enterprise AI Readiness - Cisco Blogs # Cisco’s Open-Source Prober Helps Govern MCP Server Risk for Enterprise AI Readiness Tal Skverer Tomer Schwartz December 18, 2026 ### MCP servers are a new control point in the ent…",
+        "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore | Artificial Intelligence # How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore by Dan DeLauro, Ram Konchada, and Sebastian S…",
+        "Securing AI agents: MCP interoperability results at Gartner ## Securing AI agents: MCP interoperability results at Gartner Published December 8, 2026 The OpenID Foundation’s AI Identity Management Community Group has partnered with Gartner on an interoperability test of open sta…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 9543,
+      "domain_hit": true,
+      "domain_precision": 0.2,
+      "matched_domains": [
+        "blog.modelcontextprotocol.io"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 444.5,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "news-frontier-ai-funding",
+      "category": "recent_news",
+      "query": "AI infrastructure chip funding data center expansion 2026",
+      "mode": "auto_text",
+      "latency_ms": 1441.27,
+      "latency_samples_ms": [
+        1536.78,
+        1231.44,
+        1441.27
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://about.bnef.com/insights/data-centers/financing-compute-the-1-8-trillion-bet-on-ai-data-centers/",
+        "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+        "https://www.wsj.com/tech/oracle-broadcom-and-spacex-seek-blockbuster-debt-deals-to-pay-for-ai-chips-848e8032",
+        "https://cib.bnpparibas/ai-infrastructure-investment-2026/",
+        "https://www.datacenterfrontier.com/machine-learning/news/55409580/ai-infrastructures-next-phase-capital-power-and-the-right-to-build"
+      ],
+      "titles": [
+        "Financing Compute: The $1.8 Trillion Bet on AI Data Centers | BloombergNEF",
+        "Oracle lines up to $15.7 billion to buy OpenAI chips, report says",
+        "Exclusive | Oracle, Broadcom and SpaceX Seek Blockbuster Debt Deals to Pay for AI Chips - WSJ",
+        "AI infrastructure investment 2026: inside the USD1 trillion build-out - BNP Paribas CIB",
+        "AI Infrastructure’s Next Phase: Capital, Power and the Right to Build | Data Center Frontier"
+      ],
+      "published_dates": [
+        "2026-11-19T22:17:43.000Z",
+        "2026-12-30T06:23:11.000Z",
+        "2026-10-07T21:01:00.000Z",
+        "2026-10-05T09:53:11.000Z",
+        "2026-10-05T00:00:00.000Z"
+      ],
+      "snippet_preview": [
+        "Financing Compute: The $1.8 Trillion Bet on AI Data Centers | BloombergNEF # Financing Compute: The $1.8 Trillion Bet on AI Data Centers November 19, 2026 ### Key Takeaways: - $794 billion: Capital raised by data center developers between 3Q 2025 and 1H 2026 - 56%: Share of colo…",
+        "Oracle lines up to $15.7 billion to buy OpenAI chips, report says # Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says Published Wed, Dec 30 2026 1:23 AM EST Shikhar Gupta@in/shikhargpt Key Points - Oracle could buy the Jalapeño chips and lease them to…",
+        "Exclusive | Oracle, Broadcom and SpaceX Seek Blockbuster Debt Deals to Pay for AI Chips - WSJ # Oracle, Broadcom and SpaceX Seek Blockbuster Debt Deals to Pay for AI Chips ## Apollo, Blackstone and Goldman Sachs among lenders in talks to finance megadeals worth tens of billions…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 6675,
+      "domain_hit": true,
+      "domain_precision": 0.4,
+      "matched_domains": [
+        "cnbc.com",
+        "wsj.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 464.8,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "news-eu-ai-act",
+      "category": "recent_news",
+      "query": "EU AI Act compliance enforcement GPAI rules 2026",
+      "mode": "auto_text",
+      "latency_ms": 914.11,
+      "latency_samples_ms": [
+        914.11,
+        831.12,
+        1157.12
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers",
+        "https://digital-strategy.ec.europa.eu/en/faqs/questions-and-answers-code-practice-general-purpose-ai",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1755",
+        "https://www.matheson.com/insights/the-european-commissions-first-use-of-ai-act-enforcement-powers/",
+        "https://iapp.org/news/a/takeaways-for-gpai-providers-from-the-ai-office-s-first-requests-for-information"
+      ],
+      "titles": [
+        "Guidelines for providers of general-purpose AI models | Shaping Europe’s digital future",
+        "Questions and answers on the code of practice for General-Purpose AI | Shaping Europe’s digital future",
+        "Commission Implementing Regulation (EU) 2026/1755 of 20 July 2026 on detailed arrangements for the conduct of certain proceedings by the Commission pursuant to Regulation (EU) 2024/1689 of the European Parliament and of the Council",
+        "The European Commission’s first use of EU AI Act investigatory powers | Insights | Matheson",
+        "Takeaways for GPAI providers from the AI Office's first requests for information | IAPP"
+      ],
+      "published_dates": [
+        "2026-11-25T00:00:00.000Z",
+        "2026-07-20T00:00:00.000Z",
+        "2026-07-20T00:00:00.000Z",
+        "2026-09-25T09:08:47.000Z",
+        "2026-11-30T16:46:16.000Z"
+      ],
+      "snippet_preview": [
+        "Guidelines for providers of general-purpose AI models | Shaping Europe’s digital future # Guidelines for providers of general-purpose AI models The Commission has issued guidelines to clarify the scope of the obligations for providers of general-purpose AI models under the AI Ac…",
+        "Questions and answers on the code of practice for General-Purpose AI | Shaping Europe’s digital future # Questions and answers on the code of practice for General-Purpose AI This Q&A gives additional information about the General-Purpose AI Code of Practice. ## General FAQ What…",
+        "# Commission Implementing Regulation (EU) 2026/1755 of 20 July 2026 on detailed arrangements for the conduct of certain proceedings by the Commission pursuant to Regulation (EU) 2024/1689 of the European Parliament and of the Council Regulation (EU) 2026/1755 · European Union ·…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 13791,
+      "domain_hit": true,
+      "domain_precision": 0.6,
+      "matched_domains": [
+        "digital-strategy.ec.europa.eu",
+        "iapp.org"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 166.3,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "news-european-space-launches",
+      "category": "recent_news",
+      "query": "Ariane 6 or European rocket launch mission update 2026",
+      "mode": "auto_text",
+      "latency_ms": 1221.22,
+      "latency_samples_ms": [
+        908.21,
+        1234.8,
+        1221.22
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://newsroom.arianespace.com/flight-va272-launch-update-543452/",
+        "https://www.numerama.com/sciences/2408879-ariane-6-loupe-son-ultime-creneau-de-2026-la-fusee-vega-c-lui-vole-la-vedette-avec-un-tir-parfaitement-reussi.html",
+        "https://newsroom.arianespace.com/mission-va272-ariane-6-launch-rescheduled-for-december-19-2026/",
+        "https://air-cosmos.latribune.fr/article/espace/51840759148161/ariane-6-n-aura-vole-que-cinq-fois-cette-annee",
+        "https://newsroom.arianespace.com/flight-va272-launch-update/"
+      ],
+      "titles": [
+        "Flight VA272: Launch update | Newsroom Arianespace",
+        "Ariane 6 loupe son ultime créneau de 2026, la fusée Vega C lui vole la vedette avec un tir parfaitement réussi - Numerama",
+        "Mission VA272: Ariane 6 Launch Rescheduled for December 19, 2026 | Newsroom Arianespace",
+        "Ariane 6 n’aura volé que cinq fois cette année",
+        "Flight VA272: Launch update | Newsroom Arianespace"
+      ],
+      "published_dates": [
+        "2026-12-22T18:51:41.000Z",
+        "2026-12-28T13:56:47.000Z",
+        "2026-12-18T21:23:01.000Z",
+        "2026-12-23T11:10:00.000Z",
+        "2026-12-18T08:40:00.000Z"
+      ],
+      "snippet_preview": [
+        "Flight VA272: Launch update | Newsroom Arianespace # Flight VA272: Launch update Ariane 6 22.12.2026 Following the technical event that occurred on Tuesday, December 22<sup>nd</sup>, affecting the launcher's ground support means, decision has been taken to reschedule VA272 launc…",
+        "Ariane 6 loupe son ultime créneau de 2026, la fusée Vega C lui vole la vedette avec un tir parfaitement réussi - Numerama Publié le 28 décembre 2026 à 14h56 # Ariane 6 loupe son ultime créneau de 2026, la fusée Vega C lui vole la vedette avec un tir parfaitement réussi Deux fusé…",
+        "Mission VA272: Ariane 6 Launch Rescheduled for December 19, 2026 | Newsroom Arianespace # Mission VA272: Ariane 6 Launch Rescheduled for December 19, 2026 Ariane 6 18.12.2026 Following the technical event that occurred on December 17 during the launch chronology, teams have carr…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 2997,
+      "domain_hit": true,
+      "domain_precision": 0.6,
+      "matched_domains": [
+        "newsroom.arianespace.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 217.5,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "news-open-weight-llms",
+      "category": "recent_news",
+      "query": "open weight LLM release benchmark announcement 2026",
+      "mode": "auto_text",
+      "latency_ms": 1228.82,
+      "latency_samples_ms": [
+        1228.82,
+        1312.09,
+        1158.96
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://www.aboutamazon.com/amazon-ergo",
+        "https://huggingface.co/blog/mistral-large4",
+        "https://aleph-alpha.com/en/blog/bienenelfe-has-landed-a-sovereign-open-weight-model/",
+        "https://qwen.ai/blog?id=qwen3.5",
+        "https://www.nii.ac.jp/en/news/release/2026/0403.html"
+      ],
+      "titles": [
+        "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
+        "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
+        "Bienenelfe Has Landed: A Sovereign Open-Weight Model — Aleph Alpha",
+        "Qwen3.5: Towards Native Multimodal Agents",
+        "Release of New Japanese LLMs, \"LLM-jp-4 8B\" and \"LLM-jp-4 32B-A3B\", Trained on a High-Quality Corpus of Approximately 12 Trillion Tokens under an Open-Source LicenseSurpassing GPT-4o and Qwen3-8B on Several Standard Benchmarks - National Institute of Informatics"
+      ],
+      "published_dates": [
+        "2026-12-01T17:45:05.000Z",
+        "2026-10-29T00:00:00.000Z",
+        "2026-10-03T00:00:00.000Z",
+        "2026-02-13T20:00:00.000Z",
+        "2026-04-03T00:00:00.000Z"
+      ],
+      "snippet_preview": [
+        "Introducing Amazon Ergo: A fast, cost-effective open-weights model # Introducing Amazon Ergo A fast, cost-effective frontier open-weights model for software engineering and agentic workflows. Written by Amazon Frontier Model Research (FMR) Published: December 01, 2026 Today we a…",
+        "# Welcome Le Chonk: Mistral Large 4 on Hugging Face Published October 29, 2026 merve merve Alvaro Bartolome alvarobartt qgallouedec ariG23498 Mistral Large 4 (aka Le Chonk) is a multimodal, multilingual, Mixture-of-Experts (MoE) model from Mistral. It takes text and images as in…",
+        "Bienenelfe Has Landed: A Sovereign Open-Weight Model — Aleph Alpha Aleph Alpha 03/10/2026 # Bienenelfe Has Landed: A Sovereign Open-Weight Model On the Day of German Reunification, we are releasing our new model: Bienenelfe. Bienenelfe is an English-German Mixture-of-Experts Tra…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 59688,
+      "domain_hit": true,
+      "domain_precision": 0.2,
+      "matched_domains": [
+        "huggingface.co"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 464.4,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "tech-hallucination-verification",
+      "category": "tech_lookup",
+      "query": "LLM hallucination detection factual verification FActScore atomic facts paper",
+      "mode": "auto_text",
+      "latency_ms": 1278.98,
+      "latency_samples_ms": [
+        1318.2,
+        1278.98,
+        1150.68
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://aclanthology.org/2023.emnlp-main.741/",
+        "https://arxiv.org/abs/2305.14251",
+        "https://arxiv.org/pdf/2305.14251v2.pdf",
+        "https://par.nsf.gov/biblio/10523436-factscore-fine-grained-atomic-evaluation-factual-precision-long-form-text-generation",
+        "https://ai.meta.com/research/publications/factscore-fine-grained-atomic-evaluation-of-factual-precision-in-long-form-text-generation/"
+      ],
+      "titles": [
+        "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation - ACL Anthology",
+        "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation",
+        "FACTSCORE: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation",
+        "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation | NSF Public Access Repository",
+        "FactScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation | Research - AI at Meta"
+      ],
+      "published_dates": [
+        null,
+        "2023-01-01T00:00:00.000Z",
+        "2023-10-11T00:00:00.000Z",
+        "2023-01-01T00:00:00.000Z",
+        "2023-11-17T00:00:00.000Z"
+      ],
+      "snippet_preview": [
+        "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation - ACL Anthology ## FA ct S core: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation Sewon Min, Kalpesh Krishna, Xinxi Lyu, Mike Lewis, Wen-tau Yih, Pang Koh,…",
+        "# FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation Conference on Empirical Methods in Natural Language Processing (EMNLP). Published: 2023-01-01. 599 citations. ## Identifiers - DOI: https://doi.org/10.18653/v1/2023.emnlp-main.741 - DOI…",
+        "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation arXiv:2305.14251v2 [cs.CL] 11 Oct 2023 # FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation Sewon Min Kalpesh Krishna Xinxi Lyu Mike Lewis Wen-tau…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 61984,
+      "domain_hit": true,
+      "domain_precision": 0.6,
+      "matched_domains": [
+        "aclanthology.org",
+        "arxiv.org"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 464.3,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "tech-rag-citation-eval",
+      "category": "tech_lookup",
+      "query": "evaluating RAG groundedness citation faithfulness RAGAS ALCE paper",
+      "mode": "auto_text",
+      "latency_ms": 1126.21,
+      "latency_samples_ms": [
+        1682.15,
+        1126.21,
+        1112.99
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://aclanthology.org/2023.emnlp-main.398/",
+        "https://aclanthology.org/2024.eacl-demo.16.pdf",
+        "https://arxiv.org/abs/2412.18004",
+        "https://github.com/princeton-nlp/ALCE/",
+        "https://doi.org/10.18653/v1/2024.inlg-main.35"
+      ],
+      "titles": [
+        "Enabling Large Language Models to Generate Text with Citations - ACL Anthology",
+        "RAGAS: Automated Evaluation of Retrieval Augmented Generation",
+        "Correctness is not Faithfulness in Retrieval Augmented Generation Attributions",
+        "princeton-nlp/ALCE",
+        "Towards Fine-Grained Citation Evaluation in Generated Text: A Comparative Analysis of Faithfulness Metrics"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "2025-07-18T00:00:00.000Z",
+        null,
+        "2024-01-01T00:00:00.000Z"
+      ],
+      "snippet_preview": [
+        "Enabling Large Language Models to Generate Text with Citations - ACL Anthology ## Enabling Large Language Models to Generate Text with Citations Tianyu Gao, Howard Yen, Jiatong Yu, Danqi Chen ##### Abstract Large language models (LLMs) have emerged as a widely-used tool for info…",
+        "# RAGAs: Automated Evaluation of Retrieval Augmented Generation **Shahul Es†, Jithin James†, Luis Espinosa-Anke◇, Steven Schockaert*** †Exploding Gradients *CardiffNLP, Cardiff University, United Kingdom ◇AMPLYFI, United Kingdom {shahules786,jamesjithin97}@gmail.com {espinosa-an…",
+        "# Correctness is not Faithfulness in Retrieval Augmented Generation Attributions ACM SIGIR International Conference on Theory of Information Retrieval (ICTIR). Published: 2025-07-18. 172 citations. ## Identifiers - DOI: https://doi.org/10.1145/3731120.3744592 - DOI: https://doi.…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 42438,
+      "domain_hit": true,
+      "domain_precision": 0.8,
+      "matched_domains": [
+        "aclanthology.org",
+        "arxiv.org",
+        "github.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 495.3,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "tech-bm25-dense-hybrid",
+      "category": "tech_lookup",
+      "query": "hybrid retrieval BM25 dense embeddings Reciprocal Rank Fusion RRF evaluation",
+      "mode": "auto_text",
+      "latency_ms": 1524.78,
+      "latency_samples_ms": [
+        1497.16,
+        1524.78,
+        1918.09
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://dl.acm.org/doi/full/10.1145/3596512",
+        "https://www.nature.com/articles/s41598-026-71757-y",
+        "https://sol.sbc.org.br/index.php/stil/article/download/44630/44393/",
+        "https://jurnal.polibatam.ac.id/index.php/JAIC/article/download/14174/4024/46066",
+        "https://aclanthology.org/2026.nllp-1.31.pdf"
+      ],
+      "titles": [
+        "An Analysis of Fusion Functions for Hybrid Retrieval | ACM Transactions on Information Systems",
+        "Benchmarking retrieval strategies for curriculum-aligned retrieval-augmented generation using NCERT-RAG-Eval STEM textbooks | Scientific Reports",
+        "Fusao H ˜ ´ıbrida para Recuperac¸ao de Informac¸ ˜ ao Jur ˜ ´ıdica Brasileira",
+        "Comparing BM25, Multilingual-E5, and Reciprocal Rank Fusion for Retrieval-Augmented Generation",
+        "Retrieval for Legal AI: Complementarity and Cross-Collection Interference in Brazilian Legal Collections"
+      ],
+      "published_dates": [
+        "2023-08-18T00:00:00.000Z",
+        "2026-09-17T00:00:00.000Z",
+        null,
+        null,
+        null
+      ],
+      "snippet_preview": [
+        "An Analysis of Fusion Functions for Hybrid Retrieval | ACM Transactions on Information Systems # An Analysis of Fusion Functions for Hybrid Retrieval Authors: Sebastian Bruch, Siyu Gai, Amir Ingber Authors Info & Claims ACM Transactions on Information Systems, Volume 42, Issue 1…",
+        "Benchmarking retrieval strategies for curriculum-aligned retrieval-augmented generation using NCERT-RAG-Eval STEM textbooks | Scientific Reports - Article - Open access - Published: 17 September 2026 # Benchmarking retrieval strategies for curriculum-aligned retrieval-augmented…",
+        "## Fusao H ˜ ´ıbrida para Recuperac¸ao de Informac¸ ˜ ao Jur ˜ ´ıdica Brasileira Flavio Soriano, Guilherme Evangelista, Celso Franc¸a, ´ Gisele Pappa, Wagner Meira Jr. e Marcos Gonc¸alves 1Universidade Federal de Minas Gerais, Brasil { flaviosoriano,guilherme.evangelista,celsofr…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 85981,
+      "domain_hit": true,
+      "domain_precision": 0.2,
+      "matched_domains": [
+        "aclanthology.org"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 531.3,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "tech-agent-search-benchmark",
+      "category": "tech_lookup",
+      "query": "web search benchmark for AI agents SimpleQA BrowseComp evaluation methodology",
+      "mode": "auto_text",
+      "latency_ms": 1088.5,
+      "latency_samples_ms": [
+        1150.53,
+        1082.6,
+        1088.5
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://openai.com/index/introducing-simpleqa/",
+        "https://arxiv.org/html/2504.12516",
+        "https://cdn.openai.com/papers/simpleqa.pdf",
+        "https://github.com/openai/simple-evals?tab=readme-ov-file",
+        "https://parallel.ai/articles/how-we-evaluate-web-search-apis"
+      ],
+      "titles": [
+        "Introducing SimpleQA | OpenAI",
+        "BrowseComp: A Simple Yet ChallengingBenchmark for Browsing Agents",
+        "Measuring short-form factuality in large language models",
+        "openai/simple-evals",
+        "Search API Benchmark: How We Evaluate Web Search APIs | Parallel"
+      ],
+      "published_dates": [
+        "2024-10-30T00:00:00.000Z",
+        "2025-04-16T00:00:00.000Z",
+        null,
+        null,
+        "2026-09-28T22:03:35.000Z"
+      ],
+      "snippet_preview": [
+        "Introducing SimpleQA | OpenAI October 30, 2024 # Introducing SimpleQA A factuality benchmark called SimpleQA that measures the ability for language models to answer short, fact-seeking questions. An open problem in artificial intelligence is how to train models that produce resp…",
+        "BrowseComp: A Simple Yet ChallengingBenchmark for Browsing Agents arXiv:2504.12516v1 [cs.CL] 16 Apr 2025 # BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents Jason Wei<sup>∗</sup> Zhiqing Sun Spencer Papay Scott McKinney Jeffrey Han Isa Fulford Hyung Won Chung Al…",
+        "# Measuring short-form factuality in # large language models Jason Wei*∗* Nguyen Karina∗ Hyung Won Chung Yunxin Joy Jiao Spencer Papay Amelia Glaese John Schulman William Fedus OpenAI Abstract We present SimpleQA, a benchmark that evaluates the ability of language models to answ…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 25974,
+      "domain_hit": true,
+      "domain_precision": 0.8,
+      "matched_domains": [
+        "openai.com",
+        "arxiv.org",
+        "cdn.openai.com",
+        "github.com"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 346.5,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    },
+    {
+      "query_id": "tech-prompt-caching-kv",
+      "category": "tech_lookup",
+      "query": "LLM prefix caching KV cache PagedAttention vLLM memory efficiency paper",
+      "mode": "auto_text",
+      "latency_ms": 1061.91,
+      "latency_samples_ms": [
+        1061.91,
+        998.83,
+        1081.12
+      ],
+      "error": null,
+      "result_count": 5,
+      "urls": [
+        "https://arxiv.org/abs/2309.06180",
+        "https://dl.acm.org/doi/pdf/10.1145/3600006.3613165",
+        "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2026/EECS-2026-206.pdf",
+        "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2025/Archive/EECS-2025-192.pdf",
+        "https://arxiv.org/abs/2609.19657"
+      ],
+      "titles": [
+        "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+        "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+        "Building Open Source Inference Serving Systems",
+        "Professor Ion Stoica, Chair Professor Joseph E. Gonzalez Professor Scott Shenker Professor Hao Zhang",
+        "PrefixBench-H100: Characterizing Prefix Reuse and Time-to-First-Token in H100 LLM Serving"
+      ],
+      "published_dates": [
+        "2023-09-12T00:00:00.000Z",
+        null,
+        null,
+        null,
+        "2026-09-17T00:00:00.000Z"
+      ],
+      "snippet_preview": [
+        "# Efficient Memory Management for Large Language Model Serving with PagedAttention arXiv. Published: 2023-09-12. Preprint. 51 citations. ## Identifiers - DOI: https://doi.org/10.48550/arxiv.2309.06180 - arXiv: 2309.06180 ## Abstract High throughput serving of large language mode…",
+        "Three circular ACM badges: red “Artifacts Evaluated / Functional V1.1,” green “Artifacts Available / V1.1,” and blue “Results Reproduced / V1.1.” # Efficient Memory Management for Large Language Model Serving with PagedAttention Woosuk Kwon1,* Zhuohan Li1,* Siyuan Zhuang1 Ying S…",
+        "# Building Open Source Inference Serving Systems *Simon Mo* Photograph of the University of California, Berkeley’s Sather Tower, showing its tall masonry shaft, arched openings, and pointed spire. Electrical Engineering and Computer Sciences University of California, Berkeley Te…"
+      ],
+      "answer_text": null,
+      "payload_tokens": 207807,
+      "domain_hit": true,
+      "domain_precision": 0.6,
+      "matched_domains": [
+        "arxiv.org",
+        "dl.acm.org"
+      ],
+      "term_coverage": 1.0,
+      "missing_terms": [],
+      "est_cost_usd": 0.012,
+      "reported_cost_usd": 0.007,
+      "resolved_search_type": "",
+      "server_search_time_ms": 178.9,
+      "cost_breakdown": {
+        "base_request_usd": 0.007,
+        "extra_results_usd": 0.0,
+        "contents_usd": 0.005,
+        "total_usd": 0.012
+      },
+      "from_cache": false,
+      "is_empty": false
+    }
+  ]
+}
