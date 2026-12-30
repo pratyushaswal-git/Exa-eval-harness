@@ -1,8 +1,15 @@
 # Exa Eval Harness
 
-A reproducible Python CLI benchmark — plus clickable single-file HTML reports — comparing Exa API search, content, and answer modes (`lite` vs. `auto`, `highlights` vs. full `text`, and `/answer`) on **deterministic quality, latency variance, token count, and cost**.
+[![CI](https://github.com/pratyushaswal-git/Exa-eval-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/pratyushaswal-git/Exa-eval-harness/actions/workflows/ci.yml)
+[![Live Report](https://img.shields.io/badge/Live%20Report-4--Mode%20Benchmark-059669)](https://pratyushaswal-git.github.io/Exa-eval-harness/)
+[![Latency Variance](https://img.shields.io/badge/Live%20Report-3x%20Latency%20Variance-3b5bdb)](https://pratyushaswal-git.github.io/Exa-eval-harness/variance.html)
 
-Built as a practical proof-of-work artifact for evaluating retrieval tradeoffs in agent and RAG pipelines using the official `exa-py` SDK (`2.31.0`).
+**In plain English:** This tool tests different ways of searching the web with the [Exa API](https://exa.ai) so developers can see which option gives the best answers, loads fastest, uses the fewest AI context tokens, and costs the least. It runs the same 20 real-world questions across each mode, saves the raw results, and turns them into clickable web reports — no guesswork and no made-up numbers.
+
+- **Interactive 4-Mode Report (incl. `/answer`):** [pratyushaswal-git.github.io/Exa-eval-harness](https://pratyushaswal-git.github.io/Exa-eval-harness/)
+- **Interactive 3× Latency Variance Report:** [pratyushaswal-git.github.io/Exa-eval-harness/variance.html](https://pratyushaswal-git.github.io/Exa-eval-harness/variance.html)
+
+Built as a reproducible Python CLI benchmark using the official `exa-py` SDK (`2.31.0`) to evaluate retrieval tradeoffs in AI agent and RAG pipelines (`lite` vs. `auto`, `highlights` vs. full `text`, and `/answer`).
 
 > **Status:** Verified live runs complete — **0 errors, 0 empty results across 260 live API calls** (~**\$1.54** total API-reported spend, ~15% of the \$10/mo Starter credit). Every metric below comes directly from saved JSON artifacts in [`results/`](results/).
 
