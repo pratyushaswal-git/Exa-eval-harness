@@ -164,11 +164,17 @@ def compute_mode_summaries(
 
         total_cost = round(sum(r.est_cost_usd for r in items), 6)
         cost_per_1k = round((total_cost / total) * 1000.0, 4) if total > 0 else 0.0
-        reported_vals = [r.reported_cost_usd for r in items if r.reported_cost_usd is not None]
-        total_reported = round(sum(reported_vals), 6) if reported_vals else None
+        total_reported_sum = 0.0
+        total_reported_calls = 0
+        for r in items:
+            if r.reported_cost_usd is not None:
+                call_count = len(r.latency_samples_ms) if r.latency_samples_ms else 1
+                total_reported_sum += r.reported_cost_usd * call_count
+                total_reported_calls += call_count
+        total_reported = round(total_reported_sum, 6) if total_reported_calls > 0 else None
         reported_per_1k = (
-            round((total_reported / len(reported_vals)) * 1000.0, 4)
-            if reported_vals and total_reported is not None
+            round((total_reported / total_reported_calls) * 1000.0, 4)
+            if total_reported_calls > 0 and total_reported is not None
             else None
         )
 

@@ -68,20 +68,22 @@ def _find_disagreements_and_misses(summary: RunSummary) -> list[dict[str, object
 
 
 def _compute_reported_cost_by_mode(summary: RunSummary) -> dict[str, tuple[float | None, float | None]]:
-    """Return {mode: (total_reported_usd, reported_per_1k_usd)} derived from results."""
-    by_mode: dict[str, list[float]] = defaultdict(list)
+    """Return {mode: (total_reported_usd, reported_per_1k_usd)} scaled by call count."""
+    sum_by_mode: dict[str, float] = defaultdict(float)
+    calls_by_mode: dict[str, int] = defaultdict(int)
     for r in summary.results:
         if r.reported_cost_usd is not None:
-            by_mode[r.mode].append(r.reported_cost_usd)
+            call_count = len(r.latency_samples_ms) if r.latency_samples_ms else 1
+            sum_by_mode[r.mode] += r.reported_cost_usd * call_count
+            calls_by_mode[r.mode] += call_count
     out: dict[str, tuple[float | None, float | None]] = {}
     for ms in summary.mode_summaries:
-        if ms.total_reported_cost_usd is not None and ms.reported_cost_per_1k_usd is not None:
-            out[ms.mode] = (ms.total_reported_cost_usd, ms.reported_cost_per_1k_usd)
-        elif by_mode.get(ms.mode):
-            vals = by_mode[ms.mode]
-            total = round(sum(vals), 6)
-            per_1k = round((total / len(vals)) * 1000.0, 4)
+        if calls_by_mode.get(ms.mode):
+            total = round(sum_by_mode[ms.mode], 6)
+            per_1k = round((total / calls_by_mode[ms.mode]) * 1000.0, 4)
             out[ms.mode] = (total, per_1k)
+        elif ms.total_reported_cost_usd is not None and ms.reported_cost_per_1k_usd is not None:
+            out[ms.mode] = (ms.total_reported_cost_usd, ms.reported_cost_per_1k_usd)
         else:
             out[ms.mode] = (None, None)
     return out
@@ -92,10 +94,16 @@ def render_markdown(summary: RunSummary) -> str:
     meta = summary.metadata
     baseline = meta.baseline_mode or "none"
     reported_by_mode = _compute_reported_cost_by_mode(summary)
-    reported_costs = [r.reported_cost_usd for r in summary.results if r.reported_cost_usd is not None]
-    has_reported = bool(reported_costs)
+    reported_totals = [tot for tot, _ in reported_by_mode.values() if tot is not None]
+    has_reported = bool(reported_totals)
+    reported_sum = round(sum(reported_totals), 6) if has_reported else 0.0
+    reported_label = (
+        f"Reported API Cost (per-query `cost_dollars.total` × sample count, {meta.live_calls} live calls)"
+        if meta.repeats > 1
+        else "Reported API Cost (sum of `cost_dollars.total`)"
+    )
     reported_total_line = (
-        f"| Reported API Cost (sum of `cost_dollars.total`) | {_fmt_usd(sum(reported_costs), 4)} |"
+        f"| {reported_label} | {_fmt_usd(reported_sum, 4)} |"
         if has_reported
         else "| Reported API Cost | Not returned by SDK/mock in this run |"
     )
@@ -217,7 +225,9 @@ def render_markdown(summary: RunSummary) -> str:
             f"- **Pricing estimate:** Derived from published Exa rates ({PRICING_SOURCE}, verified {meta.pricing_as_of}); actual dashboard billing can differ.",
             f"- **Token proxy:** Token counts use `tiktoken` (`{meta.tokenizer_encoding}`) on concatenated returned content payloads; other LLM tokenizers will differ slightly.",
             "- **Objective checks vs. semantic quality:** `domain_hit@K` and `term_coverage` measure authoritative domain presence and factual keyword overlap — they do not replace human review or an LLM relevance rubric.",
-            f"- **Sample size & variance:** {meta.query_count} curated queries, single run per mode. Latency (median / p95) reflects network conditions during this run; repeat runs are recommended before making strict SLA claims.",
+            f"- **Sample size & variance:** {meta.query_count} curated queries, "
+            f"{'single run per mode' if meta.repeats == 1 else f'{meta.repeats} live repeats per mode ({meta.live_calls} live calls, {meta.cache_hits} cached)'}. "
+            "Latency (min / median / p95 / max) reflects network conditions during this run; repeat runs are recommended before making strict SLA claims.",
             "- **Failed queries:** Errors and empty results are never silently dropped from quality rates (`domain_hit_rate` and `avg_term_coverage` count errors as `0` when checks apply).",
             "",
         ]
@@ -807,7 +817,7 @@ def render_html(summary: RunSummary) -> str:
         <li><strong>Pricing estimate:</strong> USD costs are estimated from published Exa rates (<a href="{pricing_url_esc}" target="_blank" rel="noopener noreferrer">{pricing_url_esc}</a>, verified {pricing_date_esc}) unless explicitly marked as API-reported <code>cost_dollars.total</code>.</li>
         <li><strong>Token count proxy:</strong> Payload token counts use <code>tiktoken</code> (<code>cl100k_base</code>) over concatenated returned text/highlights. Actual token counts vary across LLM tokenizers.</li>
         <li><strong>Objective metrics vs. semantic quality:</strong> <code>domain_hit@K</code> and <code>term_coverage</code> are reproducible proxies, not substitutes for human relevance review or a calibrated LLM judge.</li>
-        <li><strong>Sample size &amp; variance:</strong> Single run over a curated query suite. Latency figures depend on network conditions at run time; repeat runs are needed for tight SLA estimates.</li>
+        <li><strong>Sample size &amp; variance:</strong> {'Single run' if summary.metadata.repeats == 1 else f'{summary.metadata.repeats}× live repeats ({summary.metadata.live_calls} live calls)'} over a curated query suite. Latency figures depend on network conditions at run time; repeat runs are needed for tight SLA estimates.</li>
         <li><strong>Data safety:</strong> This standalone report contains zero API keys, request headers, or environment secrets.</li>
       </ul>
     </footer>

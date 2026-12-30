@@ -349,12 +349,16 @@ def test_execute_suite_repeats_collects_variance_and_bypasses_cache(tmp_path: Pa
     assert ms.min_latency_ms is not None
     assert ms.max_latency_ms is not None
     assert ms.min_latency_ms <= ms.median_latency_ms <= ms.max_latency_ms
+    assert ms.total_reported_cost_usd == pytest.approx(0.036)  # 3 repeats * $0.012
+    assert ms.reported_cost_per_1k_usd == pytest.approx(12.0)  # rate per 1k calls unchanged
 
     md = render_markdown(summary)
     assert "| Min ms | Median ms | p95 ms | Max ms |" in md
     assert "| Repeats per query | 3 |" in md
+    assert "$0.0360" in md
 
     html_doc = render_html(summary)
     assert '"min_latency_ms"' in html_doc
     assert '"max_latency_ms"' in html_doc
+    assert '"total_reported_cost_usd": 0.036' in html_doc
 

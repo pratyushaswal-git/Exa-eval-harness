@@ -127,5 +127,5 @@
 - **Pricing estimate:** Derived from published Exa rates (https://exa.ai/docs/admin/pricing, verified 2026-12-30); actual dashboard billing can differ.
 - **Token proxy:** Token counts use `tiktoken` (`cl100k_base`) on concatenated returned content payloads; other LLM tokenizers will differ slightly.
 - **Objective checks vs. semantic quality:** `domain_hit@K` and `term_coverage` measure authoritative domain presence and factual keyword overlap — they do not replace human review or an LLM relevance rubric.
-- **Sample size & variance:** 20 curated queries, single run per mode. Latency (median / p95) reflects network conditions during this run; repeat runs are recommended before making strict SLA claims.
+- **Sample size & variance:** 20 curated queries, single run per mode. Latency (min / median / p95 / max) reflects network conditions during this run; repeat runs are recommended before making strict SLA claims.
 - **Failed queries:** Errors and empty results are never silently dropped from quality rates (`domain_hit_rate` and `avg_term_coverage` count errors as `0` when checks apply).
