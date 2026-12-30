@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exa-eval-harness"
+version = "0.1.0"
+description = "Reproducible CLI benchmark and standalone HTML report comparing Exa API search & content modes on quality, latency, tokens, and cost."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "exa-py>=1.0.0",
+    "pydantic>=2.0",
+    "pyyaml>=6.0",
+    "tiktoken>=0.7",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+exa-eval = "src.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

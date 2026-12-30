@@ -1,0 +1,328 @@
+# Curated 20-query benchmark suite for Exa Eval Harness
+# 4 categories × 5 queries each:
+#   - dev_docs: developer documentation & API implementation details
+#   - company_research: company, product, and vendor landscape lookups
+#   - recent_news: time-filtered recent news & announcements (start_published_date + category_filter)
+#   - tech_lookup: technical papers, benchmarks, and evaluation methodology
+#
+# Objective checks (no LLM required):
+#   - expected_domains: authoritative domains expected in top-K result URLs
+#   - must_contain_terms: factual terms expected in returned text/highlights (case-insensitive)
+
+# --- 1. Developer Docs & APIs (5) ---
+- id: dev-stripe-webhooks
+  category: dev_docs
+  query: "Stripe verify webhook signature raw body Node.js"
+  num_results: 5
+  expected_domains:
+    - docs.stripe.com
+    - stripe.com
+  must_contain_terms:
+    - stripe-signature
+    - constructEvent
+    - webhook
+
+- id: dev-supabase-rls-pgtap
+  category: dev_docs
+  query: "Supabase Row Level Security RLS policies testing with pgTAP"
+  num_results: 5
+  expected_domains:
+    - supabase.com
+  must_contain_terms:
+    - RLS
+    - pgTAP
+    - policy
+
+- id: dev-fastapi-async-tests
+  category: dev_docs
+  query: "FastAPI async testing with httpx AsyncClient pytest ASGITransport"
+  num_results: 5
+  expected_domains:
+    - fastapi.tiangolo.com
+    - python-httpx.org
+    - github.com
+  must_contain_terms:
+    - AsyncClient
+    - pytest
+    - ASGITransport
+
+- id: dev-nextjs-pwa-service-worker
+  category: dev_docs
+  query: "Next.js App Router progressive web app service worker manifest"
+  num_results: 5
+  expected_domains:
+    - nextjs.org
+    - developer.mozilla.org
+    - web.dev
+  must_contain_terms:
+    - service worker
+    - manifest
+    - Next.js
+
+- id: dev-postgres-hnsw-pgvector
+  category: dev_docs
+  query: "pgvector HNSW index creation parameters m ef_construction PostgreSQL"
+  num_results: 5
+  expected_domains:
+    - github.com
+    - supabase.com
+    - neon.tech
+    - postgresql.org
+    - crunchydata.com
+  must_contain_terms:
+    - HNSW
+    - ef_construction
+    - pgvector
+
+# --- 2. Company & Product Research (5) ---
+- id: biz-european-launch-vehicles
+  category: company_research
+  query: "European small launch vehicle startups Orbex Isar Aerospace Rocket Factory Augsburg"
+  num_results: 5
+  expected_domains:
+    - isaraerospace.com
+    - orbex.space
+    - rfa.space
+    - spacenews.com
+    - esa.int
+    - wikipedia.org
+  must_contain_terms:
+    - Isar Aerospace
+    - Orbex
+    - launch
+
+- id: biz-ai-voice-tts-providers
+  category: company_research
+  query: "low latency AI voice TTS API providers comparison ElevenLabs Deepgram Cartesia"
+  num_results: 5
+  expected_domains:
+    - elevenlabs.io
+    - deepgram.com
+    - cartesia.ai
+    - livekit.io
+    - github.com
+  must_contain_terms:
+    - ElevenLabs
+    - Deepgram
+    - Cartesia
+
+- id: biz-agent-eval-frameworks
+  category: company_research
+  query: "LLM agent evaluation observability frameworks Braintrust LangSmith Arize Phoenix"
+  num_results: 5
+  expected_domains:
+    - braintrust.dev
+    - docs.smith.langchain.com
+    - langchain.com
+    - arize.com
+    - phoenix.arize.com
+    - github.com
+  must_contain_terms:
+    - Braintrust
+    - LangSmith
+    - Phoenix
+
+- id: biz-serverless-postgres
+  category: company_research
+  query: "serverless PostgreSQL branching pricing comparison Neon Supabase Turso"
+  num_results: 5
+  expected_domains:
+    - neon.tech
+    - supabase.com
+    - turso.tech
+    - news.ycombinator.com
+  must_contain_terms:
+    - Neon
+    - Supabase
+    - branching
+
+- id: biz-code-sandbox-apis
+  category: company_research
+  query: "AI code interpreter sandbox API E2B Modal Daytona microVM execution"
+  num_results: 5
+  expected_domains:
+    - e2b.dev
+    - modal.com
+    - daytona.io
+    - github.com
+  must_contain_terms:
+    - E2B
+    - sandbox
+    - microVM
+
+# --- 3. Recent News / Time-Filtered (5) ---
+- id: news-ai-agents-mcp
+  category: recent_news
+  query: "Model Context Protocol MCP enterprise adoption security updates"
+  num_results: 5
+  category_filter: news
+  start_published_date: "2026-01-01"
+  expected_domains:
+    - techcrunch.com
+    - theverge.com
+    - arstechnica.com
+    - reuters.com
+    - infoworld.com
+    - venturebeat.com
+    - anthropic.com
+    - modelcontextprotocol.io
+    - github.blog
+    - cloud.google.com
+    - openai.com
+  must_contain_terms:
+    - MCP
+    - Model Context Protocol
+
+- id: news-frontier-ai-funding
+  category: recent_news
+  query: "AI infrastructure chip funding data center expansion 2026"
+  num_results: 5
+  category_filter: news
+  start_published_date: "2026-01-01"
+  expected_domains:
+    - reuters.com
+    - bloomberg.com
+    - techcrunch.com
+    - cnbc.com
+    - ft.com
+    - wsj.com
+    - theverge.com
+    - datacenterdynamics.com
+  must_contain_terms:
+    - data center
+    - AI
+
+- id: news-eu-ai-act
+  category: recent_news
+  query: "EU AI Act compliance enforcement GPAI rules 2026"
+  num_results: 5
+  category_filter: news
+  start_published_date: "2026-01-01"
+  expected_domains:
+    - reuters.com
+    - politico.eu
+    - techcrunch.com
+    - euractiv.com
+    - ft.com
+    - bloomberg.com
+    - digital-strategy.ec.europa.eu
+    - ec.europa.eu
+    - iapp.org
+  must_contain_terms:
+    - AI Act
+    - EU
+
+- id: news-european-space-launches
+  category: recent_news
+  query: "Ariane 6 or European rocket launch mission update 2026"
+  num_results: 5
+  category_filter: news
+  start_published_date: "2026-01-01"
+  expected_domains:
+    - spacenews.com
+    - esa.int
+    - reuters.com
+    - arianespace.com
+    - nasaspaceflight.com
+    - arstechnica.com
+    - space.com
+  must_contain_terms:
+    - Ariane 6
+    - launch
+
+- id: news-open-weight-llms
+  category: recent_news
+  query: "open weight LLM release benchmark announcement 2026"
+  num_results: 5
+  category_filter: news
+  start_published_date: "2026-01-01"
+  expected_domains:
+    - techcrunch.com
+    - theverge.com
+    - arstechnica.com
+    - venturebeat.com
+    - huggingface.co
+    - reuters.com
+    - infoq.com
+    - technologyreview.com
+  must_contain_terms:
+    - open
+    - model
+
+# --- 4. Technical / Research Lookup (5) ---
+- id: tech-hallucination-verification
+  category: tech_lookup
+  query: "LLM hallucination detection factual verification FActScore atomic facts paper"
+  num_results: 5
+  expected_domains:
+    - arxiv.org
+    - aclanthology.org
+    - github.com
+    - huggingface.co
+    - semanticscholar.org
+  must_contain_terms:
+    - FActScore
+    - atomic
+    - hallucination
+
+- id: tech-rag-citation-eval
+  category: tech_lookup
+  query: "evaluating RAG groundedness citation faithfulness RAGAS ALCE paper"
+  num_results: 5
+  expected_domains:
+    - arxiv.org
+    - aclanthology.org
+    - docs.ragas.io
+    - github.com
+    - huggingface.co
+  must_contain_terms:
+    - citation
+    - faithfulness
+    - RAG
+
+- id: tech-bm25-dense-hybrid
+  category: tech_lookup
+  query: "hybrid retrieval BM25 dense embeddings Reciprocal Rank Fusion RRF evaluation"
+  num_results: 5
+  expected_domains:
+    - arxiv.org
+    - elastic.co
+    - qdrant.tech
+    - weaviate.io
+    - github.com
+    - plg.uwaterloo.ca
+    - aclanthology.org
+  must_contain_terms:
+    - Reciprocal Rank Fusion
+    - BM25
+    - retrieval
+
+- id: tech-agent-search-benchmark
+  category: tech_lookup
+  query: "web search benchmark for AI agents SimpleQA BrowseComp evaluation methodology"
+  num_results: 5
+  expected_domains:
+    - arxiv.org
+    - openai.com
+    - github.com
+    - huggingface.co
+    - exa.ai
+  must_contain_terms:
+    - BrowseComp
+    - SimpleQA
+    - benchmark
+
+- id: tech-prompt-caching-kv
+  category: tech_lookup
+  query: "LLM prefix caching KV cache PagedAttention vLLM memory efficiency paper"
+  num_results: 5
+  expected_domains:
+    - arxiv.org
+    - docs.vllm.ai
+    - blog.vllm.ai
+    - github.com
+    - dl.acm.org
+  must_contain_terms:
+    - PagedAttention
+    - KV cache
+    - vLLM

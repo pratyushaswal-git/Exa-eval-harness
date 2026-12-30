@@ -1,0 +1,25 @@
+# Environment & secrets (NEVER commit real API keys)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Eval harness cache (raw API responses)
+.cache/
+
+# Test & editor artifacts
+.pytest_cache/
+.coverage
+.DS_Store
+.vscode/
+.idea/
