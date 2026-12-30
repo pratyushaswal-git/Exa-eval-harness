@@ -391,11 +391,15 @@ def build_dry_run_report(
     cache_dir: Path = DEFAULT_CACHE_DIR,
     use_cache: bool = True,
     sdk_version: str | None = None,
+    repeats: int = 1,
 ) -> dict[str, Any]:
     """Compute request count, cache-hit forecast, and estimated USD cost without API calls."""
+    if repeats < 1:
+        raise ValueError("--repeats must be >= 1")
     ver = sdk_version or get_exa_py_version()
     num_results_list = [q.num_results for q in queries]
     costs = estimate_batch_cost(modes, num_results_list)
+    effective_cache = use_cache and repeats == 1
 
     cached_count = 0
     uncached_count = 0
@@ -404,24 +408,26 @@ def build_dry_run_report(
         for q in queries:
             params = build_request_params(q, cfg)
             key = make_cache_key(mode_id, params, ver)
-            if use_cache and _cache_path(cache_dir, key).exists():
+            if effective_cache and _cache_path(cache_dir, key).exists():
                 cached_count += 1
             else:
-                uncached_count += 1
+                uncached_count += repeats
 
     categories: dict[str, int] = {}
     for q in queries:
         categories[q.category] = categories.get(q.category, 0) + 1
 
-    total_est = costs["_total"]
+    per_mode_scaled = {m: round(costs[m] * repeats, 6) for m in modes}
+    total_est = round(costs["_total"] * repeats, 6)
     return {
         "query_count": len(queries),
         "categories": categories,
         "modes": modes,
-        "total_requests": len(queries) * len(modes),
+        "repeats": repeats,
+        "total_requests": len(queries) * len(modes) * repeats,
         "cached_requests": cached_count,
         "uncached_requests": uncached_count,
-        "per_mode_est_usd": {m: costs[m] for m in modes},
+        "per_mode_est_usd": per_mode_scaled,
         "total_est_usd": total_est,
         "pct_of_starter_monthly_credit": round((total_est / 10.0) * 100.0, 2),
         "pricing_as_of": PRICING_AS_OF,
@@ -491,22 +497,33 @@ def execute_suite(
     max_retries: int = 2,
     base_backoff_sec: float = 1.0,
     baseline_mode: str | None = "auto_text",
+    repeats: int = 1,
     sdk_version: str | None = None,
     token_counter: TokenCounter | None = None,
     sleep_fn: Callable[[float], None] = time.sleep,
     clock_fn: Callable[[], float] = time.monotonic,
     progress_fn: Callable[[str], None] | None = None,
 ) -> RunSummary:
-    """Execute all (query, mode) combinations and return a complete RunSummary."""
+    """Execute all (query, mode) combinations and return a complete RunSummary.
+
+    When repeats > 1, cache is bypassed so every repeat measures live API latency
+    variance; latency_samples_ms stores all succeeded samples per query while
+    per-query est_cost_usd remains the single-call rate (total_est_cost_usd on
+    metadata reflects all executed calls).
+    """
+    if repeats < 1:
+        raise ValueError("repeats must be >= 1")
     ver = sdk_version or get_exa_py_version()
     counter = token_counter or default_token_counter
     min_interval = (1.0 / qps_limit) if qps_limit and qps_limit > 0 else 0.0
     last_live_call_at: float | None = None
+    effective_cache = use_cache and repeats == 1
 
     effective_baseline = baseline_mode if baseline_mode in modes else None
     results: list[QueryResult] = []
     cache_hits = 0
     live_calls = 0
+    total_run_est_cost = 0.0
 
     for mode_id in modes:
         cfg = get_mode_config(mode_id)
@@ -514,7 +531,7 @@ def execute_suite(
             params = build_request_params(query, cfg)
             key = make_cache_key(mode_id, params, ver)
 
-            if use_cache:
+            if effective_cache:
                 cached = read_cache(cache_dir, key)
                 if cached is not None:
                     cache_hits += 1
@@ -528,7 +545,9 @@ def execute_suite(
                         from_cache=True,
                         token_counter=counter,
                     )
+                    qr.latency_samples_ms = [round(cached_latency, 2)]
                     results.append(qr)
+                    total_run_est_cost += qr.est_cost_usd
                     if progress_fn:
                         progress_fn(
                             f"[{mode_id} {idx}/{len(queries)}] {query.id}: CACHE hit "
@@ -536,63 +555,94 @@ def execute_suite(
                         )
                     continue
 
-            # Conservative rate limit for live calls only
-            if min_interval > 0 and last_live_call_at is not None:
-                elapsed = clock_fn() - last_live_call_at
-                if elapsed < min_interval:
-                    sleep_fn(min_interval - elapsed)
+            samples_ms: list[float] = []
+            scored_ok: QueryResult | None = None
+            last_error: tuple[str, float] | None = None
 
-            last_live_call_at = clock_fn()
-            live_calls += 1
-            try:
-                payload, latency_ms = _call_with_retries(
-                    client=client,
-                    cfg=cfg,
-                    params=params,
-                    max_retries=max_retries,
-                    base_backoff_sec=base_backoff_sec,
-                    sleep_fn=sleep_fn,
-                )
-                if use_cache:
-                    write_cache(
-                        cache_dir,
-                        key,
-                        {
-                            "mode_id": mode_id,
-                            "query_id": query.id,
-                            "sdk_version": ver,
-                            "cached_at_utc": datetime.now(timezone.utc).isoformat(),
-                            "_latency_ms": round(latency_ms, 2),
-                            "response": payload,
-                        },
+            for rep in range(1, repeats + 1):
+                if min_interval > 0 and last_live_call_at is not None:
+                    elapsed = clock_fn() - last_live_call_at
+                    if elapsed < min_interval:
+                        sleep_fn(min_interval - elapsed)
+
+                last_live_call_at = clock_fn()
+                live_calls += 1
+                try:
+                    payload, latency_ms = _call_with_retries(
+                        client=client,
+                        cfg=cfg,
+                        params=params,
+                        max_retries=max_retries,
+                        base_backoff_sec=base_backoff_sec,
+                        sleep_fn=sleep_fn,
                     )
-                qr = _score_payload(
-                    query=query,
-                    mode_id=mode_id,
-                    cfg=cfg,
-                    payload=payload,
-                    latency_ms=latency_ms,
-                    from_cache=False,
-                    token_counter=counter,
-                )
-            except _RetryExhaustedError as exc:
+                    if use_cache and rep == 1:
+                        write_cache(
+                            cache_dir,
+                            key,
+                            {
+                                "mode_id": mode_id,
+                                "query_id": query.id,
+                                "sdk_version": ver,
+                                "cached_at_utc": datetime.now(timezone.utc).isoformat(),
+                                "_latency_ms": round(latency_ms, 2),
+                                "response": payload,
+                            },
+                        )
+                    current = _score_payload(
+                        query=query,
+                        mode_id=mode_id,
+                        cfg=cfg,
+                        payload=payload,
+                        latency_ms=latency_ms,
+                        from_cache=False,
+                        token_counter=counter,
+                    )
+                    samples_ms.append(round(latency_ms, 2))
+                    total_run_est_cost += current.est_cost_usd
+                    if scored_ok is None:
+                        scored_ok = current
+                except _RetryExhaustedError as exc:
+                    last_error = (
+                        f"{type(exc.__cause__).__name__ if exc.__cause__ else 'Error'}: {exc}",
+                        exc.elapsed_ms,
+                    )
+
+            if scored_ok is not None:
+                from src.scoring import percentile as _pct
+
+                scored_ok.latency_samples_ms = samples_ms
+                med = _pct(samples_ms, 50)
+                if med is not None:
+                    scored_ok.latency_ms = med
+                qr = scored_ok
+            else:
+                assert last_error is not None
                 qr = _error_result(
                     query=query,
                     mode_id=mode_id,
-                    error_message=f"{type(exc.__cause__).__name__ if exc.__cause__ else 'Error'}: {exc}",
-                    latency_ms=exc.elapsed_ms,
+                    error_message=last_error[0],
+                    latency_ms=last_error[1],
                 )
 
             results.append(qr)
             if progress_fn:
-                status = f"ERR ({qr.error})" if qr.error else f"{qr.latency_ms:.0f}ms tok={qr.payload_tokens}"
+                if qr.error:
+                    status = f"ERR ({qr.error})"
+                elif repeats > 1:
+                    status = (
+                        f"min={min(samples_ms):.0f}ms med={qr.latency_ms:.0f}ms "
+                        f"max={max(samples_ms):.0f}ms ({len(samples_ms)}/{repeats} ok) tok={qr.payload_tokens}"
+                    )
+                else:
+                    status = f"{qr.latency_ms:.0f}ms tok={qr.payload_tokens}"
                 progress_fn(f"[{mode_id} {idx}/{len(queries)}] {query.id}: {status}")
 
     now = datetime.now(timezone.utc)
     run_id = f"run_{now.strftime('%Y%m%d_%H%M%S')}"
     mode_summaries = compute_mode_summaries(results, modes, baseline_mode=effective_baseline)
     category_summaries = compute_category_summaries(results, modes)
-    total_cost = round(sum(r.est_cost_usd for r in results), 6)
+    total_cost = round(total_run_est_cost, 6)
 
     metadata = RunMetadata(
         run_id=run_id,
@@ -606,6 +656,7 @@ def execute_suite(
         tokenizer_encoding=DEFAULT_TOKENIZER,
         pricing_as_of=PRICING_AS_OF,
         qps_limit=qps_limit,
+        repeats=repeats,
         cache_hits=cache_hits,
         live_calls=live_calls,
         total_est_cost_usd=total_cost,

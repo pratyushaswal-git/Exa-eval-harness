@@ -282,3 +282,79 @@ def test_reports_roundtrip_html_and_compare(tmp_path: Path) -> None:
 
     plan = build_dry_run_report(queries, ["lite_highlights"], cache_dir=tmp_path / "empty", sdk_version="2.31.0")
     assert plan["uncached_requests"] == 1
+
+
+def test_execute_suite_repeats_collects_variance_and_bypasses_cache(tmp_path: Path) -> None:
+    queries = [
+        QuerySpec(
+            id="rep-q",
+            category="dev_docs",
+            query="Stripe webhook verification",
+            expected_domains=["stripe.com"],
+            must_contain_terms=["stripe-signature"],
+        )
+    ]
+    client = _FakeExaClient()
+    cache_dir = tmp_path / ".cache"
+
+    # Seed cache first with a 1x run
+    execute_suite(
+        queries=queries,
+        modes=["lite_highlights"],
+        queries_file="mem",
+        client=client,
+        cache_dir=cache_dir,
+        use_cache=True,
+        qps_limit=0,
+        sdk_version="2.31.0",
+        token_counter=_whitespace_tokens,
+    )
+    assert len(client.search_calls) == 1
+
+    # Dry-run with repeats=3 reports 0 cached and 3x cost
+    plan = build_dry_run_report(
+        queries,
+        ["lite_highlights"],
+        cache_dir=cache_dir,
+        use_cache=True,
+        sdk_version="2.31.0",
+        repeats=3,
+    )
+    assert plan["repeats"] == 3
+    assert plan["cached_requests"] == 0
+    assert plan["uncached_requests"] == 3
+    assert plan["total_est_usd"] == pytest.approx(0.027)
+
+    # Live repeat run executes 3 fresh calls and captures min/median/max
+    summary = execute_suite(
+        queries=queries,
+        modes=["lite_highlights"],
+        queries_file="mem",
+        client=client,
+        cache_dir=cache_dir,
+        use_cache=True,
+        qps_limit=0,
+        repeats=3,
+        sdk_version="2.31.0",
+        token_counter=_whitespace_tokens,
+    )
+    assert len(client.search_calls) == 4  # 1 seed + 3 live repeats
+    assert summary.metadata.repeats == 3
+    assert summary.metadata.cache_hits == 0
+    assert summary.metadata.live_calls == 3
+    assert len(summary.results[0].latency_samples_ms) == 3
+
+    ms = summary.mode_summaries[0]
+    assert ms.repeats == 3
+    assert ms.min_latency_ms is not None
+    assert ms.max_latency_ms is not None
+    assert ms.min_latency_ms <= ms.median_latency_ms <= ms.max_latency_ms
+
+    md = render_markdown(summary)
+    assert "| Min ms | Median ms | p95 ms | Max ms |" in md
+    assert "| Repeats per query | 3 |" in md
+
+    html_doc = render_html(summary)
+    assert '"min_latency_ms"' in html_doc
+    assert '"max_latency_ms"' in html_doc
+

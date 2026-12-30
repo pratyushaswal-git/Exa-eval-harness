@@ -38,6 +38,7 @@ class QueryResult(BaseModel):
     query: str = ""
     mode: str
     latency_ms: float
+    latency_samples_ms: list[float] = Field(default_factory=list)
     error: str | None = None
     result_count: int = 0
     urls: list[str] = Field(default_factory=list)
@@ -72,8 +73,11 @@ class ModeSummary(BaseModel):
     domain_hit_rate: float | None = None
     avg_domain_precision: float | None = None
     avg_term_coverage: float | None = None
+    min_latency_ms: float | None = None
     median_latency_ms: float | None = None
     p95_latency_ms: float | None = None
+    max_latency_ms: float | None = None
+    repeats: int = 1
     avg_payload_tokens: float | None = None
     tokens_vs_baseline_pct: float | None = None
     total_est_cost_usd: float = 0.0
@@ -112,6 +116,7 @@ class RunMetadata(BaseModel):
     tokenizer_encoding: str = "cl100k_base"
     pricing_as_of: str
     qps_limit: float
+    repeats: int = 1
     cache_hits: int = 0
     live_calls: int = 0
     total_est_cost_usd: float = 0.0

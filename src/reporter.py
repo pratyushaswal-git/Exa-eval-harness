@@ -116,25 +116,50 @@ def render_markdown(summary: RunSummary) -> str:
         f"| `exa-py` version | `{meta.exa_py_version}` |",
         f"| Python version | `{meta.python_version}` |",
         f"| Tokenizer proxy | `{meta.tokenizer_encoding}` |",
+        f"| Repeats per query | {meta.repeats} |",
         f"| Cache hits / live calls | {meta.cache_hits} cached / {meta.live_calls} live |",
         f"| Est. total spend (pricing as of {meta.pricing_as_of}) | {_fmt_usd(meta.total_est_cost_usd, 4)} |",
         reported_total_line,
         "",
-        "## Summary Comparison",
-        "",
-        "| Mode | Domain Hit@K | Domain Prec@K | Term Coverage | Median ms | p95 ms | Avg Tokens | Tokens vs baseline | Est. $/1k | API-Reported $/1k | Failed | Empty |",
-        "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|",
     ]
-
-    for ms in summary.mode_summaries:
-        _, rep_per_1k = reported_by_mode.get(ms.mode, (None, None))
-        lines.append(
-            f"| `{ms.mode}` | {_fmt_pct(ms.domain_hit_rate)} | {_fmt_pct(ms.avg_domain_precision)} | "
-            f"{_fmt_pct(ms.avg_term_coverage)} | {_fmt_num(ms.median_latency_ms, 0)} | "
-            f"{_fmt_num(ms.p95_latency_ms, 0)} | {_fmt_num(ms.avg_payload_tokens, 0)} | "
-            f"{_fmt_delta_pct(ms.tokens_vs_baseline_pct)} | {_fmt_usd(ms.est_cost_per_1k_usd, 2)} | "
-            f"{_fmt_usd(rep_per_1k, 2)} | {ms.failed} | {ms.empty_results} |"
+    show_variance = meta.repeats > 1
+    if show_variance:
+        lines.extend(
+            [
+                "## Summary Comparison",
+                "",
+                "| Mode | Domain Hit@K | Domain Prec@K | Term Coverage | Min ms | Median ms | p95 ms | Max ms | Avg Tokens | Tokens vs baseline | Est. $/1k | API-Reported $/1k | Failed | Empty |",
+                "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|",
+            ]
         )
+        for ms in summary.mode_summaries:
+            _, rep_per_1k = reported_by_mode.get(ms.mode, (None, None))
+            lines.append(
+                f"| `{ms.mode}` | {_fmt_pct(ms.domain_hit_rate)} | {_fmt_pct(ms.avg_domain_precision)} | "
+                f"{_fmt_pct(ms.avg_term_coverage)} | {_fmt_num(ms.min_latency_ms, 0)} | "
+                f"{_fmt_num(ms.median_latency_ms, 0)} | {_fmt_num(ms.p95_latency_ms, 0)} | "
+                f"{_fmt_num(ms.max_latency_ms, 0)} | {_fmt_num(ms.avg_payload_tokens, 0)} | "
+                f"{_fmt_delta_pct(ms.tokens_vs_baseline_pct)} | {_fmt_usd(ms.est_cost_per_1k_usd, 2)} | "
+                f"{_fmt_usd(rep_per_1k, 2)} | {ms.failed} | {ms.empty_results} |"
+            )
+    else:
+        lines.extend(
+            [
+                "## Summary Comparison",
+                "",
+                "| Mode | Domain Hit@K | Domain Prec@K | Term Coverage | Median ms | p95 ms | Avg Tokens | Tokens vs baseline | Est. $/1k | API-Reported $/1k | Failed | Empty |",
+                "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|",
+            ]
+        )
+        for ms in summary.mode_summaries:
+            _, rep_per_1k = reported_by_mode.get(ms.mode, (None, None))
+            lines.append(
+                f"| `{ms.mode}` | {_fmt_pct(ms.domain_hit_rate)} | {_fmt_pct(ms.avg_domain_precision)} | "
+                f"{_fmt_pct(ms.avg_term_coverage)} | {_fmt_num(ms.median_latency_ms, 0)} | "
+                f"{_fmt_num(ms.p95_latency_ms, 0)} | {_fmt_num(ms.avg_payload_tokens, 0)} | "
+                f"{_fmt_delta_pct(ms.tokens_vs_baseline_pct)} | {_fmt_usd(ms.est_cost_per_1k_usd, 2)} | "
+                f"{_fmt_usd(rep_per_1k, 2)} | {ms.failed} | {ms.empty_results} |"
+            )
 
     lines.extend(
         [
@@ -856,7 +881,11 @@ def render_html(summary: RunSummary) -> str:
         {{
           label: "Fastest Median Latency",
           value: fastest ? `${{fmtNum(fastest.median_latency_ms, 0)}} ms` : "—",
-          sub: fastest ? `${{fastest.mode}} (p95 ${{fmtNum(fastest.p95_latency_ms, 0)}} ms)` : "no data",
+          sub: fastest
+            ? (meta.repeats > 1 && fastest.min_latency_ms != null && fastest.max_latency_ms != null
+              ? `${{fastest.mode}} (min ${{fmtNum(fastest.min_latency_ms, 0)}} · max ${{fmtNum(fastest.max_latency_ms, 0)}} ms, ${{meta.repeats}}x)`
+              : `${{fastest.mode}} (p95 ${{fmtNum(fastest.p95_latency_ms, 0)}} ms)`)
+            : "no data",
         }},
         {{
           label: "Token Change vs Baseline",
@@ -923,7 +952,7 @@ def render_html(summary: RunSummary) -> str:
         `;
       }}
 
-      const maxLat = Math.max(1, ...summaries.map((m) => Math.max(m.median_latency_ms || 0, m.p95_latency_ms || 0)));
+      const maxLat = Math.max(1, ...summaries.map((m) => Math.max(m.median_latency_ms || 0, m.p95_latency_ms || 0, m.max_latency_ms || 0)));
       const maxTok = Math.max(1, ...summaries.map((m) => m.avg_payload_tokens || 0));
       const maxCost = Math.max(0.01, ...summaries.map((m) => m.est_cost_per_1k_usd || 0));
 
@@ -979,8 +1008,10 @@ def render_html(summary: RunSummary) -> str:
             <th class="num">Domain Hit@K</th>
             <th class="num">Prec@K</th>
             <th class="num">Term Cov</th>
+            ${{meta.repeats > 1 ? `<th class="num">Min ms</th>` : ""}}
             <th class="num">Median ms</th>
             <th class="num">p95 ms</th>
+            ${{meta.repeats > 1 ? `<th class="num">Max ms</th>` : ""}}
             <th class="num">Avg Tokens</th>
             <th class="num">vs Baseline</th>
             <th class="num">Est. $/1k</th>
@@ -995,8 +1026,10 @@ def render_html(summary: RunSummary) -> str:
               <td class="num">${{fmtPct(m.domain_hit_rate)}}</td>
               <td class="num">${{fmtPct(m.avg_domain_precision)}}</td>
               <td class="num">${{fmtPct(m.avg_term_coverage)}}</td>
+              ${{meta.repeats > 1 ? `<td class="num">${{fmtNum(m.min_latency_ms, 0)}}</td>` : ""}}
               <td class="num">${{fmtNum(m.median_latency_ms, 0)}}</td>
               <td class="num">${{fmtNum(m.p95_latency_ms, 0)}}</td>
+              ${{meta.repeats > 1 ? `<td class="num">${{fmtNum(m.max_latency_ms, 0)}}</td>` : ""}}
               <td class="num">${{fmtNum(m.avg_payload_tokens, 0)}}</td>
               <td class="num">${{fmtDeltaPct(m.tokens_vs_baseline_pct)}}</td>
               <td class="num">${{fmtUsd(m.est_cost_per_1k_usd, 2)}}</td>

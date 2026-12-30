@@ -144,7 +144,15 @@ def compute_mode_summaries(
         prec_vals = [r.domain_precision for r in items if r.domain_precision is not None]
         term_vals = [r.term_coverage for r in items if r.term_coverage is not None]
 
-        ok_latencies = [r.latency_ms for r in items if r.error is None]
+        ok_latencies: list[float] = []
+        max_samples = 1
+        for r in items:
+            if r.error is None:
+                if r.latency_samples_ms:
+                    ok_latencies.extend(r.latency_samples_ms)
+                    max_samples = max(max_samples, len(r.latency_samples_ms))
+                else:
+                    ok_latencies.append(r.latency_ms)
         ok_tokens = [float(r.payload_tokens) for r in items if r.error is None]
         avg_tokens = round(statistics.fmean(ok_tokens), 1) if ok_tokens else None
 
@@ -175,8 +183,11 @@ def compute_mode_summaries(
                 domain_hit_rate=_mean_or_none(hit_vals),
                 avg_domain_precision=_mean_or_none(prec_vals),
                 avg_term_coverage=_mean_or_none(term_vals),
+                min_latency_ms=round(min(ok_latencies), 2) if ok_latencies else None,
                 median_latency_ms=percentile(ok_latencies, 50),
                 p95_latency_ms=percentile(ok_latencies, 95),
+                max_latency_ms=round(max(ok_latencies), 2) if ok_latencies else None,
+                repeats=max_samples,
                 avg_payload_tokens=avg_tokens,
                 tokens_vs_baseline_pct=tokens_vs_baseline_pct,
                 total_est_cost_usd=total_cost,

@@ -34,12 +34,15 @@ def _cmd_run(args: argparse.Namespace) -> int:
         modes=modes,
         cache_dir=cache_dir,
         use_cache=not args.no_cache,
+        repeats=args.repeats,
     )
 
     print(f"Exa Eval Harness — Plan ({args.queries})")
     print(f"  exa-py version : {plan['exa_py_version']}")
     print(f"  Queries        : {plan['query_count']} {plan['categories']}")
     print(f"  Modes          : {', '.join(modes)}")
+    if plan["repeats"] > 1:
+        print(f"  Repeats        : {plan['repeats']}x live per query (cache bypassed for latency variance)")
     print(f"  Total calls    : {plan['total_requests']} ({plan['cached_requests']} cached, {plan['uncached_requests']} live)")
     print(f"  Est. cost (pricing as of {plan['pricing_as_of']}):")
     for mode_id in modes:
@@ -64,6 +67,7 @@ def _cmd_run(args: argparse.Namespace) -> int:
         use_cache=not args.no_cache,
         qps_limit=args.qps,
         baseline_mode=args.baseline_mode,
+        repeats=args.repeats,
         progress_fn=lambda msg: print(msg),
     )
 
@@ -128,6 +132,12 @@ def build_parser() -> argparse.ArgumentParser:
     run_p.add_argument("--no-cache", action="store_true", help="Bypass .cache/ disk cache.")
     run_p.add_argument("--cache-dir", default=str(DEFAULT_CACHE_DIR), help="Directory for cached API responses.")
     run_p.add_argument("--qps", type=float, default=1.0, help="Max live requests per second (default: 1.0).")
+    run_p.add_argument(
+        "--repeats",
+        type=int,
+        default=1,
+        help="Live repeats per (query, mode) for min/median/max latency variance (bypasses cache when > 1).",
+    )
     run_p.add_argument(
         "--baseline-mode",
         default="auto_text",
